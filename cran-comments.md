@@ -35,4 +35,6 @@ the check; the app smoke test is described in `docs-dev/xpl021-report.md`.
 
 ## Reverse dependencies
 
-There are no reverse dependencies on CRAN.
+The single reverse dependency, `olsrr`, lists xplorerr in `Suggests` and only
+uses it to launch the bundled apps; it was checked against this release and
+shows no new problems.
