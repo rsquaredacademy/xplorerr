@@ -1,8 +1,8 @@
 Package: xplorerr
 Type: Package
 Title: Tools for Interactive Data Exploration
-Version: 0.2.0.9000
-Authors@R: person("Aravind", "Hebbali", email = "hebbali.aravind@gmail.com", role = c("aut", "cre"),
+Version: 0.2.1
+Authors@R: person("Aravind", "Hebbali", email = "aravindhebbali@rsquaredacademy.com", role = c("aut", "cre"),
     comment = c(ORCID = "0000-0001-9220-9669"))
 Description: Tools for interactive data exploration built using 'shiny'. Includes apps for descriptive 
     statistics, visualizing probability distributions, inferential statistics, linear regression, 
@@ -30,6 +30,7 @@ Suggests:
     shinyBS,
     shinycssloaders,
     standby,
+    testthat (>= 3.0.0),
     tools,
     vistributions
 URL: https://github.com/rsquaredacademy/xplorerr, https://xplorerr.rsquaredacademy.com/ 
@@ -38,5 +39,6 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 RoxygenNote: 7.3.2
+Config/testthat/edition: 3
 LinkingTo: 
     Rcpp

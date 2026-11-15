@@ -160,6 +160,11 @@ app_logistic_regression <- function() {
 
 #' @title RFM Analysis
 #' @description Launches the RFM analysis app.
+#'
+#' The RFM analysis in xplorerr is being succeeded by
+#' \href{https://github.com/rsquaredacademy/shinyrfm}{shinyrfm}, a Shiny
+#' module package for RFM analysis.
+#'
 #' @examples
 #' \dontrun{
 #' app_rfm_analysis()

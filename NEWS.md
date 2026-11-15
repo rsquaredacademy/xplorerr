@@ -1,4 +1,15 @@
-# xplorerr (development version)
+# xplorerr 0.2.1
+
+This is a patch release to confirm the apps work with the current engines and
+to point users to the successor of the RFM app.
+
+- All seven apps were smoke tested against the current release of their engines
+  (descriptr, inferr, olsrr, blorr, rfm and vistributions); no app needed a code
+  change.
+- `app_rfm_analysis()` and its help page now point to the successor package,
+  [shinyrfm](https://github.com/rsquaredacademy/shinyrfm).
+- The README and the pkgdown site link to the Rsquared Academy courses.
+- The first tests cover the compiled helpers and the bundled apps.
 
 # xplorerr 0.2.0
 
@@ -18,6 +29,3 @@ This is a patch release to fix bugs in the app.
 # xplorerr 0.1.0
 
 First release
-
-
-

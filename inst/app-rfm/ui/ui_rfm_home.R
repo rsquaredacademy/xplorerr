@@ -65,6 +65,17 @@ tabPanel("Home", value = "tab_rfm_home",
 				)
 			),
 			column(3)
+		),
+
+		br(),
+		br(),
+
+		fluidRow(
+			column(12, align = 'center',
+				p('This app is being succeeded by ',
+					tags$a('shinyrfm', href = 'https://github.com/rsquaredacademy/shinyrfm',
+						target = '_blank'), '.')
+			)
 		)
 
 	)

@@ -116,4 +116,8 @@ using ‘ggplot2’, ‘plotly’, ‘rbokeh’ and ‘highcharter’ libraries.
 app_visualizer()
 ```
 
+## Resources
+
+- [Rsquared Academy courses](https://www.rsquaredacademy.com/courses/)
+
 <div data-rsa-signup data-site="xplorerr.rsquaredacademy.com" data-privacy-url="https://www.rsquaredacademy.com/privacy-policy.html"></div>
