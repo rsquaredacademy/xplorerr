@@ -16,7 +16,7 @@ observeEvent(input$finalok, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "var_tsproptest1", choices = names(fdata))
         updateSelectInput(session, inputId = "var_tsproptest2", choices = names(fdata))
@@ -35,7 +35,7 @@ observeEvent(input$submit_part_train_per, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "var_tsproptest1", choices = names(fdata))
         updateSelectInput(session, inputId = "var_tsproptest2", choices = names(fdata))
@@ -75,8 +75,20 @@ output$tsproptestg_out <- renderPrint({
 })
 
 tspropcalc <- eventReactive(input$submit_tspropcalc, {
-  xpl_ts_prop_calc(input$n1_tspropcalc, input$n2_tspropcalc, input$prop_tspropcalc1,
-      input$prop_tspropcalc2, input$tspropcalc_type)
+  n1 <- input$n1_tspropcalc
+  n2 <- input$n2_tspropcalc
+  p1 <- input$prop_tspropcalc1
+  p2 <- input$prop_tspropcalc2
+  shiny::validate(
+    shiny::need(xpl_is_whole(n1, 1) && xpl_is_whole(n2, 1),
+      "Number of observations must be a whole number of at least 1."),
+    shiny::need(xpl_is_number(p1) && p1 >= 0 && p1 <= 1 &&
+        xpl_is_number(p2) && p2 >= 0 && p2 <= 1,
+      "Proportions must be between 0 and 1."),
+    shiny::need(!(p1 == p2 && p1 %in% c(0, 1)),
+      "The test is undefined when both proportions are 0 or both are 1.")
+  )
+  xpl_ts_prop_calc(n1, n2, p1, p2, input$tspropcalc_type)
 })
 
 output$tspropcalc_out <- renderPrint({

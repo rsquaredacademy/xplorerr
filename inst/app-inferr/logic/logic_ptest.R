@@ -17,7 +17,7 @@ observeEvent(input$finalok, {
     if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'var_ptest1',
               choices = names(numdata), selected = names(numdata))
@@ -46,7 +46,7 @@ observeEvent(input$submit_part_train_per, {
     if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'var_ptest1',
               choices = names(numdata), selected = names(numdata))
@@ -71,6 +71,10 @@ observeEvent(input$submit_part_train_per, {
 })
 
 d_ptest <- eventReactive(input$submit_ptest, {
+  shiny::validate(
+    shiny::need(xpl_is_inside(input$ptest_conf, 0, 1),
+      "Confidence level must be between 0 and 1.")
+  )
   data <- final_split$train
   xpl_ts_paired_ttest(data, input$var_ptest1, input$var_ptest2, 
                       input$ptest_conf, input$ptest_type)

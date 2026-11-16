@@ -66,6 +66,11 @@ observeEvent(input$submit_part_train_per, {
 
 d_ttest <- eventReactive(input$submit_ttest, {
   req(input$ttest_mu)
+  shiny::validate(
+    shiny::need(xpl_is_number(input$ttest_mu), "Mean must be a number."),
+    shiny::need(xpl_is_inside(input$ttest_alpha, 0, 1),
+      "Alpha must be between 0 and 1.")
+  )
   data <- final_split$train
   xpl_os_t_test(data, input$var_ttest, as.numeric(input$ttest_mu), 
                 input$ttest_alpha, input$ttest_type)
