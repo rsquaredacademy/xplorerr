@@ -63,7 +63,7 @@ app_vistributions <- function() {
 #'
 app_inference <- function() {
 
-	check_suggests(c('data.table', 'descriptr', 'dplyr', 'haven', 'jsonlite',
+	check_suggests(c('data.table', 'descriptr', 'dplyr', 'haven', 'inferr', 'jsonlite',
 		'lubridate', 'magrittr', 'purrr', 'readr', 'readxl', 'rlang', 'scales',
 		'shinyBS', 'stringr', 'tibble', 'tidyr'))
 
@@ -123,8 +123,8 @@ app_logistic_regression <- function() {
 #'
 app_rfm_analysis <- function() {
 
-	check_suggests(c('descriptr', 'dplyr', 'forcats', 'ggplot2', 'haven',
-		'jsonlite', 'knitr', 'lubridate', 'magrittr', 'purrr', 'RColorBrewer',
+	check_suggests(c('descriptr', 'dplyr', 'DT', 'forcats', 'ggplot2', 'haven',
+		'jsonlite', 'lubridate', 'magrittr', 'purrr',
 		'readr', 'readxl', 'rfm', 'rlang', 'scales', 'shinyBS',
 		'shinycssloaders', 'standby', 'stringr', 'tibble'))
 

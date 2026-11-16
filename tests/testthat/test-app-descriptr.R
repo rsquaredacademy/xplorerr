@@ -1,16 +1,17 @@
 # App tests for inst/app-descriptr.
 #
-# Run with:
-#   testthat::test_dir("inst/app-descriptr/tests-xpl")
-#
-# XPL_APP_DIR points the tests at another copy of the app, e.g. the df79783
-# tree, to show that they fail before the fixes.
+# XPL_APP_DIR_DESCRIPTR points the tests at another copy of the app, e.g. the
+# df79783 tree, to show that they fail before the fixes.
+# plot-producing outputs must not leave Rplots.pdf behind
+grDevices::pdf(NULL)
+
 
 testthat::test_that("H5: first submit after switching the variable uses the new range", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
   testthat::skip_if_not_installed("descriptr")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
   mt <- descriptr::mtcarz
 
   shiny::testServer(app, {
@@ -31,10 +32,11 @@ testthat::test_that("H5: first submit after switching the variable uses the new 
 })
 
 testthat::test_that("H5: a slider value set for the current variable still filters", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
   testthat::skip_if_not_installed("descriptr")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
   mt <- descriptr::mtcarz
   sub <- mt[mt$mpg >= 15 & mt$mpg <= 25, ]
 
@@ -52,10 +54,11 @@ testthat::test_that("H5: a slider value set for the current variable still filte
 })
 
 testthat::test_that("H6: the filter step filters the data (no filter_())", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
   testthat::skip_if_not_installed("descriptr")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
   mt <- descriptr::mtcarz
   sub <- mt[mt$mpg > 20, ]
 
@@ -74,10 +77,11 @@ testthat::test_that("H6: the filter step filters the data (no filter_())", {
 })
 
 testthat::test_that("H7: one numeric column (iris) does not crash the EDA tabs", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
   testthat::skip_if_not_installed("descriptr")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
 
   shiny::testServer(app, {
     xpl_drive_descriptr(session, uploadata, final, final_sel, filt_data,
@@ -98,10 +102,11 @@ testthat::test_that("H7: one numeric column (iris) does not crash the EDA tabs",
 })
 
 testthat::test_that("H7: one factor column (iris) does not crash the EDA tabs", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
   testthat::skip_if_not_installed("descriptr")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
 
   shiny::testServer(app, {
     xpl_drive_descriptr(session, uploadata, final, final_sel, filt_data,
@@ -120,10 +125,11 @@ testthat::test_that("H7: one factor column (iris) does not crash the EDA tabs", 
 })
 
 testthat::test_that("descriptr tabs match descriptr on mtcars and iris", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
   testthat::skip_if_not_installed("descriptr")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
   mt <- descriptr::mtcarz
 
   shiny::testServer(app, {
@@ -155,9 +161,10 @@ testthat::test_that("descriptr tabs match descriptr on mtcars and iris", {
 })
 
 testthat::test_that("M1: the transform offers the real type for ordered/logical columns", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
   dm <- ggplot2::diamonds[1:20, ]
 
   shiny::testServer(app, {
@@ -175,9 +182,10 @@ testthat::test_that("M1: the transform offers the real type for ordered/logical 
 })
 
 testthat::test_that("M1: the transform keeps ordered factors as factors", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
   dm <- ggplot2::diamonds[1:20, ]
 
   shiny::testServer(app, {
@@ -191,9 +199,10 @@ testthat::test_that("M1: the transform keeps ordered factors as factors", {
 })
 
 testthat::test_that("H4/M7: Date columns and non-syntactic names convert", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("descriptr")
   df <- data.frame(
     "order id" = 1:3,
     "order date" = c("01/02/2020", "02/03/2020", "03/04/2020"),
@@ -215,7 +224,10 @@ testthat::test_that("H4/M7: Date columns and non-syntactic names convert", {
 })
 
 testthat::test_that("M4: the German Credit sample button is gone", {
-  app <- xpl_app_dir()
+  testthat::skip_on_cran()
+  app <- xpl_app_dir("descriptr")
   ui <- paste(readLines(file.path(app, "ui", "ui_datasamples.R")), collapse = "\n")
   testthat::expect_false(grepl("german_data", ui))
 })
+
+invisible(grDevices::dev.off())

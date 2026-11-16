@@ -8,30 +8,16 @@
 # text factors), the shared Transform (Date, names with spaces) and Filter
 # (defunct filter_()) bugs.
 #
-# Run from the package root:
-#   testthat::test_file("inst/app-inferr/tests-xpl/test-app-server.R")
 
-library(testthat)
+skip_on_cran()
+skip_if_not_installed("inferr", "0.3.3")
+skip_if_not_installed("shiny")
+skip_if_not_installed("rlang")
+
 library(shiny)
 library(inferr)
 
-app_dir <- local({
-  find_app_dir <- function() {
-    dir <- normalizePath(getwd())
-    for (i in 0:5) {
-      if (file.exists(file.path(dir, "xpl-helpers.R"))) {
-        return(dir)
-      }
-      candidate <- file.path(dir, "inst", "app-inferr")
-      if (file.exists(file.path(candidate, "xpl-helpers.R"))) {
-        return(normalizePath(candidate))
-      }
-      dir <- dirname(dir)
-    }
-    stop("cannot find inst/app-inferr")
-  }
-  find_app_dir()
-})
+app_dir <- xpl_app_dir("inferr")
 
 app_server <- function(app) {
   exprs <- parse(file = file.path(app, "server.R"))

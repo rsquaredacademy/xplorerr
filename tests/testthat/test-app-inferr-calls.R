@@ -6,29 +6,15 @@
 # wherever stats provides the same test. The one-sample t case is the first
 # audit's A1-4 / H1 case (hsb read, mu = 50) and mtcars mpg, mu = 20.
 #
-# Run from the package root:
-#   testthat::test_file("inst/app-inferr/tests-xpl/test-inferr-calls.R")
 
-library(testthat)
+skip_on_cran()
+skip_if_not_installed("inferr", "0.3.3")
+skip_if_not_installed("shiny")
+skip_if_not_installed("rlang")
+
 library(inferr)
 
-app_dir <- local({
-  find_app_dir <- function() {
-    dir <- normalizePath(getwd())
-    for (i in 0:5) {
-      if (file.exists(file.path(dir, "xpl-helpers.R"))) {
-        return(dir)
-      }
-      candidate <- file.path(dir, "inst", "app-inferr")
-      if (file.exists(file.path(candidate, "xpl-helpers.R"))) {
-        return(normalizePath(candidate))
-      }
-      dir <- dirname(dir)
-    }
-    stop("cannot find inst/app-inferr")
-  }
-  find_app_dir()
-})
+app_dir <- xpl_app_dir("inferr")
 
 helpers <- new.env(parent = globalenv())
 sys.source(file.path(app_dir, "xpl-helpers.R"), helpers)

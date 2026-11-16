@@ -33,9 +33,64 @@ This is a patch release that repairs the apps and removes two policy risks.
   [shinyrfm](https://github.com/rsquaredacademy/shinyrfm).
 - The README and the pkgdown site link to the Rsquared Academy courses.
 
-## From jobs A–C
+## App fixes by area
 
-Placeholder: the fixes made in the other app areas are listed here at merge.
+Inference app
+
+- The app calls the inferr (0.3.3 or later) functions instead of carrying
+  copies of the tests.
+- Fixed wrong or missing results: one-sample t p-values for the `both` and
+  `greater` alternatives; the one-proportion alternative; the independent-t
+  difference SD and confidence intervals; the Welch p-values; the one-variance
+  SD interval; the Levene and Brown-Forsythe labels, N and DF; ANOVA p-values
+  (small units, strong separation, text group labels, `x` and `y` columns);
+  the chi-square correction and likelihood ratio; the McNemar exact p; the
+  paired correlation p; the runs-test N after ties are dropped; Cochran's Q
+  for 0/1 data; the two-sided binomial result; the two-sided proportion label;
+  and the decimals shown for proportion tests.
+- Transform converts Date columns and columns whose names contain spaces.
+  Filter works with current dplyr.
+
+Descriptive statistics app
+
+- Transform converts Date columns and column names with spaces, and Filter
+  works again.
+- Frequency (quantitative) uses the range of the selected variable.
+- Single-column data such as `iris` no longer crashes the EDA tabs.
+- Ordered factors stay factors.
+- The German Credit sample button is gone because the data set is not
+  available.
+
+RFM app
+
+- Customer Data I and II work.
+- Segmentation uses `rfm_segment()`: the first matching segment wins.
+- The segment size table renders, and the median plots work for any number of
+  segments.
+- The histogram tab offers recency, frequency and monetary.
+- Needs rfm 0.5.1 or later.
+
+Distributions app
+
+- A reversed binomial interval, or degrees of freedom below the input
+  minimum, now shows a message instead of a negative probability or 0.
+- The binomial percentile caption is correct. This needs vistributions 0.2.2
+  or later.
+
+Linear and logistic regression apps
+
+- "Use previous model" reuses the model from the last Submit, even after the
+  formula box is edited.
+- Partitioning honours a changed training fraction. "Use test data" now needs
+  a test set instead of silently using the training data.
+- The shared Filter and Transform steps work as above.
+- Linear regression: Bartlett's test works in the variable, grouped and
+  formula modes; the added-variable plot and the residual-versus-new-regressor
+  plot work with dropped rows; single-predictor heteroskedasticity variable
+  lists are filled again; "Standardized Residual Chart" can be selected.
+- Logistic regression: bivariate analysis, multiple-variable WoE, segment
+  distribution and two-way segmentation work; training validation works for
+  transformed responses.
 
 # xplorerr 0.2.0
 

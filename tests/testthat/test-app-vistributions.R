@@ -1,17 +1,18 @@
 # App tests for inst/app-vistributions.
 #
-# Run with:
-#   testthat::test_dir("inst/app-vistributions/tests-xpl")
-#
-# XPL_APP_DIR points the tests at another copy of the app, e.g. the df79783
-# tree, to show that they fail before the fixes.
+# XPL_APP_DIR_VISTRIBUTIONS points the tests at another copy of the app, e.g. the
+# df79783 tree, to show that they fail before the fixes.
+# plot-producing outputs must not leave Rplots.pdf behind
+grDevices::pdf(NULL)
+
 
 testthat::test_that("H8: the binomial percentile caption is a true statement", {
-  testthat::skip_if_not_installed("vistributions")
+  testthat::skip_on_cran()
+  testthat::skip_if_not_installed("vistributions", "0.2.2")
   testthat::skip_if_not_installed("ggplot2")
   suppressPackageStartupMessages(library(shiny))
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("vistributions")
 
   inputs <- list(bperc_n = 10, bperc_p = 0.3, bperc_tp = 0.05,
     bperc_tail = "lower")
@@ -31,10 +32,11 @@ testthat::test_that("H8: the binomial percentile caption is a true statement", {
 })
 
 testthat::test_that("H8: the upper-tail binomial percentile caption is true", {
-  testthat::skip_if_not_installed("vistributions")
+  testthat::skip_on_cran()
+  testthat::skip_if_not_installed("vistributions", "0.2.2")
   suppressPackageStartupMessages(library(shiny))
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("vistributions")
 
   inputs <- list(bperc_n = 10, bperc_p = 0.3, bperc_tp = 0.05,
     bperc_tail = "upper")
@@ -48,10 +50,11 @@ testthat::test_that("H8: the upper-tail binomial percentile caption is true", {
 })
 
 testthat::test_that("M11: a reversed binomial interval is refused, not negative", {
-  testthat::skip_if_not_installed("vistributions")
+  testthat::skip_on_cran()
+  testthat::skip_if_not_installed("vistributions", "0.2.2")
   suppressPackageStartupMessages(library(shiny))
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("vistributions")
 
   inputs <- list(bprob_n = 10, bprob_p = 0.3, bprob_tail = "interval",
     bprob_tail_1 = 3, bprob_tail_2 = 1)
@@ -67,10 +70,11 @@ testthat::test_that("M11: a reversed binomial interval is refused, not negative"
 })
 
 testthat::test_that("M12: a chi-square df below the UI minimum is refused", {
-  testthat::skip_if_not_installed("vistributions")
+  testthat::skip_on_cran()
+  testthat::skip_if_not_installed("vistributions", "0.2.2")
   suppressPackageStartupMessages(library(shiny))
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("vistributions")
 
   inputs <- list(chiperc_p = 0.95, chiperc_df = 0.5, chiperc_tail = "lower")
   testthat::expect_error(
@@ -89,10 +93,11 @@ testthat::test_that("M12: a chi-square df below the UI minimum is refused", {
 })
 
 testthat::test_that("the default inputs print the base R probability", {
-  testthat::skip_if_not_installed("vistributions")
+  testthat::skip_on_cran()
+  testthat::skip_if_not_installed("vistributions", "0.2.2")
   suppressPackageStartupMessages(library(shiny))
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("vistributions")
 
   cases <- list(
     list(file = "logic_norm.R", output = "nprob_plot",
@@ -124,10 +129,11 @@ testthat::test_that("the default inputs print the base R probability", {
 })
 
 testthat::test_that("the default percentile captions are true statements", {
-  testthat::skip_if_not_installed("vistributions")
+  testthat::skip_on_cran()
+  testthat::skip_if_not_installed("vistributions", "0.2.2")
   suppressPackageStartupMessages(library(shiny))
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("vistributions")
 
   cases <- list(
     list(file = "logic_norm.R", output = "nperc_plot",
@@ -167,3 +173,5 @@ testthat::test_that("the default percentile captions are true statements", {
       info = subtitle)
   }
 })
+
+invisible(grDevices::dev.off())

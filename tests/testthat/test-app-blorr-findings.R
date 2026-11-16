@@ -8,30 +8,20 @@
 library(shiny)
 library(testthat)
 
-# keep plot-producing app code from writing Rplots.pdf during the test run
-grDevices::pdf(NULL)
-
-app_dir <- local({
-  find_root <- function(start = getwd()) {
-    d <- normalizePath(start)
-    repeat {
-      if (file.exists(file.path(d, "DESCRIPTION"))) return(d)
-      parent <- dirname(d)
-      if (identical(parent, d)) stop("package root not found")
-      d <- parent
-    }
-  }
-  file.path(find_root(), "inst", "app-blorr")
-})
-
+skip_on_cran()
 skip_if_not_installed("blorr")
 skip_if_not_installed("descriptr")
 skip_if_not_installed("caret")
+
+app_dir <- xpl_app_dir("blorr")
 
 # the app's server.R attaches these; testServer() does not
 library(blorr)
 library(descriptr)
 library(caret)
+
+# keep plot-producing app code from writing Rplots.pdf during the test run
+grDevices::pdf(NULL)
 
 test_that("H3: previous model uses the submitted formula, not an unsubmitted edit", {
   srv <- function(input, output, session) {
@@ -345,3 +335,5 @@ test_that("shared Transform: Date conversion and space-containing names work", {
     expect_equal(names(out), c("my_date", "my_col"))
   })
 })
+
+invisible(grDevices::dev.off())

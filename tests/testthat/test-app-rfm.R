@@ -1,10 +1,10 @@
 # App tests for inst/app-rfm.
 #
-# Run with:
-#   testthat::test_dir("inst/app-rfm/tests-xpl")
-#
-# XPL_APP_DIR points the tests at another copy of the app, e.g. the df79783
-# tree, to show that they fail before the fixes.
+# XPL_APP_DIR_RFM points the tests at another copy of the app, e.g. the
+# df79783 tree, to show that they fail before the fixes.
+# plot-producing outputs must not leave Rplots.pdf behind
+grDevices::pdf(NULL)
+
 
 xpl_rfm_orders_inputs <- function(session, analysis_date = as.Date("2017-01-01"),
                                   recency_bins = 5, frequency_bins = 5,
@@ -22,10 +22,11 @@ xpl_rfm_orders_inputs <- function(session, analysis_date = as.Date("2017-01-01")
 }
 
 testthat::test_that("H1: Customer Data - I scores equal rfm_table_customer()", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   cm <- rfm::rfm_data_customer
   date <- as.Date("2007-01-01")
   ref <- rfm::rfm_table_customer(cm, customer_id, number_of_orders,
@@ -55,10 +56,11 @@ testthat::test_that("H1: Customer Data - I scores equal rfm_table_customer()", {
 })
 
 testthat::test_that("H2: Customer Data - II scores equal rfm_table_customer() on the date column", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   cm <- rfm::rfm_data_customer
   date <- as.Date("2007-01-01")
   ref <- rfm::rfm_table_customer(cm, customer_id, number_of_orders,
@@ -86,9 +88,10 @@ testthat::test_that("H2: Customer Data - II scores equal rfm_table_customer() on
 })
 
 testthat::test_that("H2: Customer Data II inputs are populated from the data", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   cm <- rfm::rfm_data_customer
 
   shiny::testServer(app, {
@@ -115,10 +118,11 @@ testthat::test_that("H2: Customer Data II inputs are populated from the data", {
 })
 
 testthat::test_that("rfm 0.5.1 behaviour: duplicate customer ids are rejected", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   cm <- rbind(rfm::rfm_data_customer, rfm::rfm_data_customer[1, ])
   date <- as.Date("2007-01-01")
 
@@ -146,10 +150,11 @@ testthat::test_that("rfm 0.5.1 behaviour: duplicate customer ids are rejected", 
 })
 
 testthat::test_that("rfm 0.5.1 behaviour: bins are right closed", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   orders <- data.frame(
     customer_id = paste0("c", 1:31),
     order_date = as.Date("2016-01-01") + 1:31,
@@ -173,10 +178,11 @@ testthat::test_that("rfm 0.5.1 behaviour: bins are right closed", {
 })
 
 testthat::test_that("H3/M2: segmentation uses rfm_segment() and shows its summary", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   od <- rfm::rfm_data_orders
   date <- as.Date("2017-01-01")
   ref_table <- rfm::rfm_table_order(od, customer_id, order_date, revenue, date)
@@ -225,10 +231,11 @@ testthat::test_that("H3/M2: segmentation uses rfm_segment() and shows its summar
 })
 
 testthat::test_that("H3: segment '1' takes precedence (first match wins)", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   od <- rfm::rfm_data_orders
   date <- as.Date("2017-01-01")
   ref <- rfm::rfm_segment(
@@ -258,10 +265,11 @@ testthat::test_that("H3: segment '1' takes precedence (first match wins)", {
 })
 
 testthat::test_that("M3: the median plots build for 1, 2 and 10 segments", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   od <- rfm::rfm_data_orders
   date <- as.Date("2017-01-01")
 
@@ -293,10 +301,11 @@ testthat::test_that("M3: the median plots build for 1, 2 and 10 segments", {
 })
 
 testthat::test_that("M5: the histogram shows the selected metric", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
-  testthat::skip_if_not_installed("rfm")
+  testthat::skip_if_not_installed("rfm", "0.5.1")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   od <- rfm::rfm_data_orders
   date <- as.Date("2017-01-01")
 
@@ -323,9 +332,10 @@ testthat::test_that("M5: the histogram shows the selected metric", {
 })
 
 testthat::test_that("H4: the transform converts the shipped Date columns", {
+  testthat::skip_on_cran()
   testthat::skip_if_not_installed("shiny")
 
-  app <- xpl_app_dir()
+  app <- xpl_app_dir("rfm")
   od <- rfm::rfm_data_orders
   cm <- rfm::rfm_data_customer
 
@@ -345,12 +355,16 @@ testthat::test_that("H4: the transform converts the shipped Date columns", {
 })
 
 testthat::test_that("L1: the score tables use DT::renderDT (no deprecation)", {
-  app <- xpl_app_dir()
+  testthat::skip_on_cran()
+  app <- xpl_app_dir("rfm")
   f <- paste(readLines(file.path(app, "logic", "logic_rfm_score.R")), collapse = "\n")
   testthat::expect_false(grepl("renderDataTable", f))
 })
 
 testthat::test_that("L2: the dead scatter plot UI file is gone", {
-  app <- xpl_app_dir()
+  testthat::skip_on_cran()
+  app <- xpl_app_dir("rfm")
   testthat::expect_false(file.exists(file.path(app, "ui", "ui_rfm_scatter_plot.R")))
 })
+
+invisible(grDevices::dev.off())

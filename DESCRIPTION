@@ -30,19 +30,17 @@ Suggests:
     ggplot2,
     haven,
     highcharter,
-    inferr,
+    inferr (>= 0.3.3),
     jsonlite,
-    knitr,
     lubridate,
     magrittr,
     olsrr,
     plotly,
     plotrix,
     purrr,
-    RColorBrewer,
     readr,
     readxl,
-    rfm,
+    rfm (>= 0.5.1),
     rlang,
     scales,
     shinyBS,
@@ -52,7 +50,7 @@ Suggests:
     testthat (>= 3.0.0),
     tibble,
     tidyr,
-    vistributions
+    vistributions (>= 0.2.2)
 URL: https://github.com/rsquaredacademy/xplorerr, https://xplorerr.rsquaredacademy.com/ 
 BugReports: https://github.com/rsquaredacademy/xplorerr/issues
 License: MIT + file LICENSE
