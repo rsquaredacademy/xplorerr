@@ -5,41 +5,60 @@ Version: 0.2.1
 Authors@R: person("Aravind", "Hebbali", email = "aravindhebbali@rsquaredacademy.com", role = c("aut", "cre"),
     comment = c(ORCID = "0000-0001-9220-9669"))
 Description: Tools for interactive data exploration built using 'shiny'. Includes apps for descriptive 
-    statistics, visualizing probability distributions, inferential statistics, linear regression, 
-    logistic regression and RFM analysis.
+    statistics, data visualization, visualizing probability distributions, inferential statistics,
+    linear regression, logistic regression and RFM analysis.
 Depends:
-    R(>= 3.2.4)
+    R(>= 3.5.0)
 Imports:
     Rcpp,
-    shiny,
-    utils
+    shiny
 Suggests:
     blorr,
+    car,
+    caret,
+    checkmate,
+    cli,
+    clisymbols,
+    crayon,
     data.table,
     descriptr,
+    dplyr,
     DT,
+    e1071,
+    forcats,
+    glue,
+    ggplot2,
     haven,
     highcharter,
     inferr,
     jsonlite,
+    knitr,
+    lubridate,
     magrittr,
     olsrr,
     plotly,
+    plotrix,
+    purrr,
+    RColorBrewer,
     readr,
     readxl,
     rfm,
+    rlang,
+    scales,
     shinyBS,
     shinycssloaders,
     standby,
+    stringr,
     testthat (>= 3.0.0),
-    tools,
+    tibble,
+    tidyr,
     vistributions
 URL: https://github.com/rsquaredacademy/xplorerr, https://xplorerr.rsquaredacademy.com/ 
 BugReports: https://github.com/rsquaredacademy/xplorerr/issues
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.2
 Config/testthat/edition: 3
 LinkingTo: 
     Rcpp
+Config/roxygen2/version: 8.1.1
