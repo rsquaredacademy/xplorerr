@@ -63,7 +63,7 @@ app_vistributions <- function() {
 #'
 app_inference <- function() {
 
-	check_suggests(c('data.table', 'descriptr', 'dplyr', 'haven', 'inferr', 'jsonlite',
+	check_suggests(c('data.table', 'descriptr', 'dplyr', 'ggplot2', 'haven', 'inferr', 'jsonlite',
 		'lubridate', 'magrittr', 'purrr', 'readr', 'readxl', 'rlang', 'scales',
 		'shinyBS', 'stringr', 'tibble', 'tidyr'))
 

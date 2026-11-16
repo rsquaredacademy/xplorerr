@@ -223,6 +223,43 @@ testthat::test_that("H4/M7: Date columns and non-syntactic names convert", {
   })
 })
 
+testthat::test_that("N7: every output in the descriptr UI has server code", {
+  testthat::skip_on_cran()
+  app <- xpl_app_dir("descriptr")
+
+  # the live UI tree: ui.R plus the files it reaches through source()
+  walk_ui <- function(file) {
+    out <- character()
+    pending <- file
+    while (length(pending)) {
+      f <- pending[1]
+      pending <- pending[-1]
+      p <- file.path(app, f)
+      if (f %in% out || !file.exists(p)) next
+      out <- c(out, f)
+      lines <- readLines(p, warn = FALSE)
+      m <- unlist(regmatches(lines, gregexpr("source\\('([^']+)'", lines)))
+      pending <- c(pending, sub("source\\('([^']+)'.*", "\\1", m))
+    }
+    out
+  }
+  ui_files <- walk_ui("ui.R")
+  ui <- paste(unlist(lapply(file.path(app, ui_files), readLines, warn = FALSE)),
+    collapse = "\n")
+  pattern <- "(plot|verbatimText|text|ui|dataTable|table|html|image)Output\\(['\"]([^'\"]+)['\"]"
+  found <- regmatches(ui, gregexpr(pattern, ui))[[1]]
+  ids <- unique(sub(".*Output\\(['\"]([^'\"]+)['\"].*", "\\1", found))
+
+  code <- unlist(lapply(c(
+    list.files(file.path(app, "logic"), full.names = TRUE),
+    file.path(app, "server.R")), readLines, warn = FALSE))
+  defined <- unique(sub(".*output\\$([A-Za-z0-9_.]+).*", "\\1",
+    grep("output\\$", code, value = TRUE)))
+
+  # empty panels: cross4_title, cross_mosaic_plot and qual_horiz had none
+  testthat::expect_equal(setdiff(ids, defined), character(0))
+})
+
 testthat::test_that("M4: the German Credit sample button is gone", {
   testthat::skip_on_cran()
   app <- xpl_app_dir("descriptr")

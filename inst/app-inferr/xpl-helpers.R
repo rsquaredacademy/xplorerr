@@ -11,6 +11,21 @@ xpl_show <- function(x) {
   invisible(x)
 }
 
+# Input checks. The numeric inputs carry min/max, but a typed value bypasses
+# them, and the inferr exports then print Inf/NaN instead of refusing the
+# value (inferr#99). These are used inside shiny::validate(shiny::need(...)).
+xpl_is_number <- function(x) {
+  is.numeric(x) && length(x) == 1L && !is.na(x)
+}
+
+xpl_is_whole <- function(x, min) {
+  xpl_is_number(x) && x >= min && x == floor(x)
+}
+
+xpl_is_inside <- function(x, lower, upper) {
+  xpl_is_number(x) && x > lower && x < upper
+}
+
 # one sample t test
 xpl_os_t_test <- function(data, x, mu = 0, alpha = 0.05,
                           alternative = c("both", "less", "greater", "all"), ...) {
@@ -260,6 +275,15 @@ xpl_ts_var_test <- function(data, variables = NULL, group_var = "NULL",
   }
 
   xpl_show(result)
+
+  # the export computes the folded two-sided F p but its print method shows
+  # only the two one-sided tails; show it as well (aud1 M1)
+  if (identical(alternative[1], "all")) {
+    cat(sprintf("\n    Two-sided test       Ha: ratio != 1\n  Pr(|F| > f) = %.4f\n",
+      result$two_tail))
+  }
+
+  invisible(result)
 }
 
 # binomial test

@@ -10,7 +10,7 @@ observeEvent(input$finalok, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'var_mcnemar1', choices = names(fdata))
     		updateSelectInput(session, 'var_mcnemar2', choices = names(fdata))
@@ -26,7 +26,7 @@ observeEvent(input$submit_part_train_per, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'var_mcnemar1', choices = names(fdata))
         updateSelectInput(session, 'var_mcnemar2', choices = names(fdata))
@@ -49,6 +49,14 @@ output$mcnemar_out <- renderPrint({
 })
 
 result2 <- eventReactive(input$submit_mcnemarc, {
+  counts <- c(input$mc_00, input$mc_10, input$mc_01, input$mc_11)
+  shiny::validate(
+    shiny::need(length(counts) == 4L &&
+        all(vapply(counts, xpl_is_whole, logical(1), min = 0)),
+      "Counts must be whole numbers of at least 0."),
+    shiny::need(sum(counts) > 0,
+      "The table must contain at least one observation.")
+  )
   k <- matrix(c(input$mc_00, input$mc_10, input$mc_01, input$mc_11), nrow = 2)
   xpl_mcnemar_test(k)
 })

@@ -12,7 +12,7 @@ observeEvent(input$finalok, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "var_osproptest",
             choices = names(fdata))
@@ -26,7 +26,7 @@ observeEvent(input$submit_part_train_per, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "var_osproptest",
             choices = names(fdata))

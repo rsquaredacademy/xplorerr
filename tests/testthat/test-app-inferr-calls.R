@@ -565,7 +565,14 @@ test_that("two variance tests work through both tabs", {
       variables = c("read", "write"), alternative = alt)
     ref <- rlang::inject(ifr_ts_var_test(hsb[, c("read", "write")],
       read, write, alternative = alt))
-    expect_identical(x$text, shown(ref))
+    reflines <- shown(ref)
+    expect_identical(x$text[seq_along(reflines)], reflines)
+    if (identical(alt, "all")) {
+      # aud1 M1: the export's two-sided field is shown as well
+      expect_true(any(grepl("Pr(|F| > f)", x$text, fixed = TRUE)))
+    } else {
+      expect_identical(x$text, reflines)
+    }
     expect_equal(x$result$f, round(var(hsb$read) / var(hsb$write), 4))
   }
 
@@ -584,7 +591,9 @@ test_that("two variance tests work through both tabs", {
   # grouped tab
   g <- xpl("xpl_ts_var_test", d, variables = "val", group_var = "grp", alternative = "all")
   ref_g <- rlang::inject(ifr_ts_var_test(d, val, group_var = grp, alternative = "all"))
-  expect_identical(g$text, shown(ref_g))
+  showng <- shown(ref_g)
+  expect_identical(g$text[seq_along(showng)], showng)
+  expect_true(any(grepl("Pr(|F| > f)", g$text, fixed = TRUE)))
   fg <- var(d$val[d$grp == "a"]) / var(d$val[d$grp == "b"])
   expect_equal(g$result$lower, round(pf(fg, 2, 2), 4))
   expect_equal(2 * min(g$result$lower, g$result$upper), round(g$result$two_tail, 4),
