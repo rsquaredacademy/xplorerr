@@ -11,7 +11,7 @@ validation_data <- function(model, use_test) {
 
   test <- final_split$test
 
-  validate(need(!is.null(test) && nrow(test) > 0,
+  shiny::validate(need(!is.null(test) && nrow(test) > 0,
     'No test data available. Partition the data and click Partition before selecting "Use test data".'))
 
   namu <- formula(model)[[2]]
@@ -20,7 +20,7 @@ validation_data <- function(model, use_test) {
   if (!resp_name %in% names(test)) {
     # blorr's explicit-data path looks the response up with as.character() on
     # the response call, which cannot address a transformed response
-    validate(need(is.name(namu),
+    shiny::validate(need(is.name(namu),
       'Test-data validation is not available for a transformed response. Use training data or refit with a simple response variable.'))
     test[[resp_name]] <- eval(namu, test, environment(formula(model)))
   }
