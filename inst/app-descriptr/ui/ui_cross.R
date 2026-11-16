@@ -101,18 +101,6 @@ tabPanel('Cross Table', value = 'tab_cross',
 
                 )
 
-            ),
-
-            fluidRow(
-
-                column(12, align = 'center',
-
-                    # h3('Mosaic Bar Plot'),
-                    uiOutput('cross4_title'),
-                    plotOutput('cross_mosaic_plot', height = "500px", width = "75%")
-
-                )
-
             )
 
          )

@@ -62,9 +62,7 @@ tabPanel('Frequency - I', value = 'tab_fqual',
                     br(),
                     verbatimTextOutput('freq_qual'),
                     br(),
-                    plotOutput('qual_vert', height = "500px", width = "75%"),
-                    br(),
-                    plotOutput('qual_horiz')
+                    plotOutput('qual_vert', height = "500px", width = "75%")
 
 
                  )
