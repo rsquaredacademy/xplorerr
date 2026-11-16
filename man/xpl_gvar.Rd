@@ -7,9 +7,9 @@
 xpl_gvar(ln, ly)
 }
 \arguments{
-\item{ln}{A list}
+\item{ln}{A numeric vector of group sizes}
 
-\item{ly}{A list}
+\item{ly}{A numeric vector with one element per group}
 }
 \description{
 Repeat data
