@@ -1,13 +1,19 @@
-model <- eventReactive(input$submit_regress, {
-  data <- final_split$train
-  k <- glm(input$regress_fmla, data = data, family = binomial(link = "logit"))
-  k
+regress_fmla <- reactiveVal(NULL)
+
+observeEvent(input$submit_regress, {
+  regress_fmla(input$regress_fmla)
 })
 
-d_regress <- eventReactive(input$submit_regress, {
+# one fitted model per submitted regression; every tab reuses this fit
+model <- eventReactive(regress_fmla(), {
+  req(regress_fmla())
   data <- final_split$train
-  k <- blr_regress(input$regress_fmla, data = data)
-  k
+  glm(regress_fmla(), data = data, family = binomial(link = "logit"))
+})
+
+# display the same cached fit used downstream
+d_regress <- reactive({
+  blr_regress(model())
 })
 
 r1_title <- eventReactive(input$submit_regress, {

@@ -78,8 +78,36 @@ observeEvent(input$button_filt_yes, {
 
 observeEvent(input$submit_dply_filt, {
 
-  filt_data$p <- filt_data$p %>%
-    filter_(paste(input$dplyr_filter, input$dplyr_filt_op, input$dplyr_filt_val))
+  data <- filt_data$p
+  var  <- input$dplyr_filter
+  op   <- input$dplyr_filt_op
+  val  <- input$dplyr_filt_val
+
+  req(var %in% names(data))
+
+  x <- data[[var]]
+
+  if (is.numeric(x)) {
+    val <- suppressWarnings(as.numeric(val))
+    if (is.na(val)) {
+      showNotification('Please enter a numeric value.', type = 'error')
+      return()
+    }
+  } else {
+    val <- as.character(val)
+  }
+
+  keep <- switch(op,
+    '<'  = x <  val,
+    '>'  = x >  val,
+    '<=' = x <= val,
+    '>=' = x >= val,
+    '==' = x == val,
+    rep(TRUE, length(x))
+  )
+
+  keep[is.na(keep)] <- FALSE
+  filt_data$p <- data[keep, , drop = FALSE]
 
 })
 

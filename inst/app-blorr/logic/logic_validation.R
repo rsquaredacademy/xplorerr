@@ -1,3 +1,33 @@
+# Validation data for the blorr procedures.
+# Training validation uses the package default (the model's stored fitted
+# rows); test validation requires a nonempty test set. blorr's explicit-data
+# path cannot look up a transformed response, so that case is rejected with a
+# message instead of silently falling back to the training data.
+validation_data <- function(model, use_test) {
+
+  if (!isTRUE(use_test)) {
+    return(NULL)
+  }
+
+  test <- final_split$test
+
+  validate(need(!is.null(test) && nrow(test) > 0,
+    'No test data available. Partition the data and click Partition before selecting "Use test data".'))
+
+  namu <- formula(model)[[2]]
+  resp_name <- deparse(namu)
+
+  if (!resp_name %in% names(test)) {
+    # blorr's explicit-data path looks the response up with as.character() on
+    # the response call, which cannot address a transformed response
+    validate(need(is.name(namu),
+      'Test-data validation is not available for a transformed response. Use training data or refit with a simple response variable.'))
+    test[[resp_name]] <- eval(namu, test, environment(formula(model)))
+  }
+
+  test
+}
+
 conf_result <- eventReactive(input$submit_conf, {
   
   if (input$conf_use_prev) {
@@ -7,11 +37,8 @@ conf_result <- eventReactive(input$submit_conf, {
     k <- glm(input$conf_fmla, data = data, family = binomial(link = "logit"))
   }
 
-  if (input$conf_use_test_data) {
-    out <- blr_confusion_matrix(k, cutoff = input$conf_cutoff, data = final_split$test)
-  } else {
-    out <- blr_confusion_matrix(k, cutoff = input$conf_cutoff, data = final_split$train)
-  }
+  out <- blr_confusion_matrix(k, cutoff = input$conf_cutoff,
+    data = validation_data(k, input$conf_use_test_data))
 
   return(out)
   
@@ -42,9 +69,9 @@ hoslem_result <- eventReactive(input$submit_hoslem, {
   }
 
   if (input$hoslem_use_test_data) {
-    out <- blr_test_hosmer_lemeshow(k, data = final_split$test)
+    out <- blr_test_hosmer_lemeshow(k, data = validation_data(k, TRUE))
   } else {
-    out <- blr_test_hosmer_lemeshow(k, data = final_split$train)
+    out <- blr_test_hosmer_lemeshow(k)
   }
 
   return(out)
@@ -66,9 +93,9 @@ lift_result <- eventReactive(input$submit_lift, {
   }
 
   if (input$lift_use_test_data) {
-    out <- blr_gains_table(k, data = final_split$test)
+    out <- blr_gains_table(k, data = validation_data(k, TRUE))
   } else {
-    out <- blr_gains_table(k, data = final_split$train)
+    out <- blr_gains_table(k)
   }
 
   return(out)
@@ -102,9 +129,9 @@ roc_result <- eventReactive(input$submit_roc, {
   }
 
   if (input$roc_use_test_data) {
-    out <- blr_gains_table(k, data = final_split$test)
+    out <- blr_gains_table(k, data = validation_data(k, TRUE))
   } else {
-    out <- blr_gains_table(k, data = final_split$train)
+    out <- blr_gains_table(k)
   }
 
   return(out)
@@ -127,9 +154,9 @@ ks_result <- eventReactive(input$submit_ks, {
   }
 
   if (input$ks_use_test_data) {
-    out <- blr_gains_table(k, data = final_split$test)
+    out <- blr_gains_table(k, data = validation_data(k, TRUE))
   } else {
-    out <- blr_gains_table(k, data = final_split$train)
+    out <- blr_gains_table(k)
   }
 
   return(out)

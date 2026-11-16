@@ -6,11 +6,11 @@ library(stringr)
         lapply(1:ncol, function(i) {
           fluidRow(
             column(3,
-              selectInput(paste("n_col_", i), label = '', width = '150px',
+              selectInput(paste0("n_col_", i), label = '', width = '150px',
                 choices = names(uploadata$t)[i], selected  = names(uploadata$t)[i])
             ),
             column(3,
-              textInput(paste("new_name_", i),
+              textInput(paste0("new_name_", i),
                           label = '',  width = '150px',
                           value = names(uploadata$t)[i])
             ),
@@ -24,13 +24,13 @@ library(stringr)
               conditionalPanel(condition = paste(paste0("input.data_type_", i), "== 'Date'"),
                   column(4, br(), tags$h5('Format')),
                   column(8,
-                   selectInput(paste("date_type_", i),
+                   selectInput(paste0("date_type_", i),
                           label = '',  width = '150px',
                           choices = c('%d %m %y', '%d %m %Y', '%y %m %d', '%Y %m %d', '%d %y %m', '%d %Y %m',
                               '%m %d %y', '%m %d %Y', '%y %d %m', '%Y %d %m', '%m %y %d', '%m %Y %d',
-                              '%d/%m/%y', '%d/%m/%Y', '%y/m /%d', '%Y/%m/%d', '%d/%y/%m', '%d/%Y/%m',
+                              '%d/%m/%y', '%d/%m/%Y', '%y/%m/%d', '%Y/%m/%d', '%d/%y/%m', '%d/%Y/%m',
                               '%m/%d/%y', '%m/%d/%Y', '%y/%d/%m', '%Y/%d/%m', '%m/%y/%d', '%m/%Y/%d',
-                              '%d-%m-%y', '%d-%m-%Y', '%y-m -%d', '%Y-%m-%d', '%d-%y-%m', '%d-%Y-%m',
+                              '%d-%m-%y', '%d-%m-%Y', '%y-%m-%d', '%Y-%m-%d', '%d-%y-%m', '%d-%Y-%m',
                               '%m-%d-%y', '%m-%d-%Y', '%y-%d-%m', '%Y-%d-%m', '%m-%y-%d', '%m-%Y-%d'
                           ),
                           selected = '%Y %m %d')
@@ -68,11 +68,11 @@ library(stringr)
         ncol <- as.integer(ncol(uploadata$t))
 
         collect <- list(lapply(1:ncol, function(i) {
-            input[[paste("new_name_", i)]]
+            input[[paste0("new_name_", i)]]
         }))
 
         colors <- unlist(collect)
-        colnames <- str_replace(colors, " ", "_")
+        colnames <- str_replace_all(colors, " ", "_")
     })
 
     # original <- reactive({
@@ -101,7 +101,7 @@ library(stringr)
     #     ncol <- as.integer(ncol(data()))
 
     #     collect <- list(lapply(1:ncol, function(i) {
-    #         input[[paste("new_name_", i)]]
+    #         input[[paste0("new_name_", i)]]
     #     }))
 
     #     colors <- unlist(collect)
@@ -115,13 +115,18 @@ library(stringr)
 
         for (i in seq_len(n())) {
 
-            if (data_types()[i] == 'Date') {
-                inp <- eval(parse(text = paste0('input$', paste0('date_type_', i))))
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ", ", inp, ")")))
-            } else {
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ")")))
-            }
+            x    <- original()[[save_names()[i]]]
+            type <- data_types()[i]
 
+            out[[i]] <- switch(
+                type,
+                Date      = as.Date(x, format = input[[paste0('date_type_', i)]]),
+                numeric   = as.numeric(x),
+                factor    = as.factor(x),
+                character = as.character(x),
+                integer   = as.integer(x),
+                x
+            )
 
         }
         names(out) <- new_names()

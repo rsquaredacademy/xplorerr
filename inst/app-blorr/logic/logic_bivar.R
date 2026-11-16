@@ -30,8 +30,10 @@ observe({
 })
 
 bivar <- eventReactive(input$submit_bivar, {
-	blorr::blr_bivariate_analysis(data = final_split$train,
-		response = input$resp_bivar, input$var_bivar)
+	do.call(blorr::blr_bivariate_analysis,
+		c(list(data = final_split$train,
+		       response = as.name(as.character(input$resp_bivar))),
+		  lapply(as.character(input$var_bivar), as.name)))
 })
 
 woe_iv <- eventReactive(input$submit_woe, {
@@ -40,20 +42,25 @@ woe_iv <- eventReactive(input$submit_woe, {
 })
 
 woe_iv_2 <- eventReactive(input$submit_woe2, {
-	blorr::blr_woe_iv_stats(data = final_split$train,
-		response = input$resp_woe2, input$var_woe2)
+	do.call(blorr::blr_woe_iv_stats,
+		c(list(data = final_split$train,
+		       response = as.name(as.character(input$resp_woe2))),
+		  lapply(as.character(input$var_woe2), as.name)))
 })
 
 seg_dist <- eventReactive(input$submit_segdist, {
-	blorr::blr_segment_dist(data = final_split$train,
-		response = !! sym(as.character(input$resp_segdist)), 
-		predictor = !! sym(as.character(input$var_segdist)))
+	do.call(blorr::blr_segment_dist,
+		list(data      = final_split$train,
+		     response  = as.name(as.character(input$resp_segdist)),
+		     predictor = as.name(as.character(input$var_segdist))))
 })
 
 twowayseg <- eventReactive(input$submit_2wayseg, {
-	blorr::blr_segment_twoway(data = final_split$train,
-		response = input$resp_2wayseg, variable_1 = input$var1_2wayseg,
-		variable_2 = input$var2_2wayseg)
+	do.call(blorr::blr_segment_twoway,
+		list(data       = final_split$train,
+		     response   = as.name(as.character(input$resp_2wayseg)),
+		     variable_1 = as.name(as.character(input$var1_2wayseg)),
+		     variable_2 = as.name(as.character(input$var2_2wayseg))))
 })
 
 output$bivar_out <- renderPrint({

@@ -1,12 +1,18 @@
-d_regress <- eventReactive(input$submit_regress, {
-	# validate(need((input$regress_fmla != ''), 'Please specify model'))
-  data <- final_split$train
-  k <- ols_regress(input$regress_fmla, data = data)
-  k
+regress_fmla <- reactiveVal(NULL)
+
+observeEvent(input$submit_regress, {
+  regress_fmla(input$regress_fmla)
 })
 
-model <- reactive({
-	d_regress()
+# one fitted model per submitted regression; every tab reuses this fit
+model <- eventReactive(regress_fmla(), {
+  req(regress_fmla())
+  data <- final_split$train
+  lm(regress_fmla(), data = data)
+})
+
+d_regress <- reactive({
+  ols_regress(model())
 })
 
 r1_title <- eventReactive(input$submit_regress, {
@@ -23,8 +29,6 @@ output$regress_out <- renderPrint({
 
 
 # main regression
-all_use_n <- eventReactive(input$submit_regress, {
-  data <- final_split$train
-  k <- lm(input$regress_fmla, data = data)
-  k
+all_use_n <- reactive({
+  model()
 })

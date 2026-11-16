@@ -4,8 +4,19 @@ d_het_bp <- eventReactive(input$submit_het_bp, {
     data <- final_split$train
 })
 
+# heteroskedasticity test variable choices: keep matrix dimensions and drop
+# only a real intercept column
+mm_names <- function(model) {
+  mm  <- model.matrix(model)
+  int <- attr(model$terms, "intercept")
+  if (!is.null(int) && int == 1L && "(Intercept)" %in% colnames(mm)) {
+    mm <- mm[, colnames(mm) != "(Intercept)", drop = FALSE]
+  }
+  colnames(mm)
+}
+
 mnames <- eventReactive(input$submit_regress, {
-    k <- colnames(model.matrix(model()$model)[, -1])
+    k <- mm_names(all_use_n())
     k
 })
 
@@ -16,7 +27,7 @@ het_bp_mod <- eventReactive(input$submit_het_bp, {
 })
 
 bpvars <- eventReactive(input$submit_het_bp, {
-    k <- colnames(model.matrix(het_bp_mod())[, -1])
+    k <- mm_names(het_bp_mod())
     k
 })
 
@@ -76,7 +87,7 @@ het_f_mod <- eventReactive(input$submit_het_f, {
 })
 
 fvars <- eventReactive(input$submit_het_f, {
-    k <- colnames(model.matrix(het_f_mod())[, -1])
+    k <- mm_names(het_f_mod())
     k
 })
 
@@ -136,7 +147,7 @@ het_score_mod <- eventReactive(input$submit_het_score, {
 })
 
 scorevars <- eventReactive(input$submit_het_score, {
-    k <- colnames(model.matrix(het_score_mod())[, -1])
+    k <- mm_names(het_score_mod())
     k
 })
 
@@ -289,8 +300,9 @@ observeEvent(input$submit_part_train_per, {
 d_bartest <- eventReactive(input$submit_bartest, {
 	# validate(need((input$var_bartest != ''), 'Please select variables'))
   req(input$var_bartest)
-  data <- final_split$train[, c(input$var_bartest)]
-  ols_test_bartlett(data)
+  validate(need(length(input$var_bartest) >= 2,
+    'Please specify at least two variables.'))
+  ols_test_bartlett(final_split$train, input$var_bartest)
 })
 
 output$bartest_out <- renderPrint({
@@ -301,9 +313,8 @@ d_bartestg <- eventReactive(input$submit_bartestg, {
 	# validate(need((input$var_bartestg1 != '' & input$var_bartestg2 != ''), 'Please select variables'))
   req(input$var_bartestg1)
   req(input$var_bartestg2)
-  data <- final_split$train[, c(input$var_bartestg1, input$var_bartestg2)]
-  k <- ols_test_bartlett(data[, 1], group_var = data[, 2])
-  k
+  ols_test_bartlett(final_split$train, input$var_bartestg1,
+    group_var = input$var_bartestg2)
 })
 
 output$bartestg_out <- renderPrint({
@@ -313,9 +324,19 @@ output$bartestg_out <- renderPrint({
 
 d_bartmod <- eventReactive(input$submit_bartestf, {
 	# validate(need((input$bartest_fmla != ''), 'Please specify a model.'))
-	data <- final_split$train
-  k <- lm(input$bartest_fmla, data = data)
-  ols_test_bartlett(k)
+  req(input$bartest_fmla)
+  fmla <- stats::as.formula(input$bartest_fmla)
+  validate(need(length(fmla) == 3L && is.name(fmla[[3]]),
+    'Please specify a formula of the form response ~ group.'))
+  resp <- as.character(fmla[[2]])
+  grp  <- as.character(fmla[[3]])
+  validate(need(resp %in% names(final_split$train) && grp %in% names(final_split$train),
+    'The response and grouping variables must be columns of the training data.'))
+  g <- final_split$train[[grp]]
+  gtab <- table(g)
+  validate(need(length(gtab) >= 2 && all(gtab >= 2),
+    'The right-hand side of the formula must be a grouping variable with at least two observations per group.'))
+  ols_test_bartlett(final_split$train, resp, group_var = grp)
 })
 
 # bartmod <- reactive({

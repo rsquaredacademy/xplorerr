@@ -87,10 +87,10 @@ output$ui_inflobslink <- renderUI({
             onclick ="window.open('https://olsrr.rsquaredacademy.com/reference/ols_plot_resid_stud.html', '_blank')")
         )
       )
-    } else if (input$inflobs_select == "Studentized Residual Chart") {
+    } else if (input$inflobs_select == "Standardized Residual Chart") {
       fluidRow(
         column(6, align = 'left',
-          h4('Studentized Residual Chart'),
+          h4('Standardized Residual Chart'),
           p('Graph for identifying outliers.')
         ),
         column(6, align = 'right',
@@ -185,7 +185,7 @@ output$ui_inflobsfmla <- renderUI({
             bsTooltip("studres_fmla", "Specify model formula",
                       "left", options = list(container = "body")))
       )
-    } else if (input$inflobs_select == "Studentized Residual Chart") {
+    } else if (input$inflobs_select == "Standardized Residual Chart") {
       fluidRow(
         column(2, align = 'right', br(), h5('Model Formula:')),
         column(10, align = 'left',
@@ -279,7 +279,7 @@ output$ui_inflobssubmit <- renderUI({
           bsTooltip("submit_cprp_plot", "Click here to view regression result.",
                         "bottom", options = list(container = "body")))
       )
-    } else if (input$inflobs_select == "Studentized Residual Chart") {
+    } else if (input$inflobs_select == "Standardized Residual Chart") {
       fluidRow(
           column(12, align = 'center',
           br(),
@@ -382,7 +382,7 @@ output$ui_inflobsprev <- renderUI({
                     "left", options = list(container = "body"))
       )
     )
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
+  } else if (input$inflobs_select == "Standardized Residual Chart") {
     fluidRow(
       column(2, align = 'right', br(), h5('Use previous model:')),
       column(2, align = 'left', br(),
@@ -536,7 +536,7 @@ output$ui_inflobsplot <- renderUI({
     column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
   } else if (input$inflobs_select == "Studentized Residual Plot") {
    column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
+  } else if (input$inflobs_select == "Standardized Residual Chart") {
     column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
   } else if (input$inflobs_select == "Hadi Plot") {
     column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
@@ -560,7 +560,7 @@ output$ui_inflobsprint <- renderUI({
     column(12, align = 'center', verbatimTextOutput('inflobs'))
   } else if (input$inflobs_select == "Studentized Residual Plot") {
    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
+  } else if (input$inflobs_select == "Standardized Residual Chart") {
     column(12, align = 'center', verbatimTextOutput('inflobs'))
   } else if (input$inflobs_select == "Hadi Plot") {
     column(12, align = 'center', verbatimTextOutput('inflobs'))
@@ -693,7 +693,7 @@ output$inflobs <- renderPrint({
   } else if (input$inflobs_select == "Studentized Residual Plot") {
     k <- result_srplot()
     k
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
+  } else if (input$inflobs_select == "Standardized Residual Chart") {
     k <- result_srchart()
     k
   }
