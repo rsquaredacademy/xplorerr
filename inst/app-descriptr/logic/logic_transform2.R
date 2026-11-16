@@ -31,7 +31,7 @@ library(stringr)
               conditionalPanel(condition = paste(paste0("input.data_type_", i), "== 'Date'"),
                   column(4, br(), tags$h5('Format')),
                   column(8,
-                   selectInput(paste("date_type_", i),
+                   selectInput(paste0("date_type_", i),
                           label = '',  width = '150px',
                           choices = c('%d %m %y', '%d %m %Y', '%y %m %d', '%Y %m %d', '%d %y %m', '%d %Y %m',
                               '%m %d %y', '%m %d %Y', '%y %d %m', '%Y %d %m', '%m %y %d', '%m %Y %d',

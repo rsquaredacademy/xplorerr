@@ -63,12 +63,18 @@ observeEvent(input$submit_part_train_per, {
 
 
 output$barly2_plot_1 <- plotly::renderPlotly({
+  shiny::validate(shiny::need(
+    input$barly2_select_x != input$barly2_select_y,
+    'Choose two different variables.'))
   barly2(data = final_split$train, x = input$barly2_select_x, 
     y = input$barly2_select_y, title = input$barly2_title, 
     x_title = input$barly2_xlabel, y_title = input$barly2_ylabel)
 })
 
 output$hibar2_plot_1 <- highcharter::renderHighchart({
+  shiny::validate(shiny::need(
+    input$hibar2_select_x != input$hibar2_select_y,
+    'Choose two different variables.'))
   bibar(data = final_split$train, x = input$hibar2_select_x, 
     y = input$hibar2_select_y, horizontal = input$hibar2_horiz,
     stacked = input$hibar2_stack)

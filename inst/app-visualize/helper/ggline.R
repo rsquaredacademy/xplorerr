@@ -50,9 +50,10 @@ ggline <- function(data, x, columns, cols = 'black', theme = "Default",
 
   for (i in n) {
     p <- p +
-      geom_line(aes(x = x, y = column[[i]]),
-                           color = cols[[i]], alpha = alphas[[i]],
-                           linetype = ltypes[[i]], linewidth = sizes[[i]])
+      geom_line(data = column,
+                aes(x = x, y = .data[[nam[[i]]]]),
+                color = cols[[i]], alpha = alphas[[i]],
+                linetype = ltypes[[i]], linewidth = sizes[[i]])
   }
   
   if (yaxlimit) {

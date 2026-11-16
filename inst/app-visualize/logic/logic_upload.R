@@ -157,7 +157,7 @@ observeEvent(input$mtcars_data, {
 })
 
 observeEvent(input$hsb_data, {
-  sampdata$s <- hsb
+  sampdata$s <- xplorerr::hsb
 })
 
 observeEvent(input$mpg_data, {

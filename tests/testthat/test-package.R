@@ -79,7 +79,7 @@ test_that("each launcher checks exactly the packages its app loads", {
 
   for (i in seq_along(apps)) {
     dir <- system.file(paste0("app-", apps[i]), package = "xplorerr")
-    used <- setdiff(app_packages(dir), c("shiny", "Rcpp"))
+    used <- setdiff(app_packages(dir), c("shiny", "Rcpp", "xplorerr"))
     checked <- launcher_packages(getExportedValue("xplorerr", launchers[i]))
 
     expect_setequal(checked, used)
