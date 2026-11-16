@@ -115,13 +115,14 @@ library(stringr)
 
         for (i in seq_len(n())) {
 
-            if (data_types()[i] == 'Date') {
-                inp <- eval(parse(text = paste0('input$', paste0('date_type_', i))))
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ", ", inp, ")")))
-            } else {
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ")")))
-            }
+            col  <- original()[[save_names()[i]]]
+            type <- data_types()[i]
 
+            if (type == 'Date') {
+                out[[i]] <- as.Date(col, format = input[[paste0('date_type_', i)]])
+            } else {
+                out[[i]] <- do.call(paste0("as.", type), list(col))
+            }
 
         }
         names(out) <- new_names()
