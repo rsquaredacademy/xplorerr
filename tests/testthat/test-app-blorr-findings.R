@@ -1,6 +1,6 @@
-# Tests for the logistic app findings H3, H4, H5, H8, H10, M6, the shared
-# Transform step, and the app = package checks for the blorr printer findings
-# M5/M7 (those two stay in blorr; the app displays the package output as-is).
+# Tests for the logistic app findings H3, H4, H5, H8, H10, M6, the display
+# fixes M5/M7 (blorr 0.3.2's association % and segment printers), the shared
+# Transform step and its L2 type choices.
 #
 # Drive the app logic with shiny::testServer() and assert displayed values
 # against blorr develop / base R.
@@ -243,7 +243,7 @@ test_that("M6: transformed response validates on training and test data", {
   })
 })
 
-test_that("M5: the app prints blorr's association table unchanged (blorr defect)", {
+test_that("M5: the association table shows the blorr proportions as percentages", {
   srv <- function(input, output, session) {
     final_split <- shiny::reactiveValues(train = mtcars, test = NULL)
     source(file.path(app_dir, "logic/logic_regress.R"), local = TRUE)
@@ -251,18 +251,41 @@ test_that("M5: the app prints blorr's association table unchanged (blorr defect)
 
   shiny::testServer(srv, {
     session$setInputs(regress_fmla = "am ~ wt + hp", submit_regress = 1)
-    app_out <- capture.output(print(d_regress()))
-    pkg_out <- capture.output(print(blorr::blr_regress(
-      glm(am ~ wt + hp, mtcars, family = binomial(link = "logit")))))
-    from_assoc <- function(x) {
-      x[seq(which(grepl("Association of Predicted", x, fixed = TRUE))[1],
-            length(x))]
+
+    m <- glm(am ~ wt + hp, mtcars, family = binomial(link = "logit"))
+    cord <- blorr::blr_regress(m)$blr_cord
+    expect_equal(cord$pairs, 247)
+    expect_equal(round(cord$concordance * cord$pairs), 243)
+    expect_equal(round(cord$discordance * cord$pairs), 4)
+
+    shown <- output$regress_out
+    expect_type(shown, "character")
+    lines <- xpl_lines(shown)
+    cell <- function(label) {
+      line <- grep(label, lines, fixed = TRUE, value = TRUE)[1]
+      as.numeric(sub(paste0(".*", label, "\\s+([0-9.]+).*"), "\\1", line))
     }
-    expect_identical(from_assoc(app_out), from_assoc(pkg_out))
+
+    # % Concordant / % Discordant are 100 x the proportions the object stores:
+    # 243 of 247 pairs (98.3806%) and 4 of 247 (1.6194%)
+    expect_equal(cell("% Concordant"), 98.3806, tolerance = 1e-4)
+    expect_equal(cell("% Discordant"), 1.6194, tolerance = 1e-4)
+    expect_equal(cell("% Tied"), 0)
+    expect_equal(cell("% Concordant"), cord$concordance * 100, tolerance = 1e-4)
+    expect_equal(cell("% Discordant"), cord$discordance * 100, tolerance = 1e-4)
+
+    # the other association cells are printed unchanged
+    expect_equal(cell("Pairs"), 247)
+    expect_equal(cell("Somers' D"), cord$somers_d, tolerance = 1e-4)
+    expect_equal(cell("Gamma"), cord$gamma, tolerance = 1e-4)
+    expect_equal(cell("Tau-a"), cord$tau, tolerance = 1e-4)
+
+    # the display does not change the fit other tabs reuse
+    expect_equal(d_regress()$blr_cord, blorr::blr_regress(m)$blr_cord)
   })
 })
 
-test_that("M7: the app prints blorr's segment tables unchanged (blorr defect)", {
+test_that("M7: segment tables show the factor levels and the selected names", {
   d <- as.data.frame(descriptr::mtcarz)
   srv <- function(input, output, session) {
     final_split <- shiny::reactiveValues(train = d, test = NULL)
@@ -271,15 +294,107 @@ test_that("M7: the app prints blorr's segment tables unchanged (blorr defect)", 
 
   shiny::testServer(srv, {
     session$setInputs(resp_segdist = "am", var_segdist = "cyl", submit_segdist = 1)
-    app_out <- capture.output(print(seg_dist()))
-    pkg_out <- capture.output(print(blorr::blr_segment_dist(d, am, cyl)))
-    expect_identical(app_out, pkg_out)
+    exp <- blorr::blr_segment_dist(d, am, cyl)
+
+    lines <- xpl_lines(output$segdist_out)
+    lines <- lines[nzchar(lines) & lines != "Event Segmentation"]
+    expect_false(any(grepl("pred", lines)))
+
+    # the predictor's own name heads the segment column
+    expect_equal(strsplit(trimws(lines[1]), "\\s+")[[1]],
+                 c("cyl", "n", "1s", "n%", "1s%"))
+
+    body <- strsplit(trimws(lines[-1]), "\\s+")
+    expect_equal(vapply(body, `[`, character(1), 1), c("4", "6", "8"))
+    got <- t(vapply(body, function(x) as.numeric(x[-1]), numeric(4)))
+    expect_equal(unname(got[, 1]), exp$dist_table$n)
+    expect_equal(unname(got[, 2]), exp$dist_table[["1s"]])
+    expect_equal(unname(got[, 1]), c(11, 7, 14))
+    expect_equal(unname(got[, 2]), c(8, 3, 2))
+    # n% / 1s% are the object's fractions on the percentage scale
+    expect_equal(unname(got[, 3]), exp$dist_table[["n%"]] * 100, tolerance = 1e-8)
+    expect_equal(unname(got[, 4]), exp$dist_table[["1s%"]] * 100, tolerance = 1e-8)
+
+    # the plot now carries the predictor's name instead of "pred"
+    p <- plot(seg_dist(), title = "cyl", print_plot = FALSE)
+    expect_equal(p$labels$title, "cyl")
 
     session$setInputs(resp_2wayseg = "am", var1_2wayseg = "cyl",
                       var2_2wayseg = "gear", submit_2wayseg = 1)
-    app_out <- capture.output(print(twowayseg()))
-    pkg_out <- capture.output(print(blorr::blr_segment_twoway(d, am, cyl, gear)))
-    expect_identical(app_out, pkg_out)
+    exp2 <- blorr::blr_segment_twoway(d, am, cyl, gear)
+
+    lines <- xpl_lines(output$twowayseg_out)
+    # top header = the second grouping variable, left header = the first
+    expect_equal(trimws(lines[1]), "gear")
+    head_row <- strsplit(trimws(lines[2]), "\\s+")[[1]]
+    expect_equal(head_row, c("cyl", "3", "4", "5"))
+
+    body <- strsplit(trimws(lines[-(1:2)]), "\\s+")
+    expect_equal(vapply(body, `[`, character(1), 1), c("4", "6", "8"))
+    got <- t(vapply(body, function(x) as.numeric(x[-1]), numeric(3)))
+    expect_equal(unname(got), unname(unclass(exp2$twoway_segment)))
+  })
+
+  # a factor whose level names are not its codes
+  d2 <- d
+  d2$band <- factor(c("low", "mid", "high")[match(d$cyl, c(4, 6, 8))],
+                    levels = c("low", "mid", "high"))
+  srv2 <- function(input, output, session) {
+    final_split <- shiny::reactiveValues(train = d2, test = NULL)
+    source(file.path(app_dir, "logic/logic_bivar.R"), local = TRUE)
+  }
+
+  shiny::testServer(srv2, {
+    session$setInputs(resp_segdist = "am", var_segdist = "band", submit_segdist = 1)
+    lines <- xpl_lines(output$segdist_out)
+    lines <- lines[nzchar(lines) & lines != "Event Segmentation"]
+    expect_equal(strsplit(trimws(lines[1]), "\\s+")[[1]][1], "band")
+    expect_equal(
+      vapply(strsplit(trimws(lines[-1]), "\\s+"), `[`, character(1), 1),
+      c("low", "mid", "high")
+    )
+  })
+})
+
+test_that("L2: Transform offers and keeps logical, ordered and POSIXct columns", {
+  d <- data.frame(
+    flag  = c(TRUE, FALSE, TRUE),
+    grade = factor(c("x", "y", "x"), levels = c("x", "y"), ordered = TRUE),
+    when  = as.POSIXct(c("2020-01-01 10:00", "2020-01-02 10:00",
+                         "2020-01-03 10:00"))
+  )
+  srv <- function(input, output, session) {
+    uploadata <- shiny::reactiveValues(t = d)
+    source(file.path(app_dir, "logic/logic_transform2.R"), local = TRUE)
+  }
+
+  shiny::testServer(srv, {
+    expect_true(all(c("logical", "ordered", "POSIXct") %in% xpl_data_types))
+    expect_equal(xpl_default_data_type(d$flag), "logical")
+    expect_equal(xpl_default_data_type(d$grade), "ordered")
+    expect_equal(xpl_default_data_type(d$when), "POSIXct")
+
+    # the UI really offers those choices (a missing choice means
+    # "numeric", i.e. TRUE becomes 1)
+    html <- paste(as.character(output$trans_try), collapse = "\n")
+    for (type in c("logical", "ordered", "POSIXct")) {
+      expect_match(html, paste0('value="', type, '"'), fixed = TRUE)
+    }
+
+    # and converting with the defaults the UI selects keeps the columns
+    # instead of turning them into integer codes
+    session$setInputs(
+      n_col_1 = "flag", new_name_1 = "flag", data_type_1 = "logical",
+      n_col_2 = "grade", new_name_2 = "grade", data_type_2 = "ordered",
+      n_col_3 = "when", new_name_3 = "when", data_type_3 = "POSIXct",
+      apply_changes = 1
+    )
+    out <- final()
+    expect_identical(out$flag, d$flag)
+    expect_true(is.ordered(out$grade))
+    expect_equal(levels(out$grade), c("x", "y"))
+    expect_s3_class(out$when, "POSIXct")
+    expect_equal(as.numeric(out$when), as.numeric(d$when))
   })
 })
 
