@@ -1,6 +1,4 @@
 source("xpl-helpers.R")
-source("xpl-output.R")
-source("xpl-format.R")
 
 observe({
     updateSelectInput(session, 'var_chigof', choices = names(data()))
