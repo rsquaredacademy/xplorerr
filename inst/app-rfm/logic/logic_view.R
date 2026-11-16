@@ -1,4 +1,4 @@
-output$table <- renderDataTable({
+output$table <- DT::renderDT({
  	final_sel$a
 })
 

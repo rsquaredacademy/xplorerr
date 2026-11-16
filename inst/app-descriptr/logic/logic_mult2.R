@@ -1,12 +1,9 @@
 output$mult2 <- renderPrint({
-	num_data <- final_split$train[, sapply(final_split$train, is.factor)]
+	num_data <- xpl_factor_data(final_split$train)
   # validate(need(!is.null(dim(num_data)), 'Data must have at least 3 factor variables.'))
-  if (is.null(dim(num_data))) {
-    out <- NULL
-  } else if (ncol(num_data) < 3) {
-    out <- NULL
+  if (ncol(num_data) < 3) {
+    cat('Data must have at least 3 factor variables.\n')
   } else {
     ds_auto_cross_table(final_split$train)  
   }
 })
-

@@ -1,92 +1,29 @@
-# descriptive statistics
-# observe({
+xpl_update_group_summary <- function(data) {
+    fact_data <- xpl_factor_data(data)
+    num_data <- xpl_numeric_data(data)
 
-#     updateSelectInput(session,
-#                       inputId = "var_group",
-#                       choices = names(data()),
-#                       selected = '')
-
-#     updateSelectInput(session,
-#                       inputId = "var_grp_summary",
-#                       choices = names(data()),
-#                       selected = '')
-
-# })
-
-observeEvent(input$finalok, {
-
-    num_data <- final_split$train[, sapply(final_split$train, is.numeric)]
-    fact_data <- final_split$train[, sapply(final_split$train, is.factor)]
-
-    if (is.null(dim(fact_data))) {
-      k <- final_split$train %>% map(is.factor) %>% unlist()
-      j <- names(which(k == TRUE))
-      f_data <- tibble::as_data_frame(fact_data)
-      colnames(f_data) <- j
-      updateSelectInput(session,
-                        inputId = "var_group",
-                        choices = names(f_data))
+    if (ncol(fact_data) < 1) {
+      updateSelectInput(session, inputId = "var_group", choices = '')
     } else {
-      updateSelectInput(session,
-                      inputId = "var_group",
+      updateSelectInput(session, inputId = "var_group",
                       choices = names(fact_data))
-
     }
 
-    if (is.null(dim(num_data))) {
-        k <- final_split$train %>% map(is.numeric) %>% unlist()
-        j <- names(which(k == TRUE))
-        numdata <- tibble::as_data_frame(num_data)
-        colnames(numdata) <- j
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = names(numdata), selected = names(numdata)[1])
-      } else if (ncol(num_data) < 1) {
+    if (ncol(num_data) < 1) {
         updateSelectInput(session, inputId = "var_grp_summary",
           choices = '', selected = '')
       } else {
         updateSelectInput(session, inputId = "var_grp_summary",
           choices = names(num_data), selected = names(num_data)[1])
       }
+}
 
-
+observeEvent(input$finalok, {
+    xpl_update_group_summary(final_split$train)
 })
 
 observeEvent(input$submit_part_train_per, {
-
-    num_data <- final_split$train[, sapply(final_split$train, is.numeric)]
-    fact_data <- final_split$train[, sapply(final_split$train, is.factor)]
-
-    if (is.null(dim(fact_data))) {
-      k <- final_split$train %>% map(is.factor) %>% unlist()
-      j <- names(which(k == TRUE))
-      f_data <- tibble::as_data_frame(fact_data)
-      colnames(f_data) <- j
-      updateSelectInput(session,
-                        inputId = "var_group",
-                        choices = names(f_data))
-    } else {
-      updateSelectInput(session,
-                      inputId = "var_group",
-                      choices = names(fact_data))
-
-    }
-
-    if (is.null(dim(num_data))) {
-        k <- final_split$train %>% map(is.numeric) %>% unlist()
-        j <- names(which(k == TRUE))
-        numdata <- tibble::as_data_frame(num_data)
-        colnames(numdata) <- j
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = names(numdata), selected = names(numdata)[1])
-      } else if (ncol(num_data) < 1) {
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = '', selected = '')
-      } else {
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = names(num_data), selected = names(num_data)[1])
-      }
-
-
+    xpl_update_group_summary(final_split$train)
 })
 
 
@@ -121,4 +58,3 @@ output$group_summary <- renderPrint({
 output$box_group_summary <- renderPlot({
   plot(gsummary_out())
 })
-

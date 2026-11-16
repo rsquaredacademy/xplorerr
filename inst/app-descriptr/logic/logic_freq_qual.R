@@ -1,37 +1,22 @@
-observeEvent(input$finalok, {
-    num_data <- final_split$train[, sapply(final_split$train, is.factor)]
-    if (is.null(dim(num_data))) {
-      k <- final_split$train %>% map(is.factor) %>% unlist()
-      j <- names(which(k == TRUE))
-      f_data <- tibble::as_data_frame(num_data)
-      colnames(f_data) <- j
-      updateSelectInput(session,
-                        inputId = "var_table",
-                        choices = names(f_data))
-    } else {
-      updateSelectInput(session,
-                      inputId = "var_table",
-                      choices = names(num_data))
+xpl_factor_data <- function(data) {
+  data[, vapply(data, is.factor, logical(1)), drop = FALSE]
+}
 
-    }
+xpl_update_freq_qual <- function(data) {
+  f_data <- xpl_factor_data(data)
+  if (ncol(f_data) < 1) {
+    updateSelectInput(session, inputId = "var_table", choices = '')
+  } else {
+    updateSelectInput(session, inputId = "var_table", choices = names(f_data))
+  }
+}
+
+observeEvent(input$finalok, {
+  xpl_update_freq_qual(final_split$train)
 })
 
 observeEvent(input$submit_part_train_per, {
-    num_data <- final_split$train[, sapply(final_split$train, is.factor)]
-    if (is.null(dim(num_data))) {
-      k <- final_split$train %>% map(is.factor) %>% unlist()
-      j <- names(which(k == TRUE))
-      f_data <- tibble::as_data_frame(num_data)
-      colnames(f_data) <- j
-      updateSelectInput(session,
-                        inputId = "var_table",
-                        choices = names(f_data))
-    } else {
-      updateSelectInput(session,
-                      inputId = "var_table",
-                      choices = names(num_data))
-
-    }
+  xpl_update_freq_qual(final_split$train)
 })
 
 # selected data
@@ -64,4 +49,3 @@ output$freq_qual <- renderPrint({
 output$qual_vert <- renderPlot({
     plot(fqual_out())
 })
-

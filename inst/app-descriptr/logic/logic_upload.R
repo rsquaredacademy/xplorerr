@@ -133,11 +133,6 @@ ext_type <- reactive({
 # choosing sample data
 sampdata <- reactiveValues(s = NULL)
 
-observeEvent(input$german_data, {
-  data("GermanCredit")
-  sampdata$s <- GermanCredit
-})
-
 observeEvent(input$iris_data, {
   sampdata$s <- iris
 })
