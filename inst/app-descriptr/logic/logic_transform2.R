@@ -1,5 +1,12 @@
 library(stringr)
 
+    xpl_data_types <- c('numeric', 'factor', 'Date', 'character', 'integer', 'ordered', 'logical', 'POSIXct')
+
+    xpl_default_data_type <- function(x) {
+        hit <- intersect(class(x), xpl_data_types)
+        if (length(hit) > 0) hit[1] else xpl_data_types[1]
+    }
+
     output$trans_try <- renderUI({
         ncol <- as.integer(ncol(uploadata$t))
 
@@ -17,8 +24,8 @@ library(stringr)
             column(3,
               selectInput(paste0("data_type_", i),
                           label = '',  width = '150px',
-                          choices = c('numeric', 'factor', 'Date', 'character', 'integer'),
-                          selected = class(uploadata$t[[i]]))
+                          choices = xpl_data_types,
+                          selected = xpl_default_data_type(uploadata$t[[i]]))
             ),
             column(3,
               conditionalPanel(condition = paste(paste0("input.data_type_", i), "== 'Date'"),
@@ -28,9 +35,9 @@ library(stringr)
                           label = '',  width = '150px',
                           choices = c('%d %m %y', '%d %m %Y', '%y %m %d', '%Y %m %d', '%d %y %m', '%d %Y %m',
                               '%m %d %y', '%m %d %Y', '%y %d %m', '%Y %d %m', '%m %y %d', '%m %Y %d',
-                              '%d/%m/%y', '%d/%m/%Y', '%y/m /%d', '%Y/%m/%d', '%d/%y/%m', '%d/%Y/%m',
+                              '%d/%m/%y', '%d/%m/%Y', '%y/%m/%d', '%Y/%m/%d', '%d/%y/%m', '%d/%Y/%m',
                               '%m/%d/%y', '%m/%d/%Y', '%y/%d/%m', '%Y/%d/%m', '%m/%y/%d', '%m/%Y/%d',
-                              '%d-%m-%y', '%d-%m-%Y', '%y-m -%d', '%Y-%m-%d', '%d-%y-%m', '%d-%Y-%m',
+                              '%d-%m-%y', '%d-%m-%Y', '%y-%m-%d', '%Y-%m-%d', '%d-%y-%m', '%d-%Y-%m',
                               '%m-%d-%y', '%m-%d-%Y', '%y-%d-%m', '%Y-%d-%m', '%m-%y-%d', '%m-%Y-%d'
                           ),
                           selected = '%Y %m %d')
@@ -68,11 +75,13 @@ library(stringr)
         ncol <- as.integer(ncol(uploadata$t))
 
         collect <- list(lapply(1:ncol, function(i) {
-            input[[paste("new_name_", i)]]
+            nm <- input[[paste("new_name_", i)]]
+            if (is.null(nm) || !nzchar(nm)) nm <- save_names()[i]
+            nm
         }))
 
         colors <- unlist(collect)
-        colnames <- str_replace(colors, " ", "_")
+        colnames <- gsub(" ", "_", colors, fixed = TRUE)
     })
 
     # original <- reactive({
@@ -115,11 +124,20 @@ library(stringr)
 
         for (i in seq_len(n())) {
 
-            if (data_types()[i] == 'Date') {
-                inp <- eval(parse(text = paste0('input$', paste0('date_type_', i))))
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ", ", inp, ")")))
+            name <- save_names()[i]
+            type <- input[[paste0("data_type_", i)]]
+            if (is.null(type) || !type %in% xpl_data_types) {
+                type <- xpl_default_data_type(original()[[name]])
+            }
+
+            if (identical(type, 'Date')) {
+                format <- input[[paste0('date_type_', i)]]
+                if (is.null(format) || !nzchar(format)) format <- '%Y %m %d'
+                out[[i]] <- as.Date(original()[[name]], format = format)
+            } else if (identical(type, 'POSIXct')) {
+                out[[i]] <- as.POSIXct(original()[[name]])
             } else {
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ")")))
+                out[[i]] <- do.call(paste0('as.', type), list(original()[[name]]))
             }
 
 
