@@ -213,6 +213,12 @@ observeEvent(input$submit_rfm_customer_score_2, {
   rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
+observeEvent(input$rfm_hist_metric, {
+  if (!is.null(rfm_final_score$a)) {
+    rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
+  }
+}, ignoreInit = TRUE)
+
 output$plot_histogram <- renderPlot({
   print(rfm_histogram_generate$a)
 })

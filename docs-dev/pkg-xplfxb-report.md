@@ -93,7 +93,7 @@ Legend: FIXED = changed in this branch; NOT FIXED = why; NOT A BUG = why.
 | M2 | M | FIXED | H3/M2: segmentation ... (asserts the rendered HTML table) | `logic_segments.R:152-157`, `inst/app-rfm/ui/ui_segment_size.R:19` (`renderTable`/`tableOutput`, no kableExtra) |
 | M3 | M | FIXED | M3: the median plots build for 1, 2 and 10 segments | `logic_segments.R:159-178` (`rfm_plot_median_*()`) |
 | M4 | M | FIXED | M4: the German Credit sample button is gone | `inst/app-descriptr/ui/ui_datasamples.R:15-33`, `logic_upload.R` (button and observer removed) |
-| M5 | M | FIXED | M5: the histogram shows the selected metric | `logic_rfm_score.R:162-187`, `inst/app-rfm/ui/ui_rfm_histogram.R:14-24` (metric selector) |
+| M5 | M | FIXED | M5: the histogram shows the selected metric | `logic_rfm_score.R:162-197`, `inst/app-rfm/ui/ui_rfm_histogram.R:14-24` (metric selector; changing it re-renders the histogram) |
 | M6 | M | FIXED | covered by the two H5 tests (no NA, exact endpoints) | `logic_freq_quant.R:6-39, 47-62` (`na.rm = TRUE`, data-derived `step`) |
 | M7 | M | FIXED | H4/M7: Date columns and non-syntactic names convert | `logic_transform2.R:76-90, 113-152` |
 | M8 | M | NOT FIXED (engine) | — | `vistributions` 0.2.1 truncates fractional df; fixed in 0.2.2 |

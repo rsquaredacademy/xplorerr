@@ -311,6 +311,13 @@ testthat::test_that("M5: the histogram shows the selected metric", {
       expect_equal(rfm_histogram_generate$a$labels$title, ref$labels$title)
       expect_match(rfm_histogram_generate$a$labels$title, metric,
         ignore.case = TRUE)
+
+      # changing the metric re-renders the histogram without another Submit
+      session$setInputs(rfm_hist_metric = if (metric == "monetary") "recency" else "monetary")
+      expect_equal(rfm_histogram_generate$a$labels$title,
+        rfm_plot_histogram(comp_rfm_transaction_score(),
+          metric = if (metric == "monetary") "recency" else "monetary",
+          print_plot = FALSE)$labels$title)
     })
   }
 })
