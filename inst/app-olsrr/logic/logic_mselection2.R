@@ -750,12 +750,12 @@ output$bestsub_plot <- renderPlot({
 
 stepwise_model <- eventReactive(input$submit_stepwise, {
   if (input$step_use_prev) {
-    ols_step_both_p(all_use_n(), input$stepwise_pent, input$stepwise_prem,
-      as.logical(input$stepwise_details))
+    ols_step_both_p(all_use_n(), p_enter = input$stepwise_pent,
+      p_remove = input$stepwise_prem, details = as.logical(input$stepwise_details))
   } else {
     model <- lm(input$stepwise_fmla, data = final_split$train)
-    ols_step_both_p(model, input$stepwise_pent, input$stepwise_prem,
-      as.logical(input$stepwise_details))
+    ols_step_both_p(model, p_enter = input$stepwise_pent,
+      p_remove = input$stepwise_prem, details = as.logical(input$stepwise_details))
   }
 })
 
@@ -786,12 +786,12 @@ output$stepwise_plot <- renderPlot({
 
 forward_model <- eventReactive(input$submit_forward, {
   if (input$stepf_use_model) {
-    ols_step_forward_p(all_use_n(), input$forward_pent,
-      as.logical(input$forward_details))
+    ols_step_forward_p(all_use_n(), p_val = input$forward_pent,
+      details = as.logical(input$forward_details))
   } else {
     model <- lm(input$forward_fmla, data = final_split$train)
-    ols_step_forward_p(model, input$forward_pent,
-      as.logical(input$forward_details))
+    ols_step_forward_p(model, p_val = input$forward_pent,
+      details = as.logical(input$forward_details))
   }
 })
 
@@ -823,12 +823,12 @@ output$forward_plot <- renderPlot({
 
 backward_model <- eventReactive(input$submit_backward, {
   if (input$stepb_use_model) {
-    ols_step_backward_p(all_use_n(), input$backward_prem,
-      as.logical(input$backward_details))
+    ols_step_backward_p(all_use_n(), p_val = input$backward_prem,
+      details = as.logical(input$backward_details))
   } else {
     model <- lm(input$backward_fmla, data = final_split$train)
-    ols_step_backward_p(model, input$backward_prem,
-      as.logical(input$backward_details))
+    ols_step_backward_p(model, p_val = input$backward_prem,
+      details = as.logical(input$backward_details))
   }
 })
 
@@ -860,10 +860,10 @@ output$backward_plot <- renderPlot({
 
 aicforward_model <- eventReactive(input$submit_aicforward, {
   if (input$stepaicf_use_model) {
-    ols_step_forward_aic(all_use_n(), as.logical(input$aicforward_details))
+    ols_step_forward_aic(all_use_n(), details = as.logical(input$aicforward_details))
   } else {
     model <- lm(input$aicforward_fmla, data = final_split$train)
-    ols_step_forward_aic(model, as.logical(input$aicforward_details))
+    ols_step_forward_aic(model, details = as.logical(input$aicforward_details))
   }
 })
 
@@ -896,11 +896,11 @@ output$aicforward_plot <- renderPlot({
 aicbackward_model <- eventReactive(input$submit_aicbackward, {
   if (input$stepaicb_use_model) {
     ols_step_backward_aic(all_use_n(),
-      as.logical(input$aicbackward_details))
+      details = as.logical(input$aicbackward_details))
   } else {
     model <- lm(input$aicbackward_fmla, data = final_split$train)
     ols_step_backward_aic(model,
-      as.logical(input$aicbackward_details))
+      details = as.logical(input$aicbackward_details))
   }
 })
 
@@ -932,11 +932,11 @@ output$aicbackward_plot <- renderPlot({
 aicboth_model <- eventReactive(input$submit_aicboth, {
   if (input$saicbo_use_model) {
     ols_step_both_aic(all_use_n(),
-      as.logical(input$aicboth_details))
+      details = as.logical(input$aicboth_details))
   } else {
     model <- lm(input$aicboth_fmla, data = final_split$train)
     ols_step_both_aic(model,
-      as.logical(input$aicboth_details))
+      details = as.logical(input$aicboth_details))
   }
 })
 
