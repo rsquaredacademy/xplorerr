@@ -16,57 +16,11 @@ output$cprplot <- renderPlot({
 d_diag_advar <- eventReactive(input$submit_avplot, {
   if (input$advar_use_prev) {
     model <- all_use_n()
-    data <- final_split$train
-    xnames <- colnames(attr(model$terms, 'factors'))
-    nl <- xnames %>% length()
-    resp <- rownames(attr(model$terms, 'factors'))[1]
-    myplots <- list()
-
-    for(i in seq_len(nl)) {
-
-        x <- olsrr:::advarx(data, i, xnames)
-        y <- olsrr:::advary(data, i, resp, xnames)
-        d <- tibble(x, y)
-        p <- eval(substitute(ggplot(d, aes(x = x, y = y)) +
-                                 geom_point(colour = 'blue', size = 2) +
-                                 xlab(paste(xnames[i], " | Others")) +
-                                 ylab(paste(resp, " | Others")) +
-                                 stat_smooth(method="lm", se=FALSE), list(i = i)))
-
-        # print(p)
-        j <- i
-        myplots[[j]] <- p
-
-    }
-
-    do.call(grid.arrange, c(myplots, list(ncol = 2)))
   } else {
     model <- lm(input$avplot_fmla, data = final_split$train)
-    data <- eval(model$call$data)
-    xnames <- colnames(attr(model$terms, 'factors'))
-    nl <- xnames %>% length()
-    resp <- rownames(attr(model$terms, 'factors'))[1]
-    myplots <- list()
+  }
 
-    for(i in seq_len(nl)) {
-
-        x <- olsrr:::advarx(data, i, xnames)
-        y <- olsrr:::advary(data, i, resp, xnames)
-        d <- tibble(x, y)
-        p <- eval(substitute(ggplot(d, aes(x = x, y = y)) +
-                                 geom_point(colour = 'blue', size = 2) +
-                                 xlab(paste(xnames[i], " | Others")) +
-                                 ylab(paste(resp, " | Others")) +
-                                 stat_smooth(method="lm", se=FALSE), list(i = i)))
-
-        # print(p)
-        j <- i
-        myplots[[j]] <- p
-
-    }
-
-    do.call(grid.arrange, c(myplots, list(ncol = 2)))
-    }
+  ols_plot_added_variable(model)
 })
 
 output$avplot <- renderPlot({
@@ -89,11 +43,15 @@ observeEvent(input$submit_part_train_per, {
 
 d_resreg_mod <- eventReactive(input$submit_resreg_plot, {
   if(input$resreg_use_prev) {
-    rvsr_plot_shiny(all_use_n(), final_split$train, as.character(input$resreg_var))
+    k <- all_use_n()
   } else {
     k <- lm(input$resreg_fmla, data = final_split$train)
-    rvsr_plot_shiny(k, final_split$train, as.character(input$resreg_var))
   }
+  # align the supplied data to the rows actually used by the fit (dropped NAs)
+  data <- as.data.frame(final_split$train)
+  used <- match(rownames(model.frame(k)), rownames(data))
+  data <- data[used, , drop = FALSE]
+  rvsr_plot_shiny(k, data, as.character(input$resreg_var))
 })
 
 
