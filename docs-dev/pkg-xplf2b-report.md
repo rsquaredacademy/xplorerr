@@ -117,8 +117,8 @@ POSIXct column with the same instants. On 4426eee: `Error: object
 
 ## Verification
 
-Test file `tests/testthat/test-app-blorr-findings.R`, 14 tests / 94
-expectations, all pass; the three new/rewritten tests fail on 4426eee (8 failures
+Test file `tests/testthat/test-app-blorr-findings.R`, 12 tests / 94
+expectations, all pass; the three new/rewritten tests fail on 4426eee (7 failures
 + 2 errors) when `XPL_APP_DIR_BLORR` points at a `git archive 4426eee` copy of
 `inst/app-blorr`.
 
@@ -135,6 +135,10 @@ R CMD check --as-cran --no-manual --no-build-vignettes xplorerr_0.2.1.tar.gz
 # -> Status: 1 NOTE   (CRAN incoming feasibility: maintainer e-mail change only)
 #    checking tests ... [187s] OK
 ```
+
+The check log is kept in scratch at `.pkg-xplf2b-tmp/00check-original.log`
+(untracked), together with a `git archive 4426eee` copy of `inst/app-blorr`
+(`.pkg-xplf2b-tmp/app-orig`) for the before/after test run.
 
 Note on libraries: the two installed blorr 0.3.2 copies differ. The one in
 `xpl-fxd/.pkg-xplfxd-tmp/lib` is the older `blr_reg_comp()` implementation and
