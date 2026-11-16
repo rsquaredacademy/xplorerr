@@ -1,6 +1,4 @@
 source("xpl-helpers.R")
-source("xpl-output.R")
-source("xpl-format.R")
 
 observe({
     updateSelectInput(session,
@@ -41,8 +39,9 @@ observeEvent(input$submit_part_train_per, {
 d_osproptest <- eventReactive(input$submit_osproptest, {
   req(input$var_osproptest)
   data <- final_split$train
-  xpl_os_prop_test(data, input$var_osproptest, input$osproptest_prob,
-                   input$osproptest_type)
+  xpl_os_prop_test(data, variable = input$var_osproptest,
+                   prob = input$osproptest_prob,
+                   alternative = input$osproptest_type)
 })
 
 output$osproptest_out <- renderPrint({

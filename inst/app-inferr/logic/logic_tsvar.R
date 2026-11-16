@@ -1,6 +1,4 @@
 source("xpl-helpers.R")
-source("xpl-output.R")
-source("xpl-format.R")
 
 observe({
     updateSelectInput(session,
@@ -102,7 +100,7 @@ d_tsvartest <- eventReactive(input$submit_tsvartest, {
   req(input$var_tsvartest1)
   req(input$var_tsvartest2)
   data <- final_split$train[, c(input$var_tsvartest1, input$var_tsvartest2)]
-  xpl_ts_var_test(data, input$var_tsvartest1, input$var_tsvartest2,
+  xpl_ts_var_test(data, variables = c(input$var_tsvartest1, input$var_tsvartest2),
                   alternative = input$tsvartest_type)
 })
 
@@ -110,8 +108,9 @@ d_tsvartestg <- eventReactive(input$submit_tsvartestg, {
   req(input$var_tsvartestg1)
   req(input$var_tsvartestg2)
   data <- final_split$train[, c(input$var_tsvartestg1, input$var_tsvartestg2)]
-  xpl_ts_var_test(data, input$var_tsvartestg1, input$var_tsvartestg2,
-                         alternative = input$tsvartestg_type)
+  xpl_ts_var_test(data, variables = input$var_tsvartestg1,
+                  group_var = input$var_tsvartestg2,
+                  alternative = input$tsvartestg_type)
 })
 
 output$tsvartest_out <- renderPrint({

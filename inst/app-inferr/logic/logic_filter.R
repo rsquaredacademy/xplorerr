@@ -78,8 +78,37 @@ observeEvent(input$button_filt_yes, {
 
 observeEvent(input$submit_dply_filt, {
 
-  filt_data$p <- filt_data$p %>%
-    filter_(paste(input$dplyr_filter, input$dplyr_filt_op, input$dplyr_filt_val))
+  d     <- filt_data$p
+  col   <- input$dplyr_filter
+  op    <- input$dplyr_filt_op
+  value <- input$dplyr_filt_val
+
+  if (!nzchar(col) || is.null(op) || !nzchar(op)) {
+    return()
+  }
+
+  x <- d[[col]]
+
+  if (is.numeric(x)) {
+    value <- suppressWarnings(as.numeric(value))
+  } else if (inherits(x, "Date")) {
+    value <- suppressWarnings(as.Date(value))
+  }
+
+  keep <- switch(op,
+    '<'  = x < value,
+    '>'  = x > value,
+    '<=' = x <= value,
+    '>=' = x >= value,
+    '==' = x == value
+  )
+
+  if (is.null(keep) || length(keep) != nrow(d)) {
+    return()
+  }
+
+  # rows with a missing comparison are dropped, as filter() does
+  filt_data$p <- d[which(keep), , drop = FALSE]
 
 })
 

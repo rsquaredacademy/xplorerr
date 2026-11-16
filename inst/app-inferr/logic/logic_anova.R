@@ -1,6 +1,4 @@
 source("xpl-helpers.R")
-source("xpl-output.R")
-source("xpl-format.R")
 
 observe({
     updateSelectInput(session,
@@ -74,7 +72,6 @@ d_anova <- eventReactive(input$submit_anova, {
   req(input$var_anova1)
   req(input$var_anova2)
   data <- final_split$train[, c(input$var_anova1, input$var_anova2)]
-  eval(parse(text = paste0("data$", names(data)[2], " <- as.numeric(as.character(data$", names(data)[2], "))")))
   xpl_oneway_anova(data, input$var_anova1, input$var_anova2)
 })
 
