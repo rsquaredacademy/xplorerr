@@ -27,6 +27,7 @@ Suggests:
     e1071,
     forcats,
     glue,
+    gridExtra,
     ggplot2,
     haven,
     highcharter,

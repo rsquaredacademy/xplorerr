@@ -119,6 +119,8 @@ Linear and logistic regression apps
 * The RFM app's Generate Segments button shows "Compute an RFM score first." instead of an error when no score exists yet.
 
 
+* The logistic app's influence, fit and leverage diagnostics hide the delta deviance (DIFDEV) plots for now: blorr 0.3.2 computes DIFDEV incorrectly, and the fix arrives in blorr 0.3.3. The other blorr panels are shown unchanged.
+
 # xplorerr 0.2.0
 
 This is a minor release to fix CRAN note.

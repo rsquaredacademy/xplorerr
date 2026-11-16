@@ -452,3 +452,27 @@ test_that("shared Transform: Date conversion and space-containing names work", {
 })
 
 invisible(grDevices::dev.off())
+
+test_that("DIFDEV panels are hidden until blorr 0.3.3 (Aravind 2026-11-16, option a)", {
+  skip_on_cran()
+  skip_if_not_installed("blorr")
+  skip_if_not_installed("gridExtra")
+  src <- file.path(xpl_app_dir("blorr"), "logic", "logic_residual_diagnostics.R")
+  exprs <- parse(src)
+  def <- Filter(function(e) is.call(e) && identical(e[[1]], as.name("<-")) &&
+                  identical(e[[2]], as.name("xpl_without_difdev")), exprs)
+  expect_length(def, 1)
+  env <- new.env()
+  eval(def[[1]], env)
+  m <- glm(am ~ wt + hp, data = mtcars, family = binomial())
+  grDevices::pdf(NULL); on.exit(grDevices::dev.off(), add = TRUE)
+  for (f in c("blr_plot_diag_influence", "blr_plot_diag_fit", "blr_plot_diag_leverage")) {
+    plots <- getExportedValue("blorr", f)(m, print_plot = FALSE)
+    expect_true(any(grepl("difdev", names(plots))))
+    g <- env$xpl_without_difdev(plots)
+    expect_s3_class(g, "gtable")
+    expect_equal(length(g$grobs), sum(!grepl("difdev", names(plots))))
+  }
+  ui <- paste(readLines(file.path(xpl_app_dir("blorr"), "ui", "ui_diag_influence.R")), collapse = "\n")
+  expect_match(ui, "available with blorr 0.3.3", fixed = TRUE)
+})

@@ -49,6 +49,7 @@ tabPanel('Influence Diagnostics', value = 'tab_diag_influence',
     
     fluidRow(
         br(),
+        column(12, align = 'center', helpText('The delta deviance (DIFDEV) plot is available with blorr 0.3.3.')),
         column(12, align = 'center', plotOutput('infl_out', height = '2000px'))
     )
 

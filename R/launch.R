@@ -100,7 +100,7 @@ app_linear_regression <- function() {
 app_logistic_regression <- function() {
 
 	check_suggests(c('blorr', 'car', 'caret', 'checkmate', 'cli', 'clisymbols',
-		'crayon', 'descriptr', 'dplyr', 'e1071', 'ggplot2', 'glue', 'haven',
+		'crayon', 'descriptr', 'dplyr', 'e1071', 'ggplot2', 'glue', 'gridExtra', 'haven',
 		'jsonlite', 'lubridate', 'magrittr', 'purrr', 'readr', 'readxl', 'rlang',
 		'scales', 'shinyBS', 'stringr', 'tibble', 'tidyr'))
 

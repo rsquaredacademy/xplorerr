@@ -1,3 +1,12 @@
+# TODO(blorr >= 0.3.3): restore the delta-deviance (DIFDEV) panels. blorr 0.3.2
+# computes DIFDEV incorrectly (fixed on blorr develop for 0.3.3), so until xplorerr
+# can require blorr >= 0.3.3 these views show every blorr panel except DIFDEV.
+# No blorr maths is copied: the remaining panels are blorr's own plots.
+xpl_without_difdev <- function(plots, ncol = 2) {
+  keep <- plots[!grepl("difdev", names(plots))]
+  gridExtra::grid.arrange(grobs = keep, ncol = ncol)
+}
+
 # influence diagnostics
 infl_result <- eventReactive(input$submit_infl, {
   if (input$infl_use_prev) {
@@ -11,7 +20,7 @@ infl_result <- eventReactive(input$submit_infl, {
 
 
 output$infl_out <- renderPlot({
-	blorr::blr_plot_diag_influence(infl_result())
+	xpl_without_difdev(blorr::blr_plot_diag_influence(infl_result(), print_plot = FALSE))
 })
 
 # leverage diagnostics
@@ -27,7 +36,7 @@ lev_result <- eventReactive(input$submit_lev, {
 
 
 output$lev_out <- renderPlot({
-	blorr::blr_plot_diag_leverage(lev_result())
+	xpl_without_difdev(blorr::blr_plot_diag_leverage(lev_result(), print_plot = FALSE))
 })
 
 # fit diagnostics
@@ -43,7 +52,7 @@ fit_result <- eventReactive(input$submit_fit, {
 
 
 output$fit_out <- renderPlot({
-	blorr::blr_plot_diag_fit(fit_result())
+	xpl_without_difdev(blorr::blr_plot_diag_fit(fit_result(), print_plot = FALSE))
 })
 
 
