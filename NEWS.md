@@ -77,6 +77,20 @@ Distributions app
 - The binomial percentile caption is correct. This needs vistributions 0.2.2
   or later.
 
+Visualizer app
+
+- The ggplot2 pie tab shows the table counts again instead of crashing.
+- The ggplot2 scatter "Use Variables" option maps the chosen colour, shape and
+  size columns; data without a factor column draws a plain scatter instead of
+  crashing, and the pie asks for a factor variable instead of crashing.
+- The ggplot2 line tab draws every selected column; with two or more columns it
+  no longer repeats the last column for every line.
+- The histogram legend uses the X position set on the Legend tab.
+- The plotly and highcharter two-variable bar tabs ask for two different
+  variables instead of crashing when the same variable is chosen twice.
+- The Date format list has no malformed entries, and the sample-data button
+  loads the bundled HSB data even when xplorerr is not attached.
+
 Linear and logistic regression apps
 
 - "Use previous model" reuses the model from the last Submit, even after the

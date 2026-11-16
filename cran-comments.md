@@ -19,7 +19,7 @@ R-release) and GitHub Actions are to be run before submission.
 
 ## R CMD check results
 
-0 errors | 0 warnings | 1 note
+With `vistributions` 0.2.2 installed: 0 errors | 0 warnings | 1 note.
 
 The single note is the CRAN incoming feasibility check recording the maintainer
 email change in `DESCRIPTION`.
@@ -30,6 +30,19 @@ The check was run on a tarball built from a clean `git archive HEAD` copy:
 R CMD build src
 R CMD check --as-cran --no-manual xplorerr_0.2.1.tar.gz
 ```
+
+**Release gate: `vistributions (>= 0.2.2)` is not yet on CRAN.** CRAN currently
+has 0.2.1. With 0.2.1 installed and `_R_CHECK_FORCE_SUGGESTS_=true`, the check
+stops with:
+
+```text
+ERROR: Package required and available but unsuitable version: 'vistributions'
+```
+
+This package therefore cannot be submitted until `vistributions` 0.2.2 has been
+accepted. The 0.2.2 requirement is intentional: it contains the distribution
+caption fix used by the distributions app. Running the check with 0.2.2 on the
+library path gives the result above.
 
 The apps are launched with `\dontrun{}` in the examples and are not started by
 the check; the app tests drive the app logic with `shiny::testServer()` and
