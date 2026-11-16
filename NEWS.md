@@ -106,6 +106,19 @@ Linear and logistic regression apps
   distribution and two-way segmentation work; training validation works for
   transformed responses.
 
+### Fix round 2 (after the whole-package re-audit)
+
+* The inference app's sample data buttons (Exam, Treatment, MPG, Diamonds) no longer end the session when the app is started from xplorerr.
+* The inference app's Transform step offers ordered, logical and POSIXct column types and no longer turns such columns into integer codes.
+* Confidence levels, standard deviations, sample sizes, probabilities and McNemar counts in the inference app are checked before the test runs, so an invalid value shows a message instead of Inf/NaN.
+* The one-sample t tab fills in the sample mean when the data is approved.
+* The two-variance tabs print the two-sided p for the `all` alternative.
+* The descriptr app no longer shows empty plot panels on the cross table and qualitative frequency tabs.
+* The logistic regression app prints blorr's association figures as percentages (`% Concordant 98.3806` for `am ~ wt + hp` on mtcars) instead of proportions under a `%` label; every value still comes from `blr_regress()`.
+* The logistic app's segment distribution and two-way segmentation tables show the factor levels, the selected predictor's name and the two grouping-variable names (not `pred` and integer level codes).
+* The RFM app's Generate Segments button shows "Compute an RFM score first." instead of an error when no score exists yet.
+
+
 # xplorerr 0.2.0
 
 This is a minor release to fix CRAN note.
