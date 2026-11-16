@@ -194,6 +194,28 @@ exported by `R/RcppExports.R`, implemented in `src/xpl-tvar.cpp` / `src/xpl-nsig
 exercised by `tests/testthat/test-compiled-helpers.R`. I did not edit `src/`, `R/` or
 `tests/`.
 
+## Checks run
+
+```text
+# tests (source tree)
+Rscript -e 'library(testthat); testthat::test_file("inst/app-inferr/tests-xpl/test-inferr-calls.R")'
+  -> 328 passed, 0 failed, 0 skipped
+Rscript -e 'library(testthat); testthat::test_file("inst/app-inferr/tests-xpl/test-app-server.R")'
+  -> 37 passed, 0 failed, 0 skipped
+
+# clean tarball from `git archive HEAD`, scratch lib only
+R CMD build --no-build-vignettes srcroot                 -> OK, xplorerr_0.2.1.tar.gz
+R CMD INSTALL --library=lib xplorerr_0.2.1.tar.gz        -> * DONE (xplorerr)
+# installed app contents
+logic, mystyle.css, server.R, styles.css, tests-xpl, ui, ui.R, xpl-helpers.R
+# package test suite against the installed package
+test_dir(tests/testthat)                                 -> 36 passed, 0 failed, 0 errors
+```
+
+The app's own R files are not package code, so `R CMD check` is job D's (it also owns
+`DESCRIPTION`/`tests/`); the build and install above confirm the package still installs with
+the deleted `inst/app-inferr/xpl-output.R` / `xpl-format.R` and that no code references them.
+
 ## For job D / Claude
 
 1. **DESCRIPTION**: add `rlang` to `Suggests`. `inst/app-inferr/xpl-helpers.R` now uses
