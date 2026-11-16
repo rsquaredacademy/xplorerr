@@ -16,9 +16,9 @@ ggpie <- function(data, x, title = NULL, xlab = NULL, ylab = NULL,
                   label = NA, tex_color = NA, tex_size = NA) {
   
   da <- data %>%
-    select(x)
+    dplyr::select(dplyr::all_of(x))
   
-  df <- tibble::as_data_frame(table(da))
+  df <- tibble::as_tibble(table(droplevels(da[[1]])))
   colnames(df) <- c('group', 'value')
   
   p <- ggplot(df, aes(x = '', y = value, fill = group)) +

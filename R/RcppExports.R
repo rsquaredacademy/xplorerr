@@ -11,8 +11,8 @@ xpl_nsignC <- function(x) {
 
 #' Repeat data
 #'
-#' @param ln A list
-#' @param ly A list
+#' @param ln A numeric vector of group sizes
+#' @param ly A numeric vector with one element per group
 #' @export
 xpl_gvar <- function(ln, ly) {
     .Call('_xplorerr_xpl_gvar', PACKAGE = 'xplorerr', ln, ly)

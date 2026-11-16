@@ -31,7 +31,7 @@ source("helper/line-plot.R")
       colnames(num_data) <- j
       
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'line_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'line_select_y',
@@ -72,7 +72,7 @@ source("helper/line-plot.R")
       colnames(num_data) <- j
       
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'line_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'line_select_y',
@@ -162,7 +162,7 @@ source("helper/line-plot.R")
         ncol <- as.integer(input$n_lines)
         if (ncol > 0) {
           if (ncol == 1) {
-            final_split$train %>% select_(addvars())    
+            final_split$train %>% dplyr::select(dplyr::all_of(addvars()))    
           } else {
             final_split$train[, addvars()]
           }

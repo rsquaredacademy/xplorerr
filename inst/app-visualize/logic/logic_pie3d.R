@@ -13,7 +13,7 @@ source("helper/pie3d-plot.R")
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "pie3_select",
             choices = names(fdata))
@@ -33,7 +33,7 @@ source("helper/pie3d-plot.R")
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "pie3_select",
             choices = names(fdata))

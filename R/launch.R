@@ -8,28 +8,13 @@
 #'
 app_visualizer <- function() {
 
-	check_suggests('shiny')
-	check_suggests('shinyBS')
-	check_suggests('shinythemes')
-	check_suggests('descriptr')
-	check_suggests('dplyr')
-	check_suggests('ggplot2')
-	check_suggests('plotly')
-	check_suggests('highcharter')
-	check_suggests('purrr')
-	check_suggests('tidyr')
-	check_suggests('tibble')
-	check_suggests('readxl')
-	check_suggests('readr')
-	check_suggests('jsonlite')
-	check_suggests('magrittr')
-	check_suggests('tools')
-	check_suggests('lubridate')
-	check_suggests('scales')
-	check_suggests('stringr')
+	check_suggests(c('descriptr', 'dplyr', 'DT', 'ggplot2', 'haven',
+		'highcharter', 'jsonlite', 'lubridate', 'magrittr', 'plotly', 'plotrix',
+		'purrr', 'readr', 'readxl', 'scales', 'shinyBS', 'stringr', 'tibble',
+		'tidyr'))
 
   message('Highcharts (www.highcharts.com) is a Highsoft software product which is not free for commercial and Governmental use')
-  shiny::runApp(appDir = system.file("app-visualize", package = "xplorerr"))
+  run_xplorerr_app('app-visualize')
 }
 
 #' @title Descriptive Statistics
@@ -42,18 +27,11 @@ app_visualizer <- function() {
 #'
 app_descriptive <- function() {
 
-	check_suggests('descriptr')
-	check_suggests('haven')
-	check_suggests('jsonlite')
-	check_suggests('readr')
-	check_suggests('readxl')
-	check_suggests('shinyBS')
-	check_suggests('shinycssloaders')
-	check_suggests('shinythemes')
-	check_suggests('stringr')
-	check_suggests('lubridate')
+	check_suggests(c('descriptr', 'dplyr', 'DT', 'forcats', 'ggplot2', 'haven',
+		'jsonlite', 'lubridate', 'magrittr', 'readr', 'readxl', 'rlang',
+		'scales', 'shinyBS', 'stringr', 'tibble'))
 
-  shiny::runApp(appDir = system.file("app-descriptr", package = "xplorerr"))
+  run_xplorerr_app('app-descriptr')
 
 }
 
@@ -67,12 +45,10 @@ app_descriptive <- function() {
 #'
 app_vistributions <- function() {
 
-	check_suggests('vistributions')
-	check_suggests('shinyBS')
-	check_suggests('shinycssloaders')
-	check_suggests('shinythemes')
+	check_suggests(c('ggplot2', 'magrittr', 'shinyBS', 'shinycssloaders',
+		'tibble', 'vistributions'))
 
-  shiny::runApp(appDir = system.file("app-vistributions", package = "xplorerr"))
+  run_xplorerr_app('app-vistributions')
 
 }
 
@@ -87,20 +63,11 @@ app_vistributions <- function() {
 #'
 app_inference <- function() {
 
-	check_suggests('data.table')
-	check_suggests('magrittr')
-	check_suggests('descriptr')
-	check_suggests('jsonlite')
-	check_suggests('haven')
-	check_suggests('lubridate')
-	check_suggests('readr')
-	check_suggests('readxl')
-	check_suggests('shinyBS')
-	check_suggests('shinycssloaders')
-	check_suggests('shinythemes')
-	check_suggests('stringr')
+	check_suggests(c('data.table', 'descriptr', 'dplyr', 'haven', 'jsonlite',
+		'lubridate', 'magrittr', 'purrr', 'readr', 'readxl', 'rlang', 'scales',
+		'shinyBS', 'stringr', 'tibble', 'tidyr'))
 
-  shiny::runApp(appDir = system.file("app-inferr", package = "xplorerr"))
+  run_xplorerr_app('app-inferr')
 
 }
 
@@ -114,20 +81,11 @@ app_inference <- function() {
 #'
 app_linear_regression <- function() {
 
-	check_suggests('olsrr')
-	check_suggests('caret')
-	check_suggests('descriptr')
-	check_suggests('jsonlite')
-	check_suggests('haven')
-	check_suggests('lubridate')
-	check_suggests('readr')
-	check_suggests('readxl')
-	check_suggests('scales')
-	check_suggests('shinyBS')
-	check_suggests('shinycssloaders')
-	check_suggests('shinythemes')
+	check_suggests(c('caret', 'descriptr', 'dplyr', 'ggplot2', 'haven', 'inferr',
+		'jsonlite', 'lubridate', 'magrittr', 'olsrr', 'purrr', 'readr', 'readxl',
+		'scales', 'shinyBS', 'stringr', 'tibble', 'tidyr'))
 
-  shiny::runApp(appDir = system.file("app-olsrr", package = "xplorerr"))
+  run_xplorerr_app('app-olsrr')
 
 }
 
@@ -141,20 +99,12 @@ app_linear_regression <- function() {
 #'
 app_logistic_regression <- function() {
 
-	check_suggests('blorr')
-	check_suggests('descriptr')
-	check_suggests('jsonlite')
-	check_suggests('haven')
-	check_suggests('lubridate')
-	check_suggests('readr')
-	check_suggests('readxl')
-	check_suggests('shinyBS')
-	check_suggests('shinycssloaders')
-	check_suggests('shinythemes')
-	check_suggests('stringr')
-	check_suggests('tidyr')
+	check_suggests(c('blorr', 'car', 'caret', 'checkmate', 'cli', 'clisymbols',
+		'crayon', 'descriptr', 'dplyr', 'e1071', 'ggplot2', 'glue', 'haven',
+		'jsonlite', 'lubridate', 'magrittr', 'purrr', 'readr', 'readxl', 'rlang',
+		'scales', 'shinyBS', 'stringr', 'tibble', 'tidyr'))
 
-  shiny::runApp(appDir = system.file("app-blorr", package = "xplorerr"))
+  run_xplorerr_app('app-blorr')
 
 }
 
@@ -173,21 +123,11 @@ app_logistic_regression <- function() {
 #'
 app_rfm_analysis <- function() {
 
-	check_suggests('rfm')
-	check_suggests('haven')
-	check_suggests('jsonlite')
-	check_suggests('readr')
-	check_suggests('readxl')
-	check_suggests('shinyBS')
-	check_suggests('shinycssloaders')
-	check_suggests('shinythemes')
-	check_suggests('stringr')
-	check_suggests('DT')
+	check_suggests(c('descriptr', 'dplyr', 'forcats', 'ggplot2', 'haven',
+		'jsonlite', 'knitr', 'lubridate', 'magrittr', 'purrr', 'RColorBrewer',
+		'readr', 'readxl', 'rfm', 'rlang', 'scales', 'shinyBS',
+		'shinycssloaders', 'standby', 'stringr', 'tibble'))
 
-  shiny::runApp(appDir = system.file("app-rfm", package = "xplorerr"))
+  run_xplorerr_app('app-rfm')
 
 }
-
-
-
-

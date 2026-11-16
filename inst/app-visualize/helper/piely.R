@@ -146,13 +146,13 @@ piely <- function(data = NULL, x = NULL, text_pos = 'inside', text_font = 'Arial
   }
   
   x1 <- data %>%
-    select_(x) %>%
+    dplyr::select(dplyr::all_of(x)) %>%
     unlist() %>%
     as.factor() %>%
     levels()
   
   y <- data %>%
-    select_(x) %>%
+    dplyr::select(dplyr::all_of(x)) %>%
     table() %>%
     as.vector()
   

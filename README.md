@@ -3,7 +3,7 @@
 
 # xplorerr
 
-> Tools for interactive data analysis
+> Tools for interactive data exploration
 
 <!-- badges: start -->
 
@@ -24,7 +24,6 @@ xplorerr provides a set of tools for interactive data analysis:
 - Data visualization
   - ggplot2
   - plotly
-  - rbokeh
   - highcharter
 
 ## Installation
@@ -110,7 +109,7 @@ app_rfm_analysis()
 #### Data Visualization
 
 Tools for interactive data visualization . Users can visualize data
-using ‘ggplot2’, ‘plotly’, ‘rbokeh’ and ‘highcharter’ libraries.
+using ‘ggplot2’, ‘plotly’ and ‘highcharter’ libraries.
 
 ``` r
 app_visualizer()

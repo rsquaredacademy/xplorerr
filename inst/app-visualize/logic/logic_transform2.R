@@ -10,14 +10,14 @@ library(stringr)
                 choices = names(uploadata$t)[i], selected  = names(uploadata$t)[i])
             ),
             column(3,
-              textInput(paste("new_name_", i),
+              textInput(paste0("new_name_", i),
                           label = '',  width = '150px',
                           value = names(uploadata$t)[i])
             ),
             column(3,
               selectInput(paste0("data_type_", i),
                           label = '',  width = '150px',
-                          choices = c('numeric', 'factor', 'Date', 'character', 'integer'),
+                          choices = c("numeric", "factor", "Date", "character", "integer", "logical"),
                           selected = class(uploadata$t[[i]]))
             ),
             column(3,
@@ -68,11 +68,11 @@ library(stringr)
         ncol <- as.integer(ncol(uploadata$t))
 
         collect <- list(lapply(1:ncol, function(i) {
-            input[[paste("new_name_", i)]]
+            input[[paste0("new_name_", i)]]
         }))
 
         colors <- unlist(collect)
-        colnames <- str_replace(colors, " ", "_")
+        colnames <- str_replace_all(colors, " ", "_")
     })
 
     # original <- reactive({
@@ -101,11 +101,11 @@ library(stringr)
     #     ncol <- as.integer(ncol(data()))
 
     #     collect <- list(lapply(1:ncol, function(i) {
-    #         input[[paste("new_name_", i)]]
+    #         input[[paste0("new_name_", i)]]
     #     }))
 
     #     colors <- unlist(collect)
-    #     colnames <- str_replace(colors, " ", "_")
+    #     colnames <- str_replace_all(colors, " ", "_")
     # })
 
 
@@ -116,10 +116,10 @@ library(stringr)
         for (i in seq_len(n())) {
 
             if (data_types()[i] == 'Date') {
-                inp <- eval(parse(text = paste0('input$', paste0('date_type_', i))))
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ", ", inp, ")")))
+                inp <- input[[paste0('date_type_', i)]]
+                out[[i]] <- as.Date(original()[[save_names()[i]]], format = inp)
             } else {
-                out[[i]] <- eval(parse(text = paste0("as.", data_types()[i], "(original()$", save_names()[i], ")")))
+                out[[i]] <- get(paste0('as.', data_types()[i]))(original()[[save_names()[i]]])
             }
 
 

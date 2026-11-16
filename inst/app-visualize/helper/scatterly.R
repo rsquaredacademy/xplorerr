@@ -45,8 +45,8 @@ scatterly <- function(data, x, y, name = NA, text = NA,
                       annotate_family = 'sans-serif',
                       annotate_size = 14, annotate_col = 'red') {
   
-  x <- data %>% select_(x) %>% unlist() 
-  y <- data %>% select_(y) %>% unlist()
+  x <- data %>% dplyr::select(dplyr::all_of(x)) %>% unlist() 
+  y <- data %>% dplyr::select(dplyr::all_of(y)) %>% unlist()
   
   # style axes title and tickfont
   f1 <- list(

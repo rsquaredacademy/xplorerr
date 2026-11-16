@@ -21,8 +21,8 @@ linely <- function(data, x, y, mode = 'lines', lcol = 'blue', lwidth = 1, ltype 
                    add_txt = FALSE, t_x, t_y, t_text, t_showarrow = FALSE, 
                    t_font = 'Arial', t_size = 10, t_col = 'blue') {
   
-  yax <- data %>% select(y) %>% pull(1)
-  xax <- data %>% select(x) %>% pull(1)
+  yax <- data %>% dplyr::select(dplyr::all_of(y)) %>% pull(1)
+  xax <- data %>% dplyr::select(dplyr::all_of(x)) %>% pull(1)
   
   p <- plot_ly(data = data,
                type = "scatter", 

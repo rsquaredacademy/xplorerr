@@ -27,7 +27,7 @@ gscatter <- function(data, x, y, aes_var = FALSE, reg_line = FALSE,
         colour = color, shape = color, size = size)) +
         geom_point()
     } else {
-      p <- ggplot(data = data, mapping = aes_string(x = x, y = y, 
+      p <- ggplot(data = data, mapping = aes(x = .data[[x]], y = .data[[y]], 
         colour = color, shape = shape, size = size)) +
         geom_point()
     }
@@ -35,7 +35,7 @@ gscatter <- function(data, x, y, aes_var = FALSE, reg_line = FALSE,
       p <- p + labs(size = 'Size')
     }
   } else {
-    p <- ggplot(data = data, mapping = aes_string(x = x, y = y)) +
+    p <- ggplot(data = data, mapping = aes(x = .data[[x]], y = .data[[y]])) +
       geom_point(colour = color, shape = shape, size = size, fill = fill)
   }
   
