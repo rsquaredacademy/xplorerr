@@ -18,8 +18,9 @@ ggpie <- function(data, x, title = NULL, xlab = NULL, ylab = NULL,
   da <- data %>%
     dplyr::select(dplyr::all_of(x))
   
-  df <- tibble::as_tibble(table(droplevels(da[[1]])))
-  colnames(df) <- c('group', 'value')
+  tb <- table(droplevels(da[[1]]))
+  df <- data.frame(group = names(tb), value = as.vector(tb),
+    stringsAsFactors = FALSE)
   
   p <- ggplot(df, aes(x = '', y = value, fill = group)) +
     geom_bar(width = 1, stat = 'identity') + xlab('') + ylab('') +

@@ -22,15 +22,25 @@ gscatter <- function(data, x, y, aes_var = FALSE, reg_line = FALSE,
                       tex_color = NA, tex_size = NA) {
   
   if(aes_var) {
-    if(is.numeric(shape)) {
-      p <- ggplot(data = data, mapping = aes(x = .data[[x]], y = .data[[y]], 
-        colour = color, shape = color, size = size)) +
-        geom_point()
-    } else {
-      p <- ggplot(data = data, mapping = aes(x = .data[[x]], y = .data[[y]], 
-        colour = color, shape = shape, size = size)) +
-        geom_point()
+    # color, shape and size are column names; map the columns, not the strings
+    p <- ggplot(data = data, mapping = aes(x = .data[[x]], y = .data[[y]]))
+
+    is_column <- function(z) {
+      length(z) == 1L && !is.na(z) && nzchar(z) && z %in% names(data)
     }
+
+    if(is_column(color)) {
+      p <- p + aes(colour = .data[[color]])
+    }
+    if(is_column(shape)) {
+      p <- p + aes(shape = .data[[shape]])
+    }
+    if(is_column(size)) {
+      p <- p + aes(size = .data[[size]])
+    }
+
+    p <- p + geom_point()
+
     if(is.numeric(size)) {
       p <- p + labs(size = 'Size')
     }

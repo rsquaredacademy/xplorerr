@@ -37,6 +37,12 @@ observeEvent(input$submit_part_train_per, {
 
 
 output$gpie_plot_1 <- renderPlot({
+  shiny::validate(shiny::need(
+    length(input$gpie_select_x) == 1 &&
+      !is.na(input$gpie_select_x) &&
+      nzchar(input$gpie_select_x) &&
+      input$gpie_select_x %in% names(final_split$train),
+    'Select a factor variable.'))
   ggpie(data = final_split$train, x = input$gpie_select_x,     
     title = input$gpie_title, xlab = input$gpie_xlabel, 
     ylab = input$gpie_ylabel)

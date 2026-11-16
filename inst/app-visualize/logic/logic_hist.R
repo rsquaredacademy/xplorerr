@@ -353,7 +353,7 @@ source("helper/freq-cont.R")
             input$hist_collabel, fontmain = input$hist_fontmain, fontsub = input$hist_fontsub,
             fontaxis = input$hist_fontaxis, fontlab = input$hist_fontlab, input$hist_cexmain,
             input$hist_cexsub, input$hist_cexaxis, input$hist_cexlab,
-            leg = input$hist_leg_yn, leg_x = input$lhist_leg_x, leg_y = input$hist_leg_y,
+            leg = input$hist_leg_yn, leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
             legend = name_hist(), leg_point = point_hist(), leg_colour = colours_hist(), leg_boxtype = input$hist_leg_boxtype,
             leg_boxcol = input$hist_leg_boxcol, leg_boxlty = input$hist_leg_boxlty, leg_boxlwd = input$hist_leg_boxlwd,
             leg_boxborcol = input$hist_leg_boxborcol, leg_boxxjust = input$hist_leg_boxxjust, leg_boxyjust = input$hist_leg_boxyjust,
