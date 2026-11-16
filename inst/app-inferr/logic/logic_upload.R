@@ -150,11 +150,11 @@ ext_type <- reactive({
 sampdata <- reactiveValues(s = NULL)
 
 observeEvent(input$exam_data, {
-  sampdata$s <- exam
+  sampdata$s <- inferr::exam
 })
 
 observeEvent(input$treatment_data, {
-  sampdata$s <- treatment
+  sampdata$s <- inferr::treatment
 })
 
 observeEvent(input$mtcars_data, {
@@ -166,11 +166,11 @@ observeEvent(input$hsb_data, {
 })
 
 observeEvent(input$mpg_data, {
-  sampdata$s <- mpg
+  sampdata$s <- ggplot2::mpg
 })
 
 observeEvent(input$diamonds_data, {
-  sampdata$s <- diamonds
+  sampdata$s <- ggplot2::diamonds
 })
 
 uploadata <- reactiveValues(t = NULL)
