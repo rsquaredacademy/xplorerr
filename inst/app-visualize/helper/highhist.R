@@ -1,7 +1,7 @@
 highist <- function(data, column, xlab = ' ', color = 'blue') {
   
   da <- data %>%
-    select_(column) %>%
+    dplyr::select(dplyr::all_of(column)) %>%
     pull(1) 
   
   

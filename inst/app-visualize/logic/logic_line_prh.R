@@ -25,7 +25,7 @@ observeEvent(input$finalok, {
     }
     colnames(num_data) <- j
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'linely_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'linely_select_y',
@@ -73,7 +73,7 @@ observeEvent(input$submit_part_train_per, {
     }
     colnames(num_data) <- j
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'linely_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'linely_select_y',

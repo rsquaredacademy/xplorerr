@@ -7,7 +7,7 @@ observeEvent(input$finalok, {
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'gbar_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -24,7 +24,7 @@ observeEvent(input$submit_part_train_per, {
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'gbar_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -39,7 +39,7 @@ observeEvent(input$submit_part_train_per, {
 gselectedbar <- reactive({
   req(input$gbar_select_x)
   out <- final_split$train %>%
-    select(input$gbar_select_x)
+    dplyr::select(dplyr::all_of(input$gbar_select_x))
   out
 })
 

@@ -57,7 +57,7 @@ observeEvent(input$finalok, {
             
             
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'gline_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'gline_y',
@@ -100,7 +100,7 @@ observeEvent(input$submit_part_train_per, {
     colnames(num_data) <- j
 
     if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'gline_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'gline_y',
@@ -122,7 +122,7 @@ observeEvent(input$submit_part_train_per, {
 gselectedline <- reactive({
   req(input$gline_select_x)
   out <- final_split$train %>%
-    select(input$gline_select_x, input$gline_y)
+    dplyr::select(dplyr::all_of(c(input$gline_select_x, input$gline_y)))
   out
 })
 

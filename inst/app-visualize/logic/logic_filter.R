@@ -78,8 +78,9 @@ observeEvent(input$button_filt_yes, {
 
 observeEvent(input$submit_dply_filt, {
 
+  expr <- paste(input$dplyr_filter, input$dplyr_filt_op, input$dplyr_filt_val)
   filt_data$p <- filt_data$p %>%
-    filter_(paste(input$dplyr_filter, input$dplyr_filt_op, input$dplyr_filt_val))
+    dplyr::filter(eval(parse(text = expr)))
 
 })
 

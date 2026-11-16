@@ -12,7 +12,7 @@ highbox <- function(data, y, x, col = 'blue',
                     sub_ftype = 'italic', sub_size = '12px') {
   
   da <- data %>%
-    select_(y, x)
+    dplyr::select(dplyr::all_of(c(y, x)))
   
   colnames(da) <- c('y', 'x')
   

@@ -1,16 +1,12 @@
 bibar <- function(data, x, y, horizontal = FALSE, stacked = FALSE) {
 
 	da <- data %>%
-	  select_(x, y) %>%
+	  dplyr::select(dplyr::all_of(c(x, y))) %>%
 	  table()
 
-	xcat <- da %>%
-	  rownames() %>%
-	  as.numeric()
-	  
-	types <- da %>%
-    ncol() %>%
-    seq_len()
+	xcat <- rownames(da)
+
+	types <- seq_len(ncol(da))
 
   if (horizontal) {
 
@@ -43,7 +39,8 @@ bibar <- function(data, x, y, horizontal = FALSE, stacked = FALSE) {
 
 	for (i in types) {
 	  h <- h %>%
-	    hc_add_series(data = da[i, ] %>% as.vector()) 
+	    hc_add_series(data = as.vector(da[, i]),
+	                  name = colnames(da)[i])
 	}
 
 	h

@@ -26,25 +26,19 @@ freq_cont.default <- function(dframe, x, bins = 5) {
   }
 
   var_name <- x
-  data <- dframe %>%
-          select_(x) %>%
-          as.data.frame() %>%
-          unlist() %>%
-          na.omit()
-  n_bins <- bins
-  inta <- intervals(data, bins)
-  result <- freq(data, bins, inta)
-  data_len <- length(data)
-  cum <- cumsum(result)
-  per <- percent(result, data_len)
-  cum_per <- percent(cum, data_len)
-  out <- list(breaks = inta,
-              frequency = result,
-              cumulative = cum,
-              percent = per,
-              cum_percent = cum_per,
-              bins = n_bins,
-              data = data,
+  # descriptr counts each value exactly once, including values that fall on a
+  # bin edge; the copy of that code kept in this app counted them twice.
+  # (descriptr's internal tidyselect call warns; that warning is not about the
+  # data and is silenced here.)
+  ft <- suppressWarnings(descriptr::ds_freq_table(dframe, x, bins))
+  ut <- ft$utility
+  out <- list(breaks = ut$breaks,
+              frequency = ut$frequency,
+              cumulative = ut$cumulative,
+              percent = ut$percent,
+              cum_percent = ut$cum_percent,
+              bins = ut$bins,
+              data = ut$data,
               varname = var_name)
 
   class(out) <- "freq_cont"

@@ -27,7 +27,7 @@ observeEvent(input$finalok, {
     colnames(num_data) <- j
     
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'gline2_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -48,7 +48,7 @@ observeEvent(input$finalok, {
         if (is.null(dim(f_data))) {
         h <- final_split$train %>% map(is.factor) %>% unlist()
         q <- names(which(h == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- q
         updateSelectInput(session, inputId = "gline2_group",
             choices = names(fdata))
@@ -97,7 +97,7 @@ observeEvent(input$submit_part_train_per, {
     colnames(num_data) <- j
     
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'gline2_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -118,7 +118,7 @@ observeEvent(input$submit_part_train_per, {
         if (is.null(dim(f_data))) {
         h <- final_split$train %>% map(is.factor) %>% unlist()
         q <- names(which(h == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- q
         updateSelectInput(session, inputId = "gline2_group",
             choices = names(fdata), selected = names(fdata))
@@ -152,7 +152,7 @@ observeEvent(input$gline2_col_yes, {
   if (is.null(dim(f_data))) {
     h <- final_split$train %>% map(is.factor) %>% unlist()
     q <- names(which(h == TRUE))
-    fdata <- tibble::as_data_frame(f_data)
+    fdata <- tibble::as_tibble(f_data)
     colnames(fdata) <- q
     updateSelectInput(session, inputId = "gline2_col",
       choices = names(fdata), selected = '')        
@@ -177,7 +177,7 @@ observeEvent(input$gline2_ltype_yes, {
   if (is.null(dim(f_data))) {
     h <- final_split$train %>% map(is.factor) %>% unlist()
     q <- names(which(h == TRUE))
-    fdata <- tibble::as_data_frame(f_data)
+    fdata <- tibble::as_tibble(f_data)
     colnames(fdata) <- q
     updateSelectInput(session, inputId = "gline2_ltype",
       choices = names(fdata), selected = '')        
@@ -202,7 +202,7 @@ observeEvent(input$gline2_size_yes, {
   if (is.null(dim(f_data))) {
     h <- final_split$train %>% map(is.factor) %>% unlist()
     q <- names(which(h == TRUE))
-    fdata <- tibble::as_data_frame(f_data)
+    fdata <- tibble::as_tibble(f_data)
     colnames(fdata) <- q
     updateSelectInput(session, inputId = "gline2_size",
       choices = names(fdata), selected = '')        
@@ -220,7 +220,7 @@ output$gline2_size_ui <- renderUI({
 gselectedline2 <- reactive({
   req(input$gline2_select_x)
   out <- final_split$train %>%
-    select(input$gline2_y)
+    dplyr::select(dplyr::all_of(input$gline2_y))
   out
 })
 
