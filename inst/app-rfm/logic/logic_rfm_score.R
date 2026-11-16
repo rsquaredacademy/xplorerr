@@ -34,6 +34,38 @@ observeEvent(input$finalok, {
 
 	updateSelectInput(
 		session,
+		inputId = "rfm_customer_id_c_2",
+		choices = names(final_sel$a),
+		selected = names(final_sel$a)
+	)
+
+	updateSelectInput(
+		session,
+		inputId = "rfm_n_transactions_c_2",
+		choices = names(final_sel$a),
+		selected = names(final_sel$a)
+	)
+
+	updateSelectInput(
+		session,
+		inputId = "rfm_order_date_c",
+		choices = names(final_sel$a),
+		selected = names(final_sel$a)
+	)
+
+	updateSelectInput(
+		session,
+		inputId = "rfm_total_revenue_c_2",
+		choices = names(final_sel$a),
+		selected = names(final_sel$a)
+	)
+
+}) 
+
+observeEvent(input$finalok, {
+
+	updateSelectInput(
+		session,
 		inputId = "rfm_customer_id_t",
 		choices = names(final_sel$a),
 		selected = names(final_sel$a)
@@ -70,7 +102,7 @@ comp_rfm_customer_score <- eventReactive(input$submit_rfm_customer_score, {
 
 		rfm_table_customer(data = final_sel$a, customer_id = !! sym(as.character(input$rfm_customer_id_c)),
 			n_transactions = !! sym(as.character(input$rfm_n_transactions_c)),
-			recency_days = !! sym(as.character(input$rfm_recency_days_c)), 
+			recency = !! sym(as.character(input$rfm_recency_days_c)), 
 			total_revenue = !! sym(as.character(input$rfm_total_revenue_c)),
 			analysis_date = input$rfm_analysis_date_c, recency_bins = input$rfm_recency_bins_c,
 			frequency_bins = input$rfm_frequency_bins_c, monetary_bins = input$rfm_monetary_bins_c)
@@ -81,28 +113,28 @@ comp_rfm_customer_score_2 <- eventReactive(input$submit_rfm_customer_score_2, {
 
 		rfm_table_customer(data = final_sel$a, customer_id = !! sym(as.character(input$rfm_customer_id_c_2)),
 			n_transactions = !! sym(as.character(input$rfm_n_transactions_c_2)),
-			recency_days = !! sym(as.character(input$rfm_order_date_c)), 
+			recency = !! sym(as.character(input$rfm_order_date_c)), 
 			total_revenue = !! sym(as.character(input$rfm_total_revenue_c_2)),
 			analysis_date = input$rfm_analysis_date_c_2, recency_bins = input$rfm_recency_bins_c_2,
 			frequency_bins = input$rfm_frequency_bins_c_2, monetary_bins = input$rfm_monetary_bins_c_2)
 
 }) 
 
-output$rfm_transaction_score_out <- renderDataTable({
+output$rfm_transaction_score_out <- DT::renderDT({
 	comp_rfm_transaction_score() %>%
 	  use_series(rfm) %>%
 	  as.data.frame()
 
 })
 
-output$rfm_customer_score_out <- renderDataTable({
+output$rfm_customer_score_out <- DT::renderDT({
 	comp_rfm_customer_score() %>%
 	  use_series(rfm) %>%
 	  as.data.frame()
 
 })
 
-output$rfm_customer_score_out_2 <- renderDataTable({
+output$rfm_customer_score_out_2 <- DT::renderDT({
 	comp_rfm_customer_score_2() %>%
 	  use_series(rfm) %>%
 	  as.data.frame()
@@ -161,16 +193,24 @@ output$plot_barchart <- renderPlot({
 
 rfm_histogram_generate <- reactiveValues(a = NULL)
 
+rfm_hist_metric <- reactive({
+  metric <- input$rfm_hist_metric
+  if (is.null(metric) || !metric %in% c('recency', 'frequency', 'monetary')) {
+    metric <- 'recency'
+  }
+  metric
+})
+
 observeEvent(input$submit_rfm_transaction_score, {
-  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a)
+  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
 observeEvent(input$submit_rfm_customer_score, {
-  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a)
+  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
 observeEvent(input$submit_rfm_customer_score_2, {
-  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a)
+  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
 output$plot_histogram <- renderPlot({
