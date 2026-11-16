@@ -279,6 +279,11 @@ my folders was the Frequency-II help link, now pointing at `ds_freq_table.html` 
 5. **Release note for H8:** vistributions 0.2.2 must be on CRAN before this xplorerr release claims
    the binomial percentile is fixed; until then the caption at the defaults is false for anyone with
    0.2.1.
+6. **Test-harness artefact:** running these tests with `Rscript` evaluates the plot outputs, so R
+   opens its default `pdf` device and writes `Rplots.pdf` into the app directory (`inst/app-rfm/`
+   while the rfm tests run). It is not part of the app; please add `inst/app-*/Rplots.pdf` (or
+   `Rplots.pdf`) to `.gitignore` or run the tests with `grDevices::pdf(NULL)`. I removed the two
+   copies that got caught in my commits.
 
 ## Deferred / not changed (with one line each)
 
