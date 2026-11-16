@@ -275,6 +275,15 @@ xpl_ts_var_test <- function(data, variables = NULL, group_var = "NULL",
   }
 
   xpl_show(result)
+
+  # the export computes the folded two-sided F p but its print method shows
+  # only the two one-sided tails; show it as well (aud1 M1)
+  if (identical(alternative[1], "all")) {
+    cat(sprintf("\n    Two-sided test       Ha: ratio != 1\n  Pr(|F| > f) = %.4f\n",
+      result$two_tail))
+  }
+
+  invisible(result)
 }
 
 # binomial test
