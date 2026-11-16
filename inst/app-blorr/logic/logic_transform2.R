@@ -1,5 +1,15 @@
 library(stringr)
 
+    # the choices the Transform tab offers; a column whose class is not listed
+    # would silently be converted to numeric (TRUE -> 1), so every class the
+    # apps sample or upload can carry is represented here
+    xpl_data_types <- c('numeric', 'factor', 'Date', 'character', 'integer', 'ordered', 'logical', 'POSIXct')
+
+    xpl_default_data_type <- function(x) {
+        hit <- intersect(class(x), xpl_data_types)
+        if (length(hit) > 0) hit[1] else xpl_data_types[1]
+    }
+
     output$trans_try <- renderUI({
         ncol <- as.integer(ncol(uploadata$t))
 
@@ -17,8 +27,8 @@ library(stringr)
             column(3,
               selectInput(paste0("data_type_", i),
                           label = '',  width = '150px',
-                          choices = c('numeric', 'factor', 'Date', 'character', 'integer'),
-                          selected = class(uploadata$t[[i]]))
+                          choices = xpl_data_types,
+                          selected = xpl_default_data_type(uploadata$t[[i]]))
             ),
             column(3,
               conditionalPanel(condition = paste(paste0("input.data_type_", i), "== 'Date'"),
@@ -118,15 +128,27 @@ library(stringr)
             x    <- original()[[save_names()[i]]]
             type <- data_types()[i]
 
-            out[[i]] <- switch(
-                type,
-                Date      = as.Date(x, format = input[[paste0('date_type_', i)]]),
-                numeric   = as.numeric(x),
-                factor    = as.factor(x),
-                character = as.character(x),
-                integer   = as.integer(x),
-                x
-            )
+            if (is.null(type) || !type %in% xpl_data_types) {
+                type <- xpl_default_data_type(x)
+            }
+
+            if (identical(type, 'Date')) {
+                format <- input[[paste0('date_type_', i)]]
+                if (is.null(format) || !nzchar(format)) format <- '%Y %m %d'
+                out[[i]] <- as.Date(x, format = format)
+            } else {
+                out[[i]] <- switch(
+                    type,
+                    POSIXct   = as.POSIXct(x),
+                    numeric   = as.numeric(x),
+                    factor    = as.factor(x),
+                    ordered   = as.ordered(x),
+                    character = as.character(x),
+                    integer   = as.integer(x),
+                    logical   = as.logical(x),
+                    x
+                )
+            }
 
         }
         names(out) <- new_names()

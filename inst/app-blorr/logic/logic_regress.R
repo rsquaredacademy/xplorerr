@@ -24,8 +24,22 @@ output$reg1_title <- renderUI({
   r1_title()
 })
 
+# blorr 0.3.2 labels the three association cells "%" but prints the proportions
+# (0.9838 where the value is 98.38%). Scale those three cells by 100 for display
+# only; every number still comes from the blorr object and the other cells
+# (pairs, Somers' D, gamma, tau-a, c) are printed unchanged. A later blorr that
+# prints percentages itself would already exceed 1, so those values are kept.
+regress_display <- function(x) {
+  pct <- c("concordance", "discordance", "tied")
+  value <- x$blr_cord[pct]
+  if (all(unlist(value, use.names = FALSE) <= 1)) {
+    x$blr_cord[pct] <- value * 100
+  }
+  x
+}
+
 output$regress_out <- renderPrint({
-    d_regress()
+    print(regress_display(d_regress()))
 })
 
 
