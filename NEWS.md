@@ -2,6 +2,13 @@
 
 This is a patch release that repairs the apps and removes two policy risks.
 
+- Each histogram tab scales its axis from its own bins; histogram annotations
+  use the histogram controls, and zero custom bar widths use the default width.
+- Logistic validation accepts function-term predictors using the submitted
+  model's retained training data. Lorenz validation also offers test data.
+- Residual versus regressor plots retain the submitted OLS training rows.
+  Unsupported Breusch-Pagan variance-predictor combinations show an actionable
+  validation message.
 - Corrected histogram interval controls with browser string inputs; boolean
   select and radio values are converted before they reach plotting functions.
 - OLS tabs accept function terms in model formulas. Box and line axis defaults

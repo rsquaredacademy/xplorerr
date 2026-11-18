@@ -30,27 +30,32 @@ output$avplot <- renderPlot({
 })
 
 
-observeEvent(input$button_split_no, {
-    updateSelectInput(session,
-                      inputId = "resreg_var",
-                      choices = names(final_split$train))
-})
-
-observeEvent(input$submit_part_train_per, {
-    updateSelectInput(session,
-                      inputId = "resreg_var",
-                      choices = names(final_split$train))
+observe({
+  if (isTRUE(input$resreg_use_prev)) {
+    k <- all_use_n()
+    data <- eval(k$call$data, environment(formula(k)))
+  } else {
+    data <- final_split$train
+  }
+  choices <- names(data)
+  selected <- input$resreg_var
+  if (!length(selected) || !selected %in% choices) selected <- choices[1]
+  updateSelectInput(session, "resreg_var", choices = choices, selected = selected)
 })
 
 
 d_resreg_mod <- eventReactive(input$submit_resreg_plot, {
   if(input$resreg_use_prev) {
     k <- all_use_n()
+    data <- eval(k$call$data, environment(formula(k)))
   } else {
-    k <- lm(stats::as.formula(input$resreg_fmla), data = final_split$train)
+    data <- final_split$train
+    k <- lm(stats::as.formula(input$resreg_fmla), data = data)
   }
+  shiny::validate(need(input$resreg_var %in% names(data),
+    "Select a regressor from the model's retained training data."))
   # align the supplied data to the rows actually used by the fit (dropped NAs)
-  data <- as.data.frame(final_split$train)
+  data <- as.data.frame(data)
   used <- match(rownames(model.frame(k)), rownames(data))
   data <- data[used, , drop = FALSE]
   rvsr_plot_shiny(k, data, as.character(input$resreg_var))

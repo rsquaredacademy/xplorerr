@@ -13,7 +13,7 @@ infl_result <- eventReactive(input$submit_infl, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$infl_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$infl_fmla), data = data, family = binomial(link = "logit"))
   }
   return(k)
 })
@@ -29,7 +29,7 @@ lev_result <- eventReactive(input$submit_lev, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$lev_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$lev_fmla), data = data, family = binomial(link = "logit"))
   }
   return(k)
 })
@@ -45,7 +45,7 @@ fit_result <- eventReactive(input$submit_fit, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$fit_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$fit_fmla), data = data, family = binomial(link = "logit"))
   }
   return(k)
 })
@@ -62,7 +62,7 @@ dfbetas_result <- eventReactive(input$submit_dfbetas, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$dfbetas_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$dfbetas_fmla), data = data, family = binomial(link = "logit"))
   }
   return(k)
 })

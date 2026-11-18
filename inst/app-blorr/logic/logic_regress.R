@@ -4,7 +4,9 @@
 # (for example after changing the training partition).
 model <- eventReactive(input$submit_regress, {
   req(input$regress_fmla)
-  glm(input$regress_fmla, data = final_split$train,
+  # Retain the submitted raw columns for prediction with function terms.
+  train_data <- final_split$train
+  glm(stats::as.formula(input$regress_fmla), data = train_data,
     family = binomial(link = "logit"))
 })
 
@@ -46,7 +48,7 @@ result <- eventReactive(input$submit_mfs, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$mfs_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$mfs_fmla), data = data, family = binomial(link = "logit"))
   }
   return(blorr::blr_model_fit_stats(k))
 })
@@ -59,8 +61,8 @@ output$mfs <- renderPrint({
 # multiple model fit statistics
 mmfs_result <- eventReactive(input$submit_mmfs, {
   data <- final_split$train
-  m1 <- glm(input$mmfs_fmla_1, data = data, family = binomial(link = "logit"))
-  m2 <- glm(input$mmfs_fmla_2, data = data, family = binomial(link = "logit"))
+  m1 <- glm(stats::as.formula(input$mmfs_fmla_1), data = data, family = binomial(link = "logit"))
+  m2 <- glm(stats::as.formula(input$mmfs_fmla_2), data = data, family = binomial(link = "logit"))
   blorr::blr_multi_model_fit_stats(m1, m2)
 })
 

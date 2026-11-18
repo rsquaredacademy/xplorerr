@@ -250,7 +250,9 @@ source("helper/freq-cont.R")
     output$hist_1 <- renderPlot({
 
         hist_plot(h()$data, bins = h()$bins, title = input$hist_title,
-            xlab = input$hist_xlabel, ylab = input$hist_ylabel, ylimit = c(0, ymax()),
+            xlab = input$hist_xlabel, ylab = input$hist_ylabel,
+            ylimit = c(0, hist_ylim(h()$data, h()$bins, as.logical(input$hist_frequency),
+              right = as.logical(input$hist_interval))),
             probability = as.logical(input$hist_frequency), right = as.logical(input$hist_interval),
             axes = as.logical(input$hist_hideaxes), labels = as.logical(input$hist_showlabels))
 
@@ -307,11 +309,11 @@ source("helper/freq-cont.R")
             leg_textcol = input$hist_leg_textcol, leg_textfont = input$hist_leg_textfont, leg_textcolumns = input$hist_leg_textcolumns,
             leg_texthoriz = as.logical(input$hist_leg_texthoriz), leg_title = input$hist_leg_title,
             leg_titlecol = input$hist_leg_titlecol, leg_textadj = input$hist_leg_textadj,
-            text_p = input$bbox_plottext, text_x_loc = input$bbox_text_x_loc,
-            text_y_loc = input$bbox_text_y_loc, text_col = input$bbox_textcolor, text_font = input$bbox_textfont,
-            text_size = input$bbox_textsize, m_text = input$bbox_mtextplot, m_side = input$bbox_mtext_side,
-            m_line = input$bbox_mtext_line, m_adj = input$bbox_mtextadj, m_col = input$bbox_mtextcolor,
-            m_font = input$bbox_mtextfont, m_cex = input$bbox_mtextsize)
+            text_p = input$hist_plottext, text_x_loc = input$hist_text_x_loc,
+            text_y_loc = input$hist_text_y_loc, text_col = input$hist_textcolor, text_font = input$hist_textfont,
+            text_size = input$hist_textsize, m_text = input$hist_mtextplot, m_side = input$hist_mtext_side,
+            m_line = input$hist_mtext_line, m_adj = input$hist_mtextadj, m_col = input$hist_mtextcolor,
+            m_font = input$hist_mtextfont, m_cex = input$hist_mtextsize)
 
     })
 
@@ -333,11 +335,11 @@ source("helper/freq-cont.R")
             leg_textcol = input$hist_leg_textcol, leg_textfont = input$hist_leg_textfont, leg_textcolumns = input$hist_leg_textcolumns,
             leg_texthoriz = as.logical(input$hist_leg_texthoriz), leg_title = input$hist_leg_title,
             leg_titlecol = input$hist_leg_titlecol, leg_textadj = input$hist_leg_textadj,
-            text_p = input$bbox_plottext, text_x_loc = input$bbox_text_x_loc,
-            text_y_loc = input$bbox_text_y_loc, text_col = input$bbox_textcolor, text_font = input$bbox_textfont,
-            text_size = input$bbox_textsize, m_text = input$bbox_mtextplot, m_side = input$bbox_mtext_side,
-            m_line = input$bbox_mtext_line, m_adj = input$bbox_mtextadj, m_col = input$bbox_mtextcolor,
-            m_font = input$bbox_mtextfont, m_cex = input$bbox_mtextsize)
+            text_p = input$hist_plottext, text_x_loc = input$hist_text_x_loc,
+            text_y_loc = input$hist_text_y_loc, text_col = input$hist_textcolor, text_font = input$hist_textfont,
+            text_size = input$hist_textsize, m_text = input$hist_mtextplot, m_side = input$hist_mtext_side,
+            m_line = input$hist_mtext_line, m_adj = input$hist_mtextadj, m_col = input$hist_mtextcolor,
+            m_font = input$hist_mtextfont, m_cex = input$hist_mtextsize)
 
     })
 
@@ -361,9 +363,9 @@ source("helper/freq-cont.R")
             leg_textcol = input$hist_leg_textcol, leg_textfont = input$hist_leg_textfont, leg_textcolumns = input$hist_leg_textcolumns,
             leg_texthoriz = as.logical(input$hist_leg_texthoriz), leg_title = input$hist_leg_title,
             leg_titlecol = input$hist_leg_titlecol, leg_textadj = input$hist_leg_textadj,
-            text_p = input$bbox_plottext, text_x_loc = input$bbox_text_x_loc,
-            text_y_loc = input$bbox_text_y_loc, text_col = input$bbox_textcolor, text_font = input$bbox_textfont,
-            text_size = input$bbox_textsize, m_text = input$bbox_mtextplot, m_side = input$bbox_mtext_side,
-            m_line = input$bbox_mtext_line, m_adj = input$bbox_mtextadj, m_col = input$bbox_mtextcolor,
-            m_font = input$bbox_mtextfont, m_cex = input$bbox_mtextsize)
+            text_p = input$hist_plottext, text_x_loc = input$hist_text_x_loc,
+            text_y_loc = input$hist_text_y_loc, text_col = input$hist_textcolor, text_font = input$hist_textfont,
+            text_size = input$hist_textsize, m_text = input$hist_mtextplot, m_side = input$hist_mtext_side,
+            m_line = input$hist_mtext_line, m_adj = input$hist_mtextadj, m_col = input$hist_mtextcolor,
+            m_font = input$hist_mtextfont, m_cex = input$hist_mtextsize)
     })

@@ -52,6 +52,10 @@ observe({
 })
 
 result_bp <- eventReactive(input$submit_het_bp, {
+  # olsrr 0.7.1 cannot reconstruct some function-term auxiliary models
+  # (notably mixed transformed/factor terms with vars or rhs). Preserve
+  # combinations it supports and turn its error into actionable validation.
+  tryCatch({
   if (as.logical(input$het_bp_fv) == FALSE) {
     if (input$bp_use_prev) {
       ols_test_breusch_pagan(all_use_n(), as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
@@ -69,6 +73,12 @@ result_bp <- eventReactive(input$submit_het_bp, {
         as.logical(input$het_bp_mult), as.character(input$het_bp_padj))
     }
   }
+  }, error = function(e) {
+    shiny::validate(need(FALSE, paste0(
+      "Breusch-Pagan could not use these variance predictors. ",
+      "olsrr may not support this combination of function terms; ",
+      "try fitted values = TRUE and RHS = FALSE. Details: ", conditionMessage(e))))
+  })
 })
 
 output$het_bp_out <- renderPrint({

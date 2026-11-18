@@ -169,7 +169,7 @@ source("helper/bbar-plot.R")
     widths_bar2 <- reactive({
         ncol <- as.integer(input$nbarwidth2)
         if (ncol < 1) {
-          colors <- NULL
+          colors <- 1
         } else {
           collect <- list(lapply(1:ncol, function(i) {
                           input[[paste("n_bar2width_", i)]]

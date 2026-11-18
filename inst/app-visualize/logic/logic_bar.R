@@ -149,7 +149,7 @@ source("helper/ubar_plot.R")
     widths_bar <- reactive({
         ncol <- as.integer(input$nbarwidth)
         if (ncol < 1) {
-          colors <- NULL
+          colors <- 1
         } else {
           collect <- list(lapply(1:ncol, function(i) {
                           input[[paste("n_barwidth_", i)]]

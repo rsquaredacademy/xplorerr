@@ -39,6 +39,14 @@ tabPanel('Lorenz Curve', value = 'tab_lorenz_curve',
 	  ),
     
     fluidRow(
+      column(2, align = 'right', br(), h5('Use test data:')),
+      column(2, align = 'left', br(),
+        checkboxInput('lorenz_use_test_data', label = '', value = FALSE),
+        bsTooltip('lorenz_use_test_data', 'Use the test/validation data.',
+          'left', options = list(container = 'body')))
+    ),
+
+    fluidRow(
         column(12, align = 'center',
         br(),
         br(),
