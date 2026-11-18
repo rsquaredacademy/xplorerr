@@ -36,8 +36,17 @@ xpl_data_type <- function(x) {
 }
 
 # set the inputs the transform UI would create for every column
+#
+# `gap` is the separator in the rename ids. inferr, descriptr and rfm build
+# them with paste() (new_name_ 1, with a space); olsrr, blorr and visualize
+# build them with paste0() (new_name_1, no space).
+xpl_transform_gap <- function(app) {
+  if (app %in% c("olsrr", "blorr", "visualize")) "" else " "
+}
+
 xpl_set_transform <- function(session, data, types = NULL, new_names = NULL,
-                              date_formats = NULL) {
+                              date_formats = NULL, gap = " ", app = NULL) {
+  if (!is.null(app)) gap <- xpl_transform_gap(app)
   n <- length(data)
   if (is.null(types)) types <- vapply(data, xpl_data_type, character(1))
   if (is.null(new_names)) new_names <- names(data)
@@ -45,8 +54,8 @@ xpl_set_transform <- function(session, data, types = NULL, new_names = NULL,
   args <- stats::setNames(as.list(types), paste0("data_type_", seq_len(n)))
   do.call(session$setInputs, args)
 
-  # the UI ids keep the space: new_name_ 1, new_name_ 2, ...
-  args <- stats::setNames(as.list(new_names), paste("new_name_", seq_len(n)))
+  args <- stats::setNames(as.list(new_names),
+    paste0("new_name_", gap, seq_len(n)))
   do.call(session$setInputs, args)
 
   if (!is.null(date_formats)) {
