@@ -544,26 +544,12 @@ output$ui_inflobsplot <- renderUI({
 })
 
 output$ui_inflobsprint <- renderUI({
+  # only Cook's D Bar Plot has a numeric text result; the other procedures
+  # are plots and previously showed an empty text panel
   if (input$inflobs_select == "Cook's D Bar Plot") {
     column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Potential Residual Plot") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Cook's D Chart") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "DFBETAs Panel") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Deleted Stud Resid vs Fitted") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "DFFITS Plot") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Studentized Residuals vs Leverage") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Studentized Residual Plot") {
-   column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Standardized Residual Chart") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Hadi Plot") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
+  } else {
+    NULL
   }
 })
 
@@ -671,30 +657,16 @@ output$inflobsplot <- renderPlot({
   }
 })
 
+# The plot outputs are ggplot objects, so printing them as text leaves an
+# empty panel. Cook's D is summarised as numbers; the other plot-only choices
+# no longer render an empty text box (see ui_inflobsprint).
 output$inflobs <- renderPrint({
   if (input$inflobs_select == "Cook's D Bar Plot") {
-    k <- result_cdbp()
-    k
-  } else if (input$inflobs_select == "Cook's D Chart") {
-    k <- result_cdc()
-    k
-  } else if (input$inflobs_select == "DFBETAs Panel") {
-    k <- result_dfbetas()
-    k
-  } else if (input$inflobs_select == "Deleted Stud Resid vs Fitted") {
-    k <- result_dsrvsp()
-    k
-  } else if (input$inflobs_select == "DFFITS Plot") {
-    k <- result_dffits()
-    k
-  } else if (input$inflobs_select == "Studentized Residuals vs Leverage") {
-    k <- result_srvslev()
-    k
-  } else if (input$inflobs_select == "Studentized Residual Plot") {
-    k <- result_srplot()
-    k
-  } else if (input$inflobs_select == "Standardized Residual Chart") {
-    k <- result_srchart()
-    k
+    m <- if (input$cdbp_use_prev) all_use_n() else cdbp_mod()
+    cd <- stats::cooks.distance(m)
+    top <- utils::head(sort(cd, decreasing = TRUE), 5)
+    cat("Largest Cook's D values\n")
+    print(data.frame(observation = names(top),
+      cooks_d = round(as.numeric(top), 4)), row.names = FALSE)
   }
 })
