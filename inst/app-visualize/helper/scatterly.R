@@ -198,9 +198,15 @@ scatterly <- function(data, x, y, name = NA, text = NA,
   
   if(fit_line) {
     
+    # fit on the same complete x/y rows as the marked points; otherwise the
+    # fitted line is longer than the marker trace when either column has NA
+    fit_data <- data.frame(x = x, y = y)
+    fit_data <- fit_data[stats::complete.cases(fit_data), , drop = FALSE]
+    fit <- stats::lm(y ~ x, data = fit_data)
+
     p <- p %>%
-      add_trace(x = x,
-                y = ~fitted(lm(y ~ x)),
+      add_trace(x = fit_data$x,
+                y = stats::fitted(fit),
                 mode = 'markers+lines',
                 line = list(
                   color = line_col,
