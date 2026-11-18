@@ -86,7 +86,14 @@ d_levtest <- eventReactive(input$submit_levtest, {
 d_levtestg <- eventReactive(input$submit_levtestg, {
   req(input$var_levtestg1)
   req(input$var_levtestg2)
+  req(all(c(input$var_levtestg1, input$var_levtestg2) %in% names(final_split$train)))
   data <- final_split$train[, c(input$var_levtestg1, input$var_levtestg2)]
+  # Levene's test needs at least two observed groups; a one-level factor
+  # otherwise fails inside the contrasts machinery with an internal error
+  groups <- as.factor(data[[input$var_levtestg2]])
+  groups <- stats::na.omit(groups)
+  shiny::validate(need(nlevels(droplevels(groups)) >= 2,
+    "The grouping variable must have at least two observed groups."))
   xpl_levene_test(data, input$var_levtestg1, group_var = input$var_levtestg2)
 })
 
