@@ -1,3 +1,32 @@
+# validate the scoring inputs before rfm computes quantiles; an invalid
+# selection must show a message instead of ending the session
+xpl_rfm_check_columns <- function(data, cols) {
+  shiny::validate(
+    need(is.data.frame(data) && nrow(data) > 0,
+      "The data has no rows; submit a non-empty dataset."),
+    need(all(nzchar(cols)),
+      "Select a column for every RFM field."),
+    need(all(cols %in% names(data)),
+      "Select a valid column for every RFM field."),
+    need(!anyDuplicated(cols),
+      "Select a different column for each RFM field.")
+  )
+}
+
+xpl_rfm_check_numeric <- function(data, cols) {
+  ok <- vapply(cols, function(z) {
+    v <- data[[z]]
+    is.numeric(v) && all(is.finite(v))
+  }, logical(1))
+  shiny::validate(need(all(ok),
+    "The selected numeric RFM columns must not contain missing or infinite values."))
+}
+
+xpl_rfm_check_analysis_date <- function(x) {
+  shiny::validate(need(!is.null(x) && length(x) == 1 && !is.na(x),
+    "Select an analysis date."))
+}
+
 observeEvent(input$finalok, {
 
 		updateSelectInput(
@@ -90,6 +119,11 @@ observeEvent(input$finalok, {
 
 comp_rfm_transaction_score <- eventReactive(input$submit_rfm_transaction_score, {
 
+		cols <- c(input$rfm_customer_id_t, input$rfm_order_date_t, input$rfm_revenue_t)
+		xpl_rfm_check_columns(final_sel$a, cols)
+		xpl_rfm_check_numeric(final_sel$a, input$rfm_revenue_t)
+		xpl_rfm_check_analysis_date(input$rfm_analysis_date_t)
+
 		rfm_table_order(data = final_sel$a, customer_id = !! sym(as.character(input$rfm_customer_id_t)),
 			order_date = !! sym(as.character(input$rfm_order_date_t)), 
 			revenue = !! sym(as.character(input$rfm_revenue_t)), 		
@@ -99,6 +133,14 @@ comp_rfm_transaction_score <- eventReactive(input$submit_rfm_transaction_score, 
 }) 
 
 comp_rfm_customer_score <- eventReactive(input$submit_rfm_customer_score, {
+
+		cols <- c(input$rfm_customer_id_c, input$rfm_n_transactions_c,
+			input$rfm_recency_days_c, input$rfm_total_revenue_c)
+		xpl_rfm_check_columns(final_sel$a, cols)
+		xpl_rfm_check_numeric(final_sel$a,
+			c(input$rfm_n_transactions_c, input$rfm_recency_days_c,
+				input$rfm_total_revenue_c))
+		xpl_rfm_check_analysis_date(input$rfm_analysis_date_c)
 
 		rfm_table_customer(data = final_sel$a, customer_id = !! sym(as.character(input$rfm_customer_id_c)),
 			n_transactions = !! sym(as.character(input$rfm_n_transactions_c)),
@@ -110,6 +152,13 @@ comp_rfm_customer_score <- eventReactive(input$submit_rfm_customer_score, {
 }) 
 
 comp_rfm_customer_score_2 <- eventReactive(input$submit_rfm_customer_score_2, {
+
+		cols <- c(input$rfm_customer_id_c_2, input$rfm_n_transactions_c_2,
+			input$rfm_order_date_c, input$rfm_total_revenue_c_2)
+		xpl_rfm_check_columns(final_sel$a, cols)
+		xpl_rfm_check_numeric(final_sel$a,
+			c(input$rfm_n_transactions_c_2, input$rfm_total_revenue_c_2))
+		xpl_rfm_check_analysis_date(input$rfm_analysis_date_c_2)
 
 		rfm_table_customer(data = final_sel$a, customer_id = !! sym(as.character(input$rfm_customer_id_c_2)),
 			n_transactions = !! sym(as.character(input$rfm_n_transactions_c_2)),
@@ -158,14 +207,17 @@ observeEvent(input$submit_rfm_customer_score_2, {
 rfm_heatmap_generate <- reactiveValues(a = NULL)
 
 observeEvent(input$submit_rfm_transaction_score, {
+  req(rfm_final_score$a)
   rfm_heatmap_generate$a <- rfm_plot_heatmap(rfm_final_score$a)
 })
 
 observeEvent(input$submit_rfm_customer_score, {
+  req(rfm_final_score$a)
   rfm_heatmap_generate$a <- rfm_plot_heatmap(rfm_final_score$a)
 })
 
 observeEvent(input$submit_rfm_customer_score_2, {
+  req(rfm_final_score$a)
   rfm_heatmap_generate$a <- rfm_plot_heatmap(rfm_final_score$a)
 })
 
@@ -176,14 +228,17 @@ output$plot_heatmap <- renderPlot({
 rfm_barchart_generate <- reactiveValues(a = NULL)
 
 observeEvent(input$submit_rfm_transaction_score, {
+  req(rfm_final_score$a)
   rfm_barchart_generate$a <- rfm_plot_bar_chart(rfm_final_score$a)
 })
 
 observeEvent(input$submit_rfm_customer_score, {
+  req(rfm_final_score$a)
   rfm_barchart_generate$a <- rfm_plot_bar_chart(rfm_final_score$a)
 })
 
 observeEvent(input$submit_rfm_customer_score_2, {
+  req(rfm_final_score$a)
   rfm_barchart_generate$a <- rfm_plot_bar_chart(rfm_final_score$a)
 })
 
@@ -202,14 +257,17 @@ rfm_hist_metric <- reactive({
 })
 
 observeEvent(input$submit_rfm_transaction_score, {
+  req(rfm_final_score$a)
   rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
 observeEvent(input$submit_rfm_customer_score, {
+  req(rfm_final_score$a)
   rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
 observeEvent(input$submit_rfm_customer_score_2, {
+  req(rfm_final_score$a)
   rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
