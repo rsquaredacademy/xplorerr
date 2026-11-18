@@ -1,3 +1,33 @@
+# apply the filter without eval(parse()) so that non-syntactic column names
+# and typed values (Date, factor labels, logical) work
+xpl_coerce_filter_value <- function(value, x) {
+  value <- trimws(as.character(value))
+  if (is.factor(x) || is.character(x)) {
+    return(value)
+  }
+  if (is.numeric(x)) {
+    num <- suppressWarnings(as.numeric(value))
+    if (!is.na(num)) return(num)
+  }
+  if (inherits(x, "Date")) {
+    date <- suppressWarnings(as.Date(value))
+    if (!is.na(date)) return(date)
+  }
+  if (is.logical(x)) {
+    lgl <- suppressWarnings(as.logical(value))
+    if (!is.na(lgl)) return(lgl)
+  }
+  value
+}
+
+xpl_filter_rows <- function(data, col, op, value) {
+  x <- data[[col]]
+  v <- xpl_coerce_filter_value(value, x)
+  keep <- match.fun(op)(x, v)
+  keep[is.na(keep)] <- FALSE
+  data[keep, , drop = FALSE]
+}
+
 filt_ui <- eventReactive(input$button_filt_yes, {
 
 	fluidRow(
@@ -78,9 +108,16 @@ observeEvent(input$button_filt_yes, {
 
 observeEvent(input$submit_dply_filt, {
 
-  expr <- paste(input$dplyr_filter, input$dplyr_filt_op, input$dplyr_filt_val)
-  filt_data$p <- filt_data$p %>%
-    dplyr::filter(eval(parse(text = expr)))
+  col <- input$dplyr_filter
+  op  <- input$dplyr_filt_op
+  if (is.null(col) || !nzchar(col) || !col %in% names(filt_data$p)) {
+    return()
+  }
+  if (is.null(op) || !nzchar(op)) {
+    return()
+  }
+
+  filt_data$p <- xpl_filter_rows(filt_data$p, col, op, input$dplyr_filt_val)
 
 })
 
