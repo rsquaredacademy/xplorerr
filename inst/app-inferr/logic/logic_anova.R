@@ -71,7 +71,13 @@ observeEvent(input$submit_part_train_per, {
 d_anova <- eventReactive(input$submit_anova, {
   req(input$var_anova1)
   req(input$var_anova2)
+  req(all(c(input$var_anova1, input$var_anova2) %in% names(final_split$train)))
   data <- final_split$train[, c(input$var_anova1, input$var_anova2)]
+  response <- data[[input$var_anova1]]
+  # a constant response has no between- or within-group variation, so the
+  # F test and R-squared are undefined (inferr 0.3.3 still prints a table)
+  shiny::validate(need(length(unique(stats::na.omit(response))) > 1,
+    "The response is constant, so ANOVA is not defined."))
   xpl_oneway_anova(data, input$var_anova1, input$var_anova2)
 })
 
