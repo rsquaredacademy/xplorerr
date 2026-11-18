@@ -1,0 +1,1094 @@
+probe,app,tab,option,status,note
+fresh-visualizer.csv,visualize,bar,sample ubar_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,sample ubar_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,sample ubar_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,sample ubar_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,sample ubar_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,sample ubar_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,bar2,sample bbar_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,sample bbar_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,sample bbar_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,sample bbar_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,sample bbar_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,sample bbar_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,box,sample ubox_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,sample ubox_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,sample ubox_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,sample ubox_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,sample ubox_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,box2,sample bbox_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,sample bbox_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,sample bbox_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,sample bbox_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,sample bbox_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,sample bbox_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,hist,sample hist_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,sample hist_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,sample hist_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,sample hist_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,sample hist_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,sample hist_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,sample hist_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,line,sample line_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample line_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,pie,sample pie_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,sample pie_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,sample pie_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,sample pie_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,pie3d,sample pie3_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,sample pie3_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,sample pie3_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,sample pie3_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,sample pie3_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,sample pie3_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,scatter,sample scatter_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,sample scatter_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,sample scatter_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,sample scatter_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,sample scatter_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,sample scatter_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,gbar,sample gbar_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,sample gbar_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,sample gbar_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,sample gbar_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,sample gbar_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,sample gbar_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,gbar2,sample gbar2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,sample gbar2_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,sample gbar2_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,sample gbar2_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,sample gbar2_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,sample gbar2_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_1 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_2 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_3 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_4 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_5 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_6 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_7 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,sample gbox_plot_8 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_1 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_2 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_3 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_4 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_5 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_6 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_7 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,sample gbox2_plot_8 median,OK,values equal reference
+fresh-visualizer.csv,visualize,ghist,sample ghist_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,sample ghist_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,sample ghist_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,sample ghist_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,sample ghist_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,sample ghist_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,sample gline_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,sample gline_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,sample gline_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,sample gline_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,sample gline_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,sample gline_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,gline2,sample gline2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,sample gline2_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,sample gline2_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,sample gline2_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,sample gline2_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,sample gline2_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,sample gline2_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,gpie,sample gpie_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gpie,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample gscatter_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,sample,OK,values equal reference
+fresh-visualizer.csv,visualize,bar_plot_1,sample barly1_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_1,sample hibar1_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_1,sample series present,OK,values equal reference
+fresh-visualizer.csv,visualize,bar_plot_2,sample barly2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_2,sample hibar2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_2,sample series present,OK,values equal reference
+fresh-visualizer.csv,visualize,box_plot_1,sample boxly1_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box_plot_1,sample trace values present,OK,values equal reference
+fresh-visualizer.csv,visualize,box_plot_2,sample boxly2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box_plot_2,sample hibox2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box_plot_2,sample series present,OK,values equal reference
+fresh-visualizer.csv,visualize,scatter_prh,sample scatly_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter_prh,sample hiscat_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter_prh,sample series present,OK,values equal reference
+fresh-visualizer.csv,visualize,line_prh,sample linely_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line_prh,sample hiline_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line_prh,sample series present,OK,values equal reference
+fresh-visualizer.csv,visualize,hist_prh,sample histly_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist_prh,sample hihist_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist_prh,sample series present,OK,values equal reference
+fresh-visualizer.csv,visualize,pie_prh,sample piely_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie_prh,sample hipie_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie_prh,sample series present,OK,values equal reference
+fresh-visualizer.csv,visualize,bar,negative ubar_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,negative ubar_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,negative ubar_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,negative ubar_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,negative ubar_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,negative ubar_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,bar2,negative bbar_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,negative bbar_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,negative bbar_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,negative bbar_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,negative bbar_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,negative bbar_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar2,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,box,negative ubox_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,negative ubox_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,negative ubox_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,negative ubox_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,negative ubox_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,box2,negative bbox_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,negative bbox_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,negative bbox_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,negative bbox_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,negative bbox_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,negative bbox_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box2,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,hist,negative hist_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,negative hist_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,negative hist_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,negative hist_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,negative hist_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,negative hist_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,negative hist_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,line,negative line_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative line_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,pie,negative pie_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,negative pie_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,negative pie_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,negative pie_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,pie3d,negative pie3_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,negative pie3_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,negative pie3_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,negative pie3_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,negative pie3_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,negative pie3_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie3d,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,scatter,negative scatter_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,negative scatter_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,negative scatter_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,negative scatter_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,negative scatter_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,negative scatter_plot_final,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,gbar,negative gbar_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,negative gbar_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,negative gbar_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,negative gbar_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,negative gbar_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,negative gbar_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,gbar2,negative gbar2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,negative gbar2_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,negative gbar2_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,negative gbar2_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,negative gbar2_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,negative gbar2_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbar2,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_1 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_2 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_3 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_4 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_5 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_6 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_7 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox,negative gbox_plot_8 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_1 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_2 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_3 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_4 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_5 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_6 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_7 median,OK,values equal reference
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gbox2,negative gbox2_plot_8 median,OK,values equal reference
+fresh-visualizer.csv,visualize,ghist,negative ghist_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,negative ghist_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,negative ghist_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,negative ghist_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,negative ghist_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,ghist,negative ghist_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,negative gline_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,negative gline_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,negative gline_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,negative gline_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,negative gline_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,negative gline_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,gline2,negative gline2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,negative gline2_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,negative gline2_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,negative gline2_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,negative gline2_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,negative gline2_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,negative gline2_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gline2,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,gpie,negative gpie_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gpie,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_2,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_3,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_4,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_5,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_6,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_7,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative gscatter_plot_8,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,gscatter,negative,OK,values equal reference
+fresh-visualizer.csv,visualize,bar_plot_1,negative barly1_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_1,negative hibar1_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_1,negative series present,OK,values equal reference
+fresh-visualizer.csv,visualize,bar_plot_2,negative barly2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_2,negative hibar2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,bar_plot_2,negative series present,OK,values equal reference
+fresh-visualizer.csv,visualize,box_plot_1,negative boxly1_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box_plot_1,negative trace values present,OK,values equal reference
+fresh-visualizer.csv,visualize,box_plot_2,negative boxly2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box_plot_2,negative hibox2_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,box_plot_2,negative series present,OK,values equal reference
+fresh-visualizer.csv,visualize,scatter_prh,negative scatly_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter_prh,negative hiscat_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,scatter_prh,negative series present,OK,values equal reference
+fresh-visualizer.csv,visualize,line_prh,negative linely_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line_prh,negative hiline_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,line_prh,negative series present,OK,values equal reference
+fresh-visualizer.csv,visualize,hist_prh,negative histly_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist_prh,negative hihist_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,hist_prh,negative series present,OK,values equal reference
+fresh-visualizer.csv,visualize,pie_prh,negative piely_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie_prh,negative hipie_plot_1,RENDERED,value comparison recorded separately
+fresh-visualizer.csv,visualize,pie_prh,negative series present,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_1,sample barly1_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_1,sample hibar1_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_2,sample barly2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_2,sample hibar2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,box_plot_1,sample boxly1_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,box_plot_2,sample boxly2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,box_plot_2,sample hibox2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,scatter_prh,sample scatly_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,scatter_prh,sample hiscat_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,line_prh,sample linely_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,line_prh,sample hiline_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,hist_prh,sample histly_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,hist_prh,sample hihist_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,pie_prh,sample piely_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,pie_prh,sample hipie_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_1,negative barly1_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_1,negative hibar1_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_2,negative barly2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,bar_plot_2,negative hibar2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,box_plot_1,negative boxly1_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,box_plot_2,negative boxly2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,box_plot_2,negative hibox2_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,scatter_prh,negative scatly_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,scatter_prh,negative hiscat_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,line_prh,negative linely_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,line_prh,negative hiline_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,hist_prh,negative histly_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,hist_prh,negative hihist_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,pie_prh,negative piely_plot_1,OK,values equal reference
+fresh-interactive.csv,visualize,pie_prh,negative hipie_plot_1,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,hsb both,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance grouped,hsb less,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,hsb less,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance grouped,hsb less,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance variables,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance grouped,hsb greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,hsb greater,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance grouped,hsb greater,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance variables,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance grouped,hsb all,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,hsb all,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance grouped,hsb all,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Binomial data,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,Binomial calculator,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,ANOVA,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,Levene variables,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,Levene grouped,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,Chi-square association,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,Cochran,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,McNemar data,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,McNemar calculator,hsb,OK,values equal reference
+fresh-inferr.csv,inferr,Chi-square goodness,hsb TRUE,OK,values equal reference
+fresh-inferr.csv,inferr,Chi-square goodness,hsb FALSE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,hsb TRUE TRUE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,hsb TRUE FALSE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,hsb FALSE TRUE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,hsb FALSE FALSE,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,mtcars both,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample t,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Independent t,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Paired t,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,One-sample variance,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion data,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,One proportion calculator,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions variables,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions grouped,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Two proportions calculator,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance grouped,mtcars less,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,mtcars less,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance grouped,mtcars less,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance variables,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance grouped,mtcars greater,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,mtcars greater,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance grouped,mtcars greater,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance variables,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance grouped,mtcars all,OK,values equal reference
+fresh-inferr.csv,inferr,Two variance variables,mtcars all,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Two variance grouped,mtcars all,RENDERED,value comparison recorded separately
+fresh-inferr.csv,inferr,Binomial data,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,Binomial calculator,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,ANOVA,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,Levene variables,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,Levene grouped,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,Chi-square association,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,Cochran,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,McNemar data,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,McNemar calculator,mtcars,OK,values equal reference
+fresh-inferr.csv,inferr,Chi-square goodness,mtcars TRUE,OK,values equal reference
+fresh-inferr.csv,inferr,Chi-square goodness,mtcars FALSE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,mtcars TRUE TRUE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,mtcars TRUE FALSE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,mtcars FALSE TRUE,OK,values equal reference
+fresh-inferr.csv,inferr,Runs,mtcars FALSE FALSE,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Summary,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Qualitative frequency,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Quantitative frequency,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Cross table,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Multiple frequency,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Multiple cross,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Group summary,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Plots,sample qual_vert,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,descriptr,Plots,sample hist_freq_quant,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,descriptr,Plots,sample box_group_summary,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,descriptr,Summary,negative,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Qualitative frequency,negative,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Quantitative frequency,negative,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Cross table,negative,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Multiple frequency,negative,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Multiple cross,negative,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Group summary,negative,OK,values equal reference
+fresh-descriptr-rfm.csv,descriptr,Plots,negative qual_vert,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,descriptr,Plots,negative hist_freq_quant,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,descriptr,Plots,negative box_group_summary,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,Customer I,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Customer II,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Heatmap,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Bar chart,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Histogram,sample recency,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Histogram,sample frequency,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Histogram,sample monetary,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Segments,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,rfm_customer_score_out,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,rfm_customer_score_out_2,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,plot_heatmap,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,plot_barchart,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,plot_histogram,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_out,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_size_out,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_average_recency,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_average_frequency,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_average_monetary,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,Transaction,sample,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Transaction,sample,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,Customer I,subset,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Customer II,subset,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Heatmap,subset,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Bar chart,subset,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Histogram,subset recency,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Histogram,subset frequency,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Histogram,subset monetary,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Segments,subset,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,rfm_customer_score_out,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,rfm_customer_score_out_2,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,plot_heatmap,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,plot_barchart,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,plot_histogram,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_out,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_size_out,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_average_recency,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_average_frequency,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,segment_average_monetary,subset,RENDERED,value comparison recorded separately
+fresh-descriptr-rfm.csv,rfm,Transaction,subset,OK,values equal reference
+fresh-descriptr-rfm.csv,rfm,Transaction,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,descriptr,Transform,mtcars,OK,values equal reference
+fresh-data.csv,descriptr,Select,mtcars,OK,values equal reference
+fresh-data.csv,descriptr,Filter,mtcars,OK,values equal reference
+fresh-data.csv,descriptr,Screen,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,descriptr,Screen data,mtcars,OK,values equal reference
+fresh-data.csv,descriptr,View,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,descriptr,Transform,subset,OK,values equal reference
+fresh-data.csv,descriptr,Select,subset,OK,values equal reference
+fresh-data.csv,descriptr,Filter,subset,OK,values equal reference
+fresh-data.csv,descriptr,Screen,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,descriptr,Screen data,subset,OK,values equal reference
+fresh-data.csv,descriptr,View,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,inferr,Transform,mtcars,OK,values equal reference
+fresh-data.csv,inferr,Select,mtcars,OK,values equal reference
+fresh-data.csv,inferr,Filter,mtcars,OK,values equal reference
+fresh-data.csv,inferr,Screen,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,inferr,Screen data,mtcars,OK,values equal reference
+fresh-data.csv,inferr,View,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,inferr,Transform,subset,OK,values equal reference
+fresh-data.csv,inferr,Select,subset,OK,values equal reference
+fresh-data.csv,inferr,Filter,subset,OK,values equal reference
+fresh-data.csv,inferr,Screen,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,inferr,Screen data,subset,OK,values equal reference
+fresh-data.csv,inferr,View,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,olsrr,Transform,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Select,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Filter,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Screen,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,olsrr,Sample none,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Partition none,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Sample fraction,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Sample n,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Partition split,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,Partition split,mtcars overlap,OK,values equal reference
+fresh-data.csv,olsrr,View,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,olsrr,Transform,subset,OK,values equal reference
+fresh-data.csv,olsrr,Select,subset,OK,values equal reference
+fresh-data.csv,olsrr,Filter,subset,OK,values equal reference
+fresh-data.csv,olsrr,Screen,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,olsrr,Sample none,subset,OK,values equal reference
+fresh-data.csv,olsrr,Partition none,subset,OK,values equal reference
+fresh-data.csv,olsrr,Sample fraction,subset,OK,values equal reference
+fresh-data.csv,olsrr,Sample n,subset,OK,values equal reference
+fresh-data.csv,olsrr,Partition split,subset,OK,values equal reference
+fresh-data.csv,olsrr,Partition split,subset overlap,OK,values equal reference
+fresh-data.csv,olsrr,View,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,rfm,Transform,mtcars,OK,values equal reference
+fresh-data.csv,rfm,Select,mtcars,OK,values equal reference
+fresh-data.csv,rfm,Screen,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,rfm,Screen data,mtcars,OK,values equal reference
+fresh-data.csv,rfm,View,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,rfm,Transform,subset,OK,values equal reference
+fresh-data.csv,rfm,Select,subset,OK,values equal reference
+fresh-data.csv,rfm,Screen,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,rfm,Screen data,subset,OK,values equal reference
+fresh-data.csv,rfm,View,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,visualize,Transform,mtcars,OK,values equal reference
+fresh-data.csv,visualize,Select,mtcars,OK,values equal reference
+fresh-data.csv,visualize,Filter,mtcars,OK,values equal reference
+fresh-data.csv,visualize,Screen,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,visualize,Screen data,mtcars,OK,values equal reference
+fresh-data.csv,visualize,View,mtcars,RENDERED,value comparison recorded separately
+fresh-data.csv,visualize,Transform,subset,OK,values equal reference
+fresh-data.csv,visualize,Select,subset,OK,values equal reference
+fresh-data.csv,visualize,Filter,subset,OK,values equal reference
+fresh-data.csv,visualize,Screen,subset,RENDERED,value comparison recorded separately
+fresh-data.csv,visualize,Screen data,subset,OK,values equal reference
+fresh-data.csv,visualize,View,subset,RENDERED,value comparison recorded separately
+fresh-upload.csv,descriptr,Upload,csv,OK,values equal reference
+fresh-upload.csv,descriptr,Upload,xls,OK,values equal reference
+fresh-upload.csv,descriptr,Upload,xlsx,OK,values equal reference
+fresh-upload.csv,descriptr,Upload,json,OK,values equal reference
+fresh-upload.csv,descriptr,Upload,sas7bdat,OK,values equal reference
+fresh-upload.csv,descriptr,Upload,sav,OK,values equal reference
+fresh-upload.csv,descriptr,Upload,dta,OK,values equal reference
+fresh-upload.csv,inferr,Upload,csv,OK,values equal reference
+fresh-upload.csv,inferr,Upload,xls,OK,values equal reference
+fresh-upload.csv,inferr,Upload,xlsx,OK,values equal reference
+fresh-upload.csv,inferr,Upload,json,OK,values equal reference
+fresh-upload.csv,inferr,Upload,sas7bdat,OK,values equal reference
+fresh-upload.csv,inferr,Upload,sav,OK,values equal reference
+fresh-upload.csv,inferr,Upload,dta,OK,values equal reference
+fresh-upload.csv,inferr,Upload,rds,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,csv,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,xls,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,xlsx,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,json,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,sas7bdat,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,sav,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,dta,OK,values equal reference
+fresh-upload.csv,olsrr,Upload,rds,OK,values equal reference
+fresh-upload.csv,rfm,Upload,csv,OK,values equal reference
+fresh-upload.csv,rfm,Upload,xls,OK,values equal reference
+fresh-upload.csv,rfm,Upload,xlsx,OK,values equal reference
+fresh-upload.csv,rfm,Upload,json,OK,values equal reference
+fresh-upload.csv,rfm,Upload,sas7bdat,OK,values equal reference
+fresh-upload.csv,rfm,Upload,sav,OK,values equal reference
+fresh-upload.csv,rfm,Upload,dta,OK,values equal reference
+fresh-upload.csv,rfm,Upload,rds,OK,values equal reference
+fresh-upload.csv,visualize,Upload,csv,OK,values equal reference
+fresh-upload.csv,visualize,Upload,xls,OK,values equal reference
+fresh-upload.csv,visualize,Upload,xlsx,OK,values equal reference
+fresh-upload.csv,visualize,Upload,json,OK,values equal reference
+fresh-upload.csv,visualize,Upload,sas7bdat,OK,values equal reference
+fresh-upload.csv,visualize,Upload,sav,OK,values equal reference
+fresh-upload.csv,visualize,Upload,dta,OK,values equal reference
+fresh-upload.csv,visualize,Upload,rds,OK,values equal reference
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,32 rows; log(mpg) ~ wt,OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,32 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,32 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,32 rows; log(mpg) ~ wt; use_prev=False,OK,expected Shiny validation: at least two predictors
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,32 rows; log(mpg) ~ wt; use_prev=True,OK,expected Shiny validation: at least two predictors
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,32 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,32 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,32 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,32 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,32 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,32 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,32 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,32 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,"32 rows; mpg ~ poly(disp, 2)",OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,"32 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,"32 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,32 rows; mpg ~ factor(cyl),OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,32 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,32 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,32 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,32 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,32 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,32 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,32 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,32 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,32 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,32 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,32 rows; mpg ~ wt + factor(cyl),OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,32 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,32 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,24 rows; log(mpg) ~ wt,OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,24 rows; log(mpg) ~ wt; use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,24 rows; log(mpg) ~ wt; use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,24 rows; log(mpg) ~ wt; use_prev=False,OK,expected Shiny validation: at least two predictors
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,24 rows; log(mpg) ~ wt; use_prev=True,OK,expected Shiny validation: at least two predictors
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,24 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,24 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,24 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,24 rows; log(mpg) ~ wt; use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,24 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,24 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,24 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,24 rows; log(mpg) ~ wt; use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,"24 rows; mpg ~ poly(disp, 2)",OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,"24 rows; mpg ~ poly(disp, 2); use_prev=False",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,"24 rows; mpg ~ poly(disp, 2); use_prev=True",OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,24 rows; mpg ~ factor(cyl),OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,24 rows; mpg ~ factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,24 rows; mpg ~ factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,24 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,24 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,24 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,24 rows; mpg ~ factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,24 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,24 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,24 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,24 rows; mpg ~ factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Regression,24 rows; mpg ~ wt + factor(cyl),OK,coefficients equal stats::lm
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_respred_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resbox_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_reshist_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resqq_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_resnorm_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdbp,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_cdc,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dfbetas,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dffits,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_dsrvsp,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srvslev,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srplot,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_srchart,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_potres,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,result_hadi,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_rfs_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_corr_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_ovsp_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_lfit_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,expected Shiny validation: simple linear regression
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_dpanel_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_cprp_mod,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,d_diag_advar,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,plot/statistic values equal olsrr; real output driven
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,24 rows; mpg ~ wt + factor(cyl); use_prev=False,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,BP,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,F,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Score,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
+test-app-xplfx4-findings.R / N2 matrix,olsrr,Residual vs regressor,24 rows; mpg ~ wt + factor(cyl); use_prev=True,OK,statistic/layer values equal olsrr
