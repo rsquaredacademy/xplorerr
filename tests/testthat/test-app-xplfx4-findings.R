@@ -196,6 +196,22 @@ test_that("N2: OLS regression supports transformed response, polynomial and fact
   })
 })
 
+test_that("Fresh FV4: a submitted OLS function-term fit retains its training data", {
+  fx4_run("olsrr", "logic_regress.R", mtcars, {
+    session$setInputs(regress_fmla = "log(mpg) ~ wt", submit_regress = 1)
+    ref <- lm(log(mpg) ~ wt, mtcars)
+    expect_equal(unname(d_regress()$betas), unname(coef(ref)))
+    final_split$train <- mtcars[1:24, ]
+    session$flushReact()
+    expect_equal(nobs(model()), 32L)
+    expect_equal(unname(d_regress()$betas), unname(coef(ref)))
+    output$regress_out
+    session$setInputs(submit_regress = 2)
+    expect_equal(nobs(model()), 24L)
+    expect_equal(unname(d_regress()$betas), unname(coef(lm(log(mpg) ~ wt, mtcars[1:24, ]))))
+  })
+})
+
 test_that("N6 NOT A BUG: formula expressions run in the user's R session", {
   .GlobalEnv$.xplfx4_formula_evaluated <- FALSE
   on.exit(rm(list = ".xplfx4_formula_evaluated", envir = .GlobalEnv), add = TRUE)

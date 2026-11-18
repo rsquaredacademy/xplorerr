@@ -4,7 +4,10 @@
 # (for example after changing the training partition).
 model <- eventReactive(input$submit_regress, {
   req(input$regress_fmla)
-  lm(stats::as.formula(input$regress_fmla), data = final_split$train)
+  # Keep the submitted data in the formula's environment. olsrr diagnostics
+  # may inspect the previous fit after the user edits the training data.
+  train_data <- final_split$train
+  lm(stats::as.formula(input$regress_fmla), data = train_data)
 })
 
 d_regress <- reactive({
