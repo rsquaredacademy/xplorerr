@@ -16,7 +16,8 @@ mm_names <- function(model) {
 }
 
 mnames <- eventReactive(input$submit_regress, {
-    k <- mm_names(all_use_n())
+    # a submitted formula that fails to fit must not end the session (rx6 Y1)
+    k <- tryCatch(mm_names(all_use_n()), error = function(e) NULL)
     k
 })
 
@@ -55,25 +56,29 @@ result_bp <- eventReactive(input$submit_het_bp, {
   # olsrr 0.7.1 cannot reconstruct some function-term auxiliary models
   # (notably mixed transformed/factor terms with vars or rhs). Preserve
   # combinations it supports and turn its error into actionable validation.
+  # evaluate the model first: "no model yet" (req) must stay silent, not become
+  # the function-term message below (rx6 Y2)
+  mod <- if (isTRUE(input$bp_use_prev)) all_use_n() else het_bp_mod()
   tryCatch({
   if (as.logical(input$het_bp_fv) == FALSE) {
     if (input$bp_use_prev) {
-      ols_test_breusch_pagan(all_use_n(), as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
+      ols_test_breusch_pagan(mod, as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
         as.logical(input$het_bp_mult), as.character(input$het_bp_padj), input$het_bp_vars)
     } else {
-      ols_test_breusch_pagan(het_bp_mod(), as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
+      ols_test_breusch_pagan(mod, as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
         as.logical(input$het_bp_mult), as.character(input$het_bp_padj), input$het_bp_vars)
     }
   } else {
     if (input$bp_use_prev) {
-      ols_test_breusch_pagan(all_use_n(), as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
+      ols_test_breusch_pagan(mod, as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
         as.logical(input$het_bp_mult), as.character(input$het_bp_padj))
     } else {
-      ols_test_breusch_pagan(het_bp_mod(), as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
+      ols_test_breusch_pagan(mod, as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
         as.logical(input$het_bp_mult), as.character(input$het_bp_padj))
     }
   }
-  }, error = function(e) {
+  }, shiny.silent.error = function(e) stop(e), error = function(e) {
+    # req()/validate() conditions (e.g. no model submitted yet) pass through (rx6 Y2)
     shiny::validate(need(FALSE, paste0(
       "Breusch-Pagan could not use these variance predictors. ",
       "olsrr may not support this combination of function terms; ",

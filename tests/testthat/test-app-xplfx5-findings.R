@@ -252,3 +252,28 @@ test_that("R1: supported BP function terms match olsrr and unsupported combinati
   }, initial = list(bp_use_prev = TRUE, het_bp_fv = "TRUE", het_f_fv = "TRUE", f_use_prev = TRUE,
     het_score_fv = "TRUE", score_use_prev = TRUE))
 })
+
+test_that("rx6 Y1: a formula that fails to fit doesn't end the session on previous-model paths", {
+  fx5_run("olsrr", c("logic_regress.R", "logic_regdiag.R", "logic_hetero.R"), mtcars, {
+    session$setInputs(regress_fmla = "mpg ~ wt", submit_regress = 1)
+    session$setInputs(resreg_use_prev = TRUE, bp_use_prev = TRUE, het_bp_fv = "FALSE")
+    session$setInputs(regress_fmla = "mpg ~ wtt", submit_regress = 2)
+    expect_false(session$isClosed())
+    session$setInputs(regress_fmla = "mpg ~ wt + hp", submit_regress = 3)
+    expect_false(session$isClosed())
+    expect_equal(coef(model()), coef(lm(mpg ~ wt + hp, mtcars)))
+  }, initial = list(resreg_use_prev = FALSE, bp_use_prev = FALSE, het_bp_fv = "TRUE",
+                    het_f_fv = "TRUE", f_use_prev = FALSE, het_score_fv = "TRUE",
+                    score_use_prev = FALSE))
+})
+
+test_that("rx6 Y2: BP with no submitted model shows no misleading function-term message", {
+  fx5_run("olsrr", c("logic_regress.R", "logic_hetero.R"), mtcars, {
+    session$setInputs(bp_use_prev = TRUE, het_bp_fv = "TRUE", het_bp_rhs = "FALSE",
+                      het_bp_mult = "FALSE", het_bp_padj = "none", submit_het_bp = 1)
+    err <- tryCatch(output$het_bp_out, error = identity)
+    if (inherits(err, "error")) expect_false(grepl("function terms", conditionMessage(err)))
+    expect_false(session$isClosed())
+  }, initial = list(bp_use_prev = TRUE, het_bp_fv = "TRUE", het_f_fv = "TRUE",
+                    f_use_prev = FALSE, het_score_fv = "TRUE", score_use_prev = FALSE))
+})

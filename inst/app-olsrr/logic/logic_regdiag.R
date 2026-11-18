@@ -32,7 +32,9 @@ output$avplot <- renderPlot({
 
 observe({
   if (isTRUE(input$resreg_use_prev)) {
-    k <- all_use_n()
+    # a submitted formula that fails to fit must not end the session (rx6 Y1)
+    k <- tryCatch(all_use_n(), error = function(e) NULL)
+    req(k)
     data <- eval(k$call$data, environment(formula(k)))
   } else {
     data <- final_split$train
