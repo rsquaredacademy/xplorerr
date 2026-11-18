@@ -22,7 +22,7 @@ observeEvent(input$finalok, {
         }
 
         f_data <- final_split$train[, sapply(final_split$train, is.factor)]
-        # validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
+        # shiny::validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
@@ -67,7 +67,7 @@ observeEvent(input$submit_part_train_per, {
         }
 
         f_data <- final_split$train[, sapply(final_split$train, is.factor)]
-        # validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
+        # shiny::validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
@@ -98,28 +98,47 @@ gselectedscat <- reactive({
 	out <- final_split$train[, cols, drop = FALSE]
 })
 
+# finite range of the column that is actually plotted, ignoring missing values
+xpl_scatter_range <- function(x) {
+  x <- suppressWarnings(as.numeric(x))
+  x <- x[is.finite(x)]
+  x
+}
+
 output$ui_gxrange_min <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gx_range_min', 'X Axis Min', value = min(as.numeric(gselectedscat()[[1]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_x]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected X variable has no non-missing values."))
+  numericInput('gx_range_min', 'X Axis Min', value = min(vals))
 })
 
 output$ui_gxrange_max <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gx_range_max', 'X Axis Max', value = max(as.numeric(gselectedscat()[[1]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_x]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected X variable has no non-missing values."))
+  numericInput('gx_range_max', 'X Axis Max', value = max(vals))
 })
 
 output$ui_gyrange_min <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gy_range_min', 'Y Axis Min', value = min(as.numeric(gselectedscat()[[2]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_y]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected Y variable has no non-missing values."))
+  numericInput('gy_range_min', 'Y Axis Min', value = min(vals))
 })
 
 output$ui_gyrange_max <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gy_range_max', 'Y Axis Max', value = max(as.numeric(gselectedscat()[[2]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_y]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected Y variable has no non-missing values."))
+  numericInput('gy_range_max', 'Y Axis Max', value = max(vals))
 })
 
 # gselected_y <- reactive({

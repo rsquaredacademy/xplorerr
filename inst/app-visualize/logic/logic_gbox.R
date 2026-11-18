@@ -44,11 +44,11 @@ gselectedbox <- reactive({
 })
 
 yboxmax <- reactive({
-  out <- gselectedbox() %>%
-  select(1) %>%
-  max 
-
-  out
+  out <- final_split$train[[input$gbox_select_x]]
+  out <- suppressWarnings(as.numeric(out))
+  out <- out[is.finite(out)]
+  if (!length(out)) return(NULL)
+  max(out)
 })
 
 output$ui_gboxyrange_min <- renderUI({
@@ -60,6 +60,8 @@ output$ui_gboxyrange_min <- renderUI({
 output$ui_gboxyrange_max <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
+  shiny::validate(need(!is.null(yboxmax()),
+    "The selected variable has no non-missing values."))
   numericInput('gboxy_range_max', 'Y Axis Max', value = yboxmax())
 })
 
