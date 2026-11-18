@@ -17,12 +17,23 @@ ggline2 <- function(data, x, columns, groups, cols = NULL,
                    add_text = FALSE, xloc = NA, yloc = NA, 
                    label = NA, tex_color = NA, tex_size = NA) {
   
-  p <- ggplot(data)
-  
-  p <- p +
-    geom_line(aes(x = .data[[x]], y = .data[[columns]], group = .data[[groups]],
-                        color = cols, linetype = ltypes, 
-                        linewidth = sizes))
+  is_col <- function(v) {
+    length(v) == 1 && is.character(v) && nzchar(v) && v %in% names(data)
+  }
+
+  p <- ggplot(data, mapping = aes(x = .data[[x]], y = .data[[columns]],
+    group = .data[[groups]]))
+
+  # map the selected aesthetic columns as columns, not as constant strings
+  if (is_col(cols)) p <- p + aes(colour = .data[[cols]])
+  if (is_col(ltypes)) p <- p + aes(linetype = .data[[ltypes]])
+
+  size_col <- is_col(sizes) && is.numeric(data[[sizes]])
+  if (size_col) {
+    p <- p + aes(linewidth = .data[[sizes]]) + geom_line()
+  } else {
+    p <- p + geom_line(linewidth = if (is.numeric(sizes) && length(sizes) == 1) sizes else 1)
+  }
   
   
   if (yaxlimit) {
