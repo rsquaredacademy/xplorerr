@@ -231,8 +231,15 @@ stopifnot(sum(r$failed) == 0, sum(r$error) == 0)
 Fresh probe commands used the same supervised Rscript invocation with
 `fresh-visualizer.R`, `interactive-values.R`, `fresh-inferr.R`,
 `fresh-descriptr-rfm.R`, `fresh-data.R` and `fresh-upload.R`. Their successful
-case ledgers are committed with this report; transient logs and disposable
-install/build/test trees are removed after recording results.
+case ledgers are committed with this report.
+
+Cleanup was attempted after recording results, but automatic approval review
+rejected removal of the scratch directory with **“blocked by policy.”** The
+remaining directory is exactly
+`F:/R/Packages/_worktrees/xpl-fx3/.pkg-xplfx4-tmp`; its logs, disposable
+libraries and build/test copies remain untracked. No other directory was
+targeted. The rejected cleanup does not affect the clean-archive check or
+the committed package source.
 
 ## Counts and verdict
 
