@@ -1,0 +1,551 @@
+heavy-slot: pkg-xplfx5 runs inside queue job pkg-xplfx5 (its slot is already counted)
+Loading required package: ggplot2
+Loading required package: lattice
+app-blorr-findings: WW.........................................................................................................
+
+Attaching package: 'dplyr'
+
+The following objects are masked from 'package:stats':
+
+    filter, lag
+
+The following objects are masked from 'package:base':
+
+    intersect, setdiff, setequal, union
+
+
+Attaching package: 'readr'
+
+The following objects are masked from 'package:testthat':
+
+    edition_get, local_edition
+
+
+Attaching package: 'jsonlite'
+
+The following object is masked from 'package:shiny':
+
+    validate
+
+
+Attaching package: 'magrittr'
+
+The following objects are masked from 'package:testthat':
+
+    equals, is_less_than, not
+
+
+Attaching package: 'lubridate'
+
+The following objects are masked from 'package:base':
+
+    date, intersect, setdiff, union
+
+
+Attaching package: 'scales'
+
+The following object is masked from 'package:readr':
+
+    col_factor
+
+
+Attaching package: 'rlang'
+
+The following object is masked from 'package:magrittr':
+
+    set_names
+
+The following objects are masked from 'package:jsonlite':
+
+    flatten, unbox
+
+
+Attaching package: 'DT'
+
+The following objects are masked from 'package:shiny':
+
+    dataTableOutput, renderDataTable
+
+app-descriptr: WW.........................
+app-inferr-calls: ............................................................................................................................................................................................................................................................................................................................................
+
+Attaching package: 'data.table'
+
+The following object is masked from 'package:rlang':
+
+    :=
+
+The following objects are masked from 'package:lubridate':
+
+    hour, isoweek, isoyear, mday, minute, month, quarter, second, wday,
+    week, yday, year
+
+The following objects are masked from 'package:dplyr':
+
+    between, first, last
+
+The following object is masked from 'package:base':
+
+    %notin%
+
+
+Attaching package: 'purrr'
+
+The following object is masked from 'package:data.table':
+
+    transpose
+
+The following objects are masked from 'package:rlang':
+
+    flatten, flatten_chr, flatten_dbl, flatten_int, flatten_lgl,
+    flatten_raw, invoke, splice
+
+The following object is masked from 'package:scales':
+
+    discard
+
+The following object is masked from 'package:magrittr':
+
+    set_names
+
+The following object is masked from 'package:jsonlite':
+
+    flatten
+
+The following object is masked from 'package:caret':
+
+    lift
+
+
+Attaching package: 'tidyr'
+
+The following object is masked from 'package:magrittr':
+
+    extract
+
+app-inferr-findings: ........................................................
+app-inferr-server: .....................................
+
+Attaching package: 'olsrr'
+
+The following object is masked from 'package:inferr':
+
+    hsb
+
+The following object is masked from 'package:descriptr':
+
+    hsb
+
+The following object is masked from 'package:xplorerr':
+
+    hsb
+
+The following object is masked from 'package:datasets':
+
+    rivers
+
+app-olsrr-findings: ...........................[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+...........[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_line()`: Each group consists of only one observation.
+i Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+i Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+i Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+i Do you need to adjust the group aesthetic?
+`geom_line()`: Each group consists of only one observation.
+i Do you need to adjust the group aesthetic?
+`geom_smooth()` using formula = 'y ~ x'
+................................
+app-rfm: ....................................................................NULL
+...NULL
+...NULL
+.........
+app-vistributions: ............................
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo
+
+Attaching package: 'plotly'
+
+The following object is masked from 'package:ggplot2':
+
+    last_plot
+
+The following object is masked from 'package:stats':
+
+    filter
+
+The following object is masked from 'package:graphics':
+
+    layout
+
+
+Attaching package: 'plotrix'
+
+The following object is masked from 'package:scales':
+
+    rescale
+
+app-visualizer-ggplot: ................W....................................
+app-visualizer-output: ...................................
+app-xplfx3-findings: .....WWWW............................W................W...................
+Tracing function "hist.default" in package "namespace:graphics"
+Untracing function "hist.default" in package "namespace:graphics"
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+app-xplfx4-findings: ....................................................................................................................[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+.[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+..................WW.WW...................................[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+.[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+......................................................[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+.[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+.............................................................................................................[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+.[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+..................WW.WW...................................[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+.[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+......................................................[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+.[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+................................................................................................................WWW..W...................W.WW.
+Tracing function "hist.default" in package "namespace:graphics"
+Untracing function "hist.default" in package "namespace:graphics"
+Tracing function "barplot.default" in package "namespace:graphics"
+Untracing function "barplot.default" in package "namespace:graphics"
+app-xplfx5-findings: ........................................................................................................................................WWWWWW..................................WWWWWW....................................................................WWWWWW..........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+apps: ................................
+compiled-helpers: ....
+package: ......................
+
+== Warnings ====================================================================
+1. (code run outside of `test_that()`) ('test-app-blorr-findings.R:20:1') - package 'descriptr' was built under R version 4.6.2
+
+2. (code run outside of `test_that()`) ('test-app-blorr-findings.R:21:1') - package 'caret' was built under R version 4.6.2
+
+3. H5: first submit after switching the variable uses the new range ('test-app-descriptr.R:17:3') - package 'haven' was built under R version 4.6.2
+
+4. H5: first submit after switching the variable uses the new range ('test-app-descriptr.R:17:3') - package 'forcats' was built under R version 4.6.2
+
+5. the visualizer scatter renders without a factor column ('test-app-visualizer-ggplot.R:113:3') - package 'highcharter' was built under R version 4.6.2
+
+6. H2: logistic Submit refits on the current training data ('test-app-xplfx3-findings.R:95:5') - glm.fit: algorithm did not converge
+
+7. H2: logistic Submit refits on the current training data ('test-app-xplfx3-findings.R:95:5') - glm.fit: fitted probabilities numerically 0 or 1 occurred
+
+8. H2: logistic Submit refits on the current training data ('test-app-xplfx3-findings.R:97:5') - glm.fit: algorithm did not converge
+
+9. H2: logistic Submit refits on the current training data ('test-app-xplfx3-findings.R:97:5') - glm.fit: fitted probabilities numerically 0 or 1 occurred
+
+10. M2: axis ranges ignore NA rows in the plotted columns ('test-app-xplfx3-findings.R:265:5') - Removed 1 row containing missing values or values outside the scale range (`geom_point()`).
+
+11. M7: Plotly fit line uses the same complete rows as the points ('test-app-xplfx3-findings.R:394:3') - Ignoring 1 observations
+
+12. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:154:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+13. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:164:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+14. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:154:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+15. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:164:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+16. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:154:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+17. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:164:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+18. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:154:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+19. N2: every OLS model tab accepts function terms in new and previous models ('test-app-xplfx4-findings.R:164:11') - ties should not be present for the one-sample Kolmogorov-Smirnov test
+
+20. F5 M2: grouped line ranges omit missing values and axes render ('test-app-xplfx4-findings.R:431:5') - Removed 1 row containing missing values or values outside the scale range (`geom_line()`).
+
+21. F5 M2: grouped line ranges omit missing values and axes render ('test-app-xplfx4-findings.R:431:5') - Removed 1 row containing missing values or values outside the scale range (`geom_line()`).
+
+22. F5 M2: grouped line ranges omit missing values and axes render ('test-app-xplfx4-findings.R:431:5') - Removed 1 row containing missing values or values outside the scale range (`geom_line()`).
+
+23. F5 M2: grouped line ranges omit missing values and axes render ('test-app-xplfx4-findings.R:435:5') - Removed 1 row containing missing values or values outside the scale range (`geom_line()`).
+
+24. N10: all missing line Y values show validation in range controls ('test-app-xplfx4-findings.R:551:7') - Removed 3 rows containing missing values or values outside the scale range (`geom_line()`).
+
+25. N10: all missing line Y values show validation in range controls ('test-app-xplfx4-findings.R:551:7') - Removed 3 rows containing missing values or values outside the scale range (`geom_line()`).
+
+26. N10: all missing line Y values show validation in range controls ('test-app-xplfx4-findings.R:551:7') - Removed 3 rows containing missing values or values outside the scale range (`geom_line()`).
+
+27. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:92:7') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+28. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:92:7') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+29. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:92:7') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+30. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:92:7') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+31. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:92:7') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+32. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:92:7') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+33. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+34. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+35. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+36. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+37. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+38. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+39. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+40. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+41. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+42. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+43. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+44. X1: every histogram output scales to its own drawn bars ('test-app-xplfx5-findings.R:95:9') - the AREAS in the plot are wrong -- rather use 'freq = FALSE'
+
+== DONE ========================================================================
+ failed   error warning skipped  passed
+      0       0      42       0    2515
+sum(r$failed) = 0
+sum(r$error) = 0
