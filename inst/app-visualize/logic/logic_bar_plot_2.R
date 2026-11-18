@@ -76,6 +76,6 @@ output$hibar2_plot_1 <- highcharter::renderHighchart({
     input$hibar2_select_x != input$hibar2_select_y,
     'Choose two different variables.'))
   bibar(data = final_split$train, x = input$hibar2_select_x, 
-    y = input$hibar2_select_y, horizontal = input$hibar2_horiz,
-    stacked = input$hibar2_stack)
+    y = input$hibar2_select_y, horizontal = as.logical(input$hibar2_horiz),
+    stacked = as.logical(input$hibar2_stack))
 })

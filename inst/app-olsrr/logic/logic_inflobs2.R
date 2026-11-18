@@ -457,47 +457,47 @@ d_hadi <- eventReactive(input$submit_hadiplot, {
 
 
 potres_mod <- reactive({
-  k <- lm(input$potres_fmla, data = d_potres_mod())
+  k <- lm(stats::as.formula(input$potres_fmla), data = d_potres_mod())
   k
 })
 
 dsresp_mod <- reactive({
-  k <- lm(input$dsresp_fmla, data = d_dsresp_mod())
+  k <- lm(stats::as.formula(input$dsresp_fmla), data = d_dsresp_mod())
   k
 })
 
 sreslev_mod <- reactive({
-  k <- lm(input$sreslev_fmla, data = d_sreslev_mod())
+  k <- lm(stats::as.formula(input$sreslev_fmla), data = d_sreslev_mod())
   k
 })
 
 sres_mod <- reactive({
-  k <- lm(input$studres_fmla, data = d_sres_mod())
+  k <- lm(stats::as.formula(input$studres_fmla), data = d_sres_mod())
   k
 })
 
 sreschart_mod <- reactive({
-  k <- lm(input$sreschart_fmla, data = d_sreschart_mod())
+  k <- lm(stats::as.formula(input$sreschart_fmla), data = d_sreschart_mod())
   k
 })
 
 dfits_mod <- eventReactive(input$submit_dffits, {
-  k <- lm(input$dffits_fmla, data = d_dffits())
+  k <- lm(stats::as.formula(input$dffits_fmla), data = d_dffits())
   k
 })
 
 cdbp_mod <- eventReactive(input$submit_cooksb, {
-  k <- lm(input$cooksb_fmla, data = d_cdbp())
+  k <- lm(stats::as.formula(input$cooksb_fmla), data = d_cdbp())
   k
 })
 
 cdc_mod <- eventReactive(input$submit_cooksc, {
-  k <- lm(input$cooksc_fmla, data = d_cdc())
+  k <- lm(stats::as.formula(input$cooksc_fmla), data = d_cdc())
   k
 })
 
 hadi_mod <- eventReactive(input$submit_hadiplot, {
-  k <- lm(input$hadiplot_fmla, data = d_hadi())
+  k <- lm(stats::as.formula(input$hadiplot_fmla), data = d_hadi())
   k
 })
 
@@ -507,7 +507,7 @@ d_dfbetas <- eventReactive(input$submit_dfbetas, {
 })
 
 dfbetas_mod <- eventReactive(input$submit_dfbetas, {
-  k <- lm(input$dfbetas_fmla, data = d_dfbetas())
+  k <- lm(stats::as.formula(input$dfbetas_fmla), data = d_dfbetas())
   k
 })
 

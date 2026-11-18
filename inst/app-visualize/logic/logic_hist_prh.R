@@ -56,18 +56,18 @@ observe({
 })
 
 output$histly_plot_1 <- plotly::renderPlotly({
-  if (input$histly_auto == TRUE) {  
+  if (as.logical(input$histly_auto) == TRUE) {
       histly(data = final_split$train, y = input$histly_select_x, 
         title = input$histly_title, x_title = input$histly_xlabel, hist_col = input$histly_color,
         y_title = input$histly_ylabel, hist_orient = input$histly_horiz, 
         hist_opacity = input$histly_opacity, hist_type = input$histly_type, 
-        auto_binx = input$histly_auto)
+        auto_binx = as.logical(input$histly_auto))
   } else {
     histly(data = final_split$train, y = input$histly_select_x, 
         title = input$histly_title, x_title = input$histly_xlabel, hist_col = input$histly_color,
         y_title = input$histly_ylabel, hist_orient = input$histly_horiz, 
         hist_opacity = input$histly_opacity, hist_type = input$histly_type, 
-        auto_binx = input$histly_auto, xbins_size = input$histly_binsize,
+        auto_binx = as.logical(input$histly_auto), xbins_size = input$histly_binsize,
         xbins_start = input$histly_binstart, xbins_end = input$histly_binend)
   }
 })

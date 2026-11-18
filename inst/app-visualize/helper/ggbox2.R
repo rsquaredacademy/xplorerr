@@ -32,7 +32,7 @@ ggbox2 <- function(data, x, y, notch = FALSE, fill = 'blue', col = 'black',
   }
   
   
-  p <- p + ggtitle(title) + xlab(xlab) + ylab(ylab) +
+  p <- p + ggtitle(title, subtitle = sub) + xlab(xlab) + ylab(ylab) +
     theme(
       plot.title = element_text(color = title_col, family = title_fam,
                                 face = title_face, size = title_size, hjust = title_hjust,
@@ -48,8 +48,8 @@ ggbox2 <- function(data, x, y, notch = FALSE, fill = 'blue', col = 'black',
                                   vjust = yax_vjust)
     )
   
-  if (yaxlimit) {
-    p <- p + ylim(y1, y2)
+  if (yaxlimit && !horizontal) {
+    p <- p + coord_cartesian(ylim = c(y1, y2))
     p
   }
   
@@ -69,7 +69,7 @@ ggbox2 <- function(data, x, y, notch = FALSE, fill = 'blue', col = 'black',
   }
   
   if (horizontal) {
-    p <- p + coord_flip()
+    p <- p + coord_flip(ylim = if (yaxlimit) c(y1, y2) else NULL)
   }
   
   if(add_text) {

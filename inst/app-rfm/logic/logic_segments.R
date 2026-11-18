@@ -124,7 +124,9 @@ monetary_upper <- reactive({
 
 })
 
-prep_segment <- eventReactive(input$button_create_segments, {
+prep_segment <- eventReactive(list(input$button_create_segments, rfm_final_score$a), {
+
+  req(input$button_create_segments)
 
 	shiny::validate(shiny::need(!is.null(rfm_final_score$a), "Compute an RFM score first."))
 

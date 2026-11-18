@@ -85,19 +85,19 @@ source("helper/pie-plot.R")
 
 
     output$pie_1 <- renderPlot({
-        pie_plot(pie_data(), clock = input$pie_clock, rad = input$pie_radius, initangle = input$pie_angle,
+        pie_plot(pie_data(), clock = as.logical(input$pie_clock), rad = input$pie_radius, initangle = input$pie_angle,
             lab = pie_labels(), edg = input$pie_edges
         )
     })
 
     output$pie_2 <- renderPlot({
       if (is.null(colours_pie())) {
-        pie_plot(pie_data(), clock = input$pie_clock, rad = input$pie_radius, initangle = input$pie_angle,
+        pie_plot(pie_data(), clock = as.logical(input$pie_clock), rad = input$pie_radius, initangle = input$pie_angle,
             lab = pie_labels(), edg = input$pie_edges, bord = input$pie_border, ltype = input$pie_lty,
             den = input$pie_density, ang = input$pie_dangle, colors = colours_pie()
         )
       } else {
-        pie_plot(pie_data(), clock = input$pie_clock, rad = input$pie_radius, initangle = input$pie_angle,
+        pie_plot(pie_data(), clock = as.logical(input$pie_clock), rad = input$pie_radius, initangle = input$pie_angle,
             lab = pie_labels(), edg = input$pie_edges, bord = input$pie_border, ltype = input$pie_lty,
             den = NULL, ang = input$pie_dangle, colors = colours_pie()
         )
@@ -107,14 +107,14 @@ source("helper/pie-plot.R")
 
     output$pie_3 <- renderPlot({
       if (is.null(colours_pie())) {
-        pie_plot(pie_data(), clock = input$pie_clock, rad = input$pie_radius, initangle = input$pie_angle,
+        pie_plot(pie_data(), clock = as.logical(input$pie_clock), rad = input$pie_radius, initangle = input$pie_angle,
             lab = pie_labels(), edg = input$pie_edges,
             bord = input$pie_border, ltype = input$pie_lty, den = input$pie_density, ang = input$pie_dangle,
             colors = colours_pie(), title = input$pie_title, colmain = input$pie_titlecol,
             fontmain = input$pie_font, cexmain = input$pie_cex
         )
       } else {
-        pie_plot(pie_data(), clock = input$pie_clock, rad = input$pie_radius,
+        pie_plot(pie_data(), clock = as.logical(input$pie_clock), rad = input$pie_radius,
           initangle = input$pie_angle, lab = pie_labels(), edg = input$pie_edges,
             bord = input$pie_border, ltype = input$pie_lty, den = NULL,
             ang = input$pie_dangle, colors = colours_pie(), title = input$pie_title,
@@ -125,14 +125,14 @@ source("helper/pie-plot.R")
 
     output$pie_final <- renderPlot({
       if (is.null(colours_pie())) {
-        pie_plot(pie_data(), clock = input$pie_clock, rad = input$pie_radius, initangle = input$pie_angle,
+        pie_plot(pie_data(), clock = as.logical(input$pie_clock), rad = input$pie_radius, initangle = input$pie_angle,
             lab = pie_labels(), edg = input$pie_edges,
             bord = input$pie_border, ltype = input$pie_lty, den = input$pie_density, ang = input$pie_dangle,
             colors = colours_pie(), title = input$pie_title, colmain = input$pie_titlecol,
             fontmain = input$pie_font, cexmain = input$pie_cex
         )
       } else {
-        pie_plot(pie_data(), clock = input$pie_clock, rad = input$pie_radius,
+        pie_plot(pie_data(), clock = as.logical(input$pie_clock), rad = input$pie_radius,
           initangle = input$pie_angle, lab = pie_labels(), edg = input$pie_edges,
           bord = input$pie_border, ltype = input$pie_lty, den = NULL,
           ang = input$pie_dangle, colors = colours_pie(), title = input$pie_title,
@@ -154,7 +154,7 @@ source("helper/pie-plot.R")
             png(file)
 
             plot <-  bar_plotb(
-                counts(), input$ubar_horiz,
+                counts(), as.logical(input$ubar_horiz),
                 input$ubar_beside, input$ubar_barspace, input$ubar_title,
                 input$ubar_subtitle, input$ubar_xlabel, input$ubar_ylabel,
                 input$ubar_coltitle, input$ubar_colsub, input$ubar_colaxis,

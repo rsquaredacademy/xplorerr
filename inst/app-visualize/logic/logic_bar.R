@@ -214,7 +214,7 @@ source("helper/ubar_plot.R")
     output$ubar_plot_1 <- renderPlot({
 
         bar_plotu(
-            x = selectedVar(), horizontal = input$ubar_horiz, title = input$ubar_title, xlab = input$ubar_xlabel,
+            x = selectedVar(), horizontal = as.logical(input$ubar_horiz), title = input$ubar_title, xlab = input$ubar_xlabel,
             space = input$ubar_barspace, ylab = input$ubar_ylabel
         )
     })
@@ -222,7 +222,7 @@ source("helper/ubar_plot.R")
     output$ubar_plot_2 <- renderPlot({
 
         bar_plotu(
-            x = selectedVar(), horizontal = input$ubar_horiz, color = colours_bar(),
+            x = selectedVar(), horizontal = as.logical(input$ubar_horiz), color = colours_bar(),
             border = borders_bar(), title = input$ubar_title, xlab = input$ubar_xlabel, labels = labels_bar(),
             space = input$ubar_barspace, width = widths_bar(), ylab = input$ubar_ylabel
         )
@@ -231,9 +231,9 @@ source("helper/ubar_plot.R")
     output$ubar_plot_3 <- renderPlot({
 
             bar_plotu(
-            selectedVar(), input$ubar_horiz, colours_bar(),
+            selectedVar(), as.logical(input$ubar_horiz), colours_bar(),
             borders_bar(), input$ubar_title, input$ubar_xlabel, labels_bar(),
-            input$ubar_barspace, widths_bar(), input$ubar_axes,
+            input$ubar_barspace, widths_bar(), as.logical(input$ubar_axes),
             input$ubar_axislty, input$ubar_offset, input$ubar_ylabel
         )
     })
@@ -241,16 +241,16 @@ source("helper/ubar_plot.R")
     output$ubar_plot_4 <- renderPlot({
 
         bar_plotu(
-            selectedVar(), input$ubar_horiz, colours_bar(),
+            selectedVar(), as.logical(input$ubar_horiz), colours_bar(),
             borders_bar(), input$ubar_title, input$ubar_xlabel, labels_bar(),
-            input$ubar_barspace, widths_bar(), input$ubar_axes,
+            input$ubar_barspace, widths_bar(), as.logical(input$ubar_axes),
             input$ubar_axislty, input$ubar_offset, input$ubar_ylabel,
-            leg = input$leg_yn, leg_x = input$leg_x, leg_y = input$leg_y, legend = name_bar(),
+            leg = as.logical(input$leg_yn), leg_x = input$leg_x, leg_y = input$leg_y, legend = name_bar(),
             leg_point = point_bar(), leg_colour = colours_bar(), leg_boxtype = input$leg_boxtype,
             leg_boxcol = input$leg_boxcol, leg_boxlty = input$leg_boxlty, leg_boxlwd = input$leg_boxlwd,
             leg_boxborcol = input$leg_boxborcol, leg_boxxjust = input$leg_boxxjust, leg_boxyjust = input$leg_boxyjust,
             leg_textcol = input$leg_textcol, leg_textfont = input$leg_textfont, leg_textcolumns = input$leg_textcolumns,
-            leg_texthoriz = input$leg_texthoriz, leg_title = input$leg_title,
+            leg_texthoriz = as.logical(input$leg_texthoriz), leg_title = input$leg_title,
             leg_titlecol = input$leg_titlecol, leg_textadj = input$leg_textadj
         )
     })
@@ -258,19 +258,19 @@ source("helper/ubar_plot.R")
     output$ubar_plot_5 <- renderPlot({
 
         bar_plotu(
-            selectedVar(), input$ubar_horiz, colours_bar(),
+            selectedVar(), as.logical(input$ubar_horiz), colours_bar(),
             borders_bar(), input$ubar_title, input$ubar_xlabel, labels_bar(),
-            input$ubar_barspace, widths_bar(), input$ubar_axes,
+            input$ubar_barspace, widths_bar(), as.logical(input$ubar_axes),
             input$ubar_axislty, input$ubar_offset, input$ubar_ylabel,
             input$ubar_coltitle, input$ubar_colsub, input$ubar_colaxis,
             input$ubar_collabel, input$ubar_fontmain, input$ubar_fontsub,
             input$ubar_fontaxis, input$ubar_fontlab, input$ubar_cexmain,
-            input$ubar_cexsub, input$ubar_cexaxis, input$ubar_cexlab, input$leg_yn,
+            input$ubar_cexsub, input$ubar_cexaxis, input$ubar_cexlab, as.logical(input$leg_yn),
             input$leg_x, input$leg_y, name_bar(), point_bar(), colours_bar(),
             input$leg_boxtype, input$leg_boxcol,
             input$leg_boxlty, input$leg_boxlwd, input$leg_boxborcol, input$leg_boxxjust,
             input$leg_boxyjust, input$leg_textcol, input$leg_textfont, input$leg_textcolumns,
-            input$leg_texthoriz, input$leg_title, input$leg_titlecol, input$leg_textadj,
+            as.logical(input$leg_texthoriz), input$leg_title, input$leg_titlecol, input$leg_textadj,
             input$ubar_plottext, input$ubar_text_x_loc, input$ubar_text_y_loc,
             input$ubar_textcolor, input$ubar_textfont, input$ubar_textsize,
             input$ubar_mtextplot, input$ubar_mtext_side, input$ubar_mtext_line,
@@ -283,19 +283,19 @@ source("helper/ubar_plot.R")
     output$ubar_plot_final <- renderPlot({
 
         bar_plotu(
-            selectedVar(), input$ubar_horiz, colours_bar(),
+            selectedVar(), as.logical(input$ubar_horiz), colours_bar(),
             borders_bar(), input$ubar_title, input$ubar_xlabel, labels_bar(),
-            input$ubar_barspace, widths_bar(), input$ubar_axes,
+            input$ubar_barspace, widths_bar(), as.logical(input$ubar_axes),
             input$ubar_axislty, input$ubar_offset, input$ubar_ylabel,
             input$ubar_coltitle, input$ubar_colsub, input$ubar_colaxis,
             input$ubar_collabel, input$ubar_fontmain, input$ubar_fontsub,
             input$ubar_fontaxis, input$ubar_fontlab, input$ubar_cexmain,
-            input$ubar_cexsub, input$ubar_cexaxis, input$ubar_cexlab, input$leg_yn,
+            input$ubar_cexsub, input$ubar_cexaxis, input$ubar_cexlab, as.logical(input$leg_yn),
             input$leg_x, input$leg_y, name_bar(), point_bar(), colours_bar(),
             input$leg_boxtype, input$leg_boxcol,
             input$leg_boxlty, input$leg_boxlwd, input$leg_boxborcol, input$leg_boxxjust,
             input$leg_boxyjust, input$leg_textcol, input$leg_textfont, input$leg_textcolumns,
-            input$leg_texthoriz, input$leg_title, input$leg_titlecol, input$leg_textadj,
+            as.logical(input$leg_texthoriz), input$leg_title, input$leg_titlecol, input$leg_textadj,
             input$ubar_plottext, input$ubar_text_x_loc, input$ubar_text_y_loc,
             input$ubar_textcolor, input$ubar_textfont, input$ubar_textsize,
             input$ubar_mtextplot, input$ubar_mtext_side, input$ubar_mtext_line,

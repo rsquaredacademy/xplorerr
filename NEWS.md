@@ -2,6 +2,16 @@
 
 This is a patch release that repairs the apps and removes two policy risks.
 
+- Corrected histogram interval controls with browser string inputs; boolean
+  select and radio values are converted before they reach plotting functions.
+- OLS tabs accept function terms in model formulas. Box and line axis defaults
+  include negative values, and zooming retains the data used for box statistics.
+- Invalid numeric/date filters, incomplete ANOVA/Levene groups, missing RFM
+  dates and insufficient scatter-fit pairs now show validation messages. Invalid
+  RFM resubmissions clear the previous score and plots.
+- Grouped box labels omit unused levels, grouped line sizes map the selected
+  factor, and all-missing line ranges show validation instead of infinite limits.
+
 - The apps now call the exported functions of the sibling packages (descriptr,
   inferr, olsrr, blorr, rfm and vistributions) instead of carrying copies of
   their code, and the bundled sample data is used where it is declared.

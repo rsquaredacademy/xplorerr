@@ -57,11 +57,11 @@ ggline <- function(data, x, columns, cols = 'black', theme = "Default",
   }
   
   if (yaxlimit) {
-    p <- p + ylim(y1, y2)
+    p <- p + coord_cartesian(ylim = c(y1, y2))
     p
   }
   
-  p <- p + ggtitle(title) + xlab(xlab) + ylab(ylab) +
+  p <- p + ggtitle(title, subtitle = sub) + xlab(xlab) + ylab(ylab) +
     theme(
       plot.title = element_text(color = title_col, family = title_fam,
                                 face = title_face, size = title_size, hjust = title_hjust,

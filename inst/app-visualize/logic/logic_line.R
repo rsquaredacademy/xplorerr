@@ -438,7 +438,7 @@ source("helper/line-plot.R")
     output$line_plot_2 <- renderPlot({
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, subtitle = input$line_subtitle,
-        xlabel = input$line_xlabel, ylabel = input$line_ylabel, input$add_points,
+        xlabel = input$line_xlabel, ylabel = input$line_ylabel, as.logical(input$add_points),
         input$point_shape, input$point_size, input$point_col, input$point_bg)
     })
 
@@ -448,7 +448,7 @@ source("helper/line-plot.R")
 
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, sub = input$line_subtitle, xlab = input$line_xlabel,
-        ylab = input$line_ylabel, input$add_points, input$point_shape, input$point_size, input$point_col,
+        ylab = input$line_ylabel, as.logical(input$add_points), input$point_shape, input$point_size, input$point_col,
         input$point_bg, ylim_l = limits()[1], ylim_u = limits()[2])
     })
 
@@ -457,7 +457,7 @@ source("helper/line-plot.R")
 
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, sub = input$line_subtitle, xlab = input$line_xlabel,
-        ylab = input$line_ylabel, input$add_points, input$point_shape, input$point_size, input$point_col,
+        ylab = input$line_ylabel, as.logical(input$add_points), input$point_shape, input$point_size, input$point_col,
         input$point_bg, ylim_l = limits()[1], ylim_u = limits()[2], extra_lines = nz(),
         extra_vars = selected_z(), extra_cols = colours(), ltys = ltys(), lwds = lwds())
 
@@ -468,11 +468,11 @@ source("helper/line-plot.R")
 
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, sub = input$line_subtitle,
-        xlab = input$line_xlabel, ylab = input$line_ylabel, input$add_points,
+        xlab = input$line_xlabel, ylab = input$line_ylabel, as.logical(input$add_points),
         input$point_shape, input$point_size, input$point_col, input$point_bg,
         ylim_l = limits()[1], ylim_u = limits()[2], extra_lines = nz(),
         extra_vars = selected_z(), extra_cols = colours(), ltys = ltys(),
-        lwds = lwds(), extra_p = input$extra_p, pcolors = pcolors(), pbgcolors = pbgcolors(),
+        lwds = lwds(), extra_p = as.logical(input$extra_p), pcolors = pcolors(), pbgcolors = pbgcolors(),
         pshapes = pshapes(), psizes = psizes())
 
     })
@@ -482,11 +482,11 @@ source("helper/line-plot.R")
 
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, sub = input$line_subtitle,
-        xlab = input$line_xlabel, ylab = input$line_ylabel, input$add_points,
+        xlab = input$line_xlabel, ylab = input$line_ylabel, as.logical(input$add_points),
         input$point_shape, input$point_size, input$point_col, input$point_bg,
         ylim_l = limits()[1], ylim_u = limits()[2], extra_lines = nz(),
         extra_vars = selected_z(), extra_cols = colours(), ltys = ltys(),
-        lwds = lwds(), extra_p = input$extra_p, pcolors = pcolors(), pbgcolors = pbgcolors(),
+        lwds = lwds(), extra_p = as.logical(input$extra_p), pcolors = pcolors(), pbgcolors = pbgcolors(),
         pshapes = pshapes(), psizes = psizes(), colmain = input$line_coltitle,
         colsub = input$line_colsub, colaxis = input$line_colaxis,
       	collab = input$line_collabel, fontmain = input$line_fontmain,
@@ -502,11 +502,11 @@ source("helper/line-plot.R")
 
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, sub = input$line_subtitle,
-        xlab = input$line_xlabel, ylab = input$line_ylabel, input$add_points,
+        xlab = input$line_xlabel, ylab = input$line_ylabel, as.logical(input$add_points),
         input$point_shape, input$point_size, input$point_col, input$point_bg,
         ylim_l = limits()[1], ylim_u = limits()[2], extra_lines = nz(),
         extra_vars = selected_z(), extra_cols = colours(), ltys = ltys(),
-        lwds = lwds(), extra_p = input$extra_p, pcolors = pcolors(), pbgcolors = pbgcolors(),
+        lwds = lwds(), extra_p = as.logical(input$extra_p), pcolors = pcolors(), pbgcolors = pbgcolors(),
         pshapes = pshapes(), psizes = psizes(), colmain = input$line_coltitle,
         colsub = input$line_colsub, colaxis = input$line_colaxis,
       	collab = input$line_collabel, fontmain = input$line_fontmain,
@@ -528,11 +528,11 @@ source("helper/line-plot.R")
 
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, sub = input$line_subtitle,
-        xlab = input$line_xlabel, ylab = input$line_ylabel, input$add_points,
+        xlab = input$line_xlabel, ylab = input$line_ylabel, as.logical(input$add_points),
         input$point_shape, input$point_size, input$point_col, input$point_bg,
         ylim_l = limits()[1], ylim_u = limits()[2], extra_lines = nz(),
         extra_vars = selected_z(), extra_cols = colours(), ltys = ltys(),
-        lwds = lwds(), extra_p = input$extra_p, pcolors = pcolors(), pbgcolors = pbgcolors(),
+        lwds = lwds(), extra_p = as.logical(input$extra_p), pcolors = pcolors(), pbgcolors = pbgcolors(),
         pshapes = pshapes(), psizes = psizes(), colmain = input$line_coltitle,
         colsub = input$line_colsub, colaxis = input$line_colaxis,
       	collab = input$line_collabel, fontmain = input$line_fontmain,
@@ -560,7 +560,7 @@ source("helper/line-plot.R")
         leg_textcol = input$line_leg_textcol,
         leg_textfont = input$line_leg_textfont,
         leg_textcolumns = input$line_leg_textcolumns,
-        leg_texthoriz = input$line_leg_texthoriz,
+        leg_texthoriz = as.logical(input$line_leg_texthoriz),
         leg_title = input$line_leg_title,
         leg_titlecol = input$line_leg_titlecol,
         leg_textadj = input$line_leg_textadj)
@@ -572,11 +572,11 @@ source("helper/line-plot.R")
 
       line_graph(selected_xl(), selected_yl(), input$line_type, input$line_width,
         input$line_color,title = input$line_title, sub = input$line_subtitle,
-        xlab = input$line_xlabel, ylab = input$line_ylabel, input$add_points,
+        xlab = input$line_xlabel, ylab = input$line_ylabel, as.logical(input$add_points),
         input$point_shape, input$point_size, input$point_col, input$point_bg,
         ylim_l = limits()[1], ylim_u = limits()[2], extra_lines = nz(),
         extra_vars = selected_z(), extra_cols = colours(), ltys = ltys(),
-        lwds = lwds(), extra_p = input$extra_p, pcolors = pcolors(), pbgcolors = pbgcolors(),
+        lwds = lwds(), extra_p = as.logical(input$extra_p), pcolors = pcolors(), pbgcolors = pbgcolors(),
         pshapes = pshapes(), psizes = psizes(), colmain = input$line_coltitle,
         colsub = input$line_colsub, colaxis = input$line_colaxis,
         collab = input$line_collabel, fontmain = input$line_fontmain,
@@ -604,7 +604,7 @@ source("helper/line-plot.R")
         leg_textcol = input$line_leg_textcol,
         leg_textfont = input$line_leg_textfont,
         leg_textcolumns = input$line_leg_textcolumns,
-        leg_texthoriz = input$line_leg_texthoriz,
+        leg_texthoriz = as.logical(input$line_leg_texthoriz),
         leg_title = input$line_leg_title,
         leg_titlecol = input$line_leg_titlecol,
         leg_textadj = input$line_leg_textadj)

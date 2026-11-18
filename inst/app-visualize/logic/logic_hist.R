@@ -242,8 +242,8 @@ source("helper/freq-cont.R")
     })
 
     ymax <- reactive({
-        hist_ylim(h()$data, binner(), input$hist_frequency,
-          right = input$hist_interval)
+        hist_ylim(h()$data, binner(), as.logical(input$hist_frequency),
+          right = as.logical(input$hist_interval))
     })
 
     # histogram
@@ -251,8 +251,8 @@ source("helper/freq-cont.R")
 
         hist_plot(h()$data, bins = h()$bins, title = input$hist_title,
             xlab = input$hist_xlabel, ylab = input$hist_ylabel, ylimit = c(0, ymax()),
-            probability = input$hist_frequency, right = input$hist_interval,
-            axes = input$hist_hideaxes, labels = as.logical(input$hist_showlabels))
+            probability = as.logical(input$hist_frequency), right = as.logical(input$hist_interval),
+            axes = as.logical(input$hist_hideaxes), labels = as.logical(input$hist_showlabels))
 
     })
 
@@ -260,8 +260,8 @@ source("helper/freq-cont.R")
 
         hist_plot(h()$dat, binner(), input$hist_title,
             input$hist_xlabel, input$hist_ylabel, ylimit = c(0, ymax()),
-            input$hist_frequency, input$hist_interval,
-            input$hist_hideaxes, as.logical(input$hist_showlabels))
+            as.logical(input$hist_frequency), as.logical(input$hist_interval),
+            as.logical(input$hist_hideaxes), as.logical(input$hist_showlabels))
 
     })
 
@@ -269,8 +269,8 @@ source("helper/freq-cont.R")
 
         hist_plot(h()$dat, binner(), input$hist_title,
             input$hist_xlabel, input$hist_ylabel, ylimit = c(0, ymax()),
-            input$hist_frequency, input$hist_interval,
-            input$hist_hideaxes, as.logical(input$hist_showlabels),
+            as.logical(input$hist_frequency), as.logical(input$hist_interval),
+            as.logical(input$hist_hideaxes), as.logical(input$hist_showlabels),
             colours_hist(), borders_hist())
 
     })
@@ -279,15 +279,15 @@ source("helper/freq-cont.R")
 
         hist_plot(h()$dat, binner(), input$hist_title,
             input$hist_xlabel, input$hist_ylabel, ylimit = c(0, ymax()),
-            input$hist_frequency, input$hist_interval,
-            input$hist_hideaxes, as.logical(input$hist_showlabels),
+            as.logical(input$hist_frequency), as.logical(input$hist_interval),
+            as.logical(input$hist_hideaxes), as.logical(input$hist_showlabels),
             colours_hist(), borders_hist(),
-            leg = input$hist_leg_yn, leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
+            leg = as.logical(input$hist_leg_yn), leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
             legend = name_hist(), leg_point = point_hist(), leg_colour = colours_hist(), leg_boxtype = input$hist_leg_boxtype,
             leg_boxcol = input$hist_leg_boxcol, leg_boxlty = input$hist_leg_boxlty, leg_boxlwd = input$hist_leg_boxlwd,
             leg_boxborcol = input$hist_leg_boxborcol, leg_boxxjust = input$hist_leg_boxxjust, leg_boxyjust = input$hist_leg_boxyjust,
             leg_textcol = input$hist_leg_textcol, leg_textfont = input$hist_leg_textfont, leg_textcolumns = input$hist_leg_textcolumns,
-            leg_texthoriz = input$hist_leg_texthoriz, leg_title = input$hist_leg_title,
+            leg_texthoriz = as.logical(input$hist_leg_texthoriz), leg_title = input$hist_leg_title,
             leg_titlecol = input$hist_leg_titlecol, leg_textadj = input$hist_leg_textadj)
 
     })
@@ -297,15 +297,15 @@ source("helper/freq-cont.R")
 
         hist_plot(h()$dat, binner(), input$hist_title,
             input$hist_xlabel, input$hist_ylabel, ylimit = c(0, ymax()),
-            input$hist_frequency, input$hist_interval,
-            input$hist_hideaxes, as.logical(input$hist_showlabels),
+            as.logical(input$hist_frequency), as.logical(input$hist_interval),
+            as.logical(input$hist_hideaxes), as.logical(input$hist_showlabels),
             colours_hist(), borders_hist(),
-            leg = input$hist_leg_yn, leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
+            leg = as.logical(input$hist_leg_yn), leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
             legend = name_hist(), leg_point = point_hist(), leg_colour = colours_hist(), leg_boxtype = input$hist_leg_boxtype,
             leg_boxcol = input$hist_leg_boxcol, leg_boxlty = input$hist_leg_boxlty, leg_boxlwd = input$hist_leg_boxlwd,
             leg_boxborcol = input$hist_leg_boxborcol, leg_boxxjust = input$hist_leg_boxxjust, leg_boxyjust = input$hist_leg_boxyjust,
             leg_textcol = input$hist_leg_textcol, leg_textfont = input$hist_leg_textfont, leg_textcolumns = input$hist_leg_textcolumns,
-            leg_texthoriz = input$hist_leg_texthoriz, leg_title = input$hist_leg_title,
+            leg_texthoriz = as.logical(input$hist_leg_texthoriz), leg_title = input$hist_leg_title,
             leg_titlecol = input$hist_leg_titlecol, leg_textadj = input$hist_leg_textadj,
             text_p = input$bbox_plottext, text_x_loc = input$bbox_text_x_loc,
             text_y_loc = input$bbox_text_y_loc, text_col = input$bbox_textcolor, text_font = input$bbox_textfont,
@@ -319,19 +319,19 @@ source("helper/freq-cont.R")
 
         hist_plot(h()$dat, binner(), input$hist_title,
             input$hist_xlabel, input$hist_ylabel, ylimit = c(0, ymax()),
-            input$hist_frequency, input$hist_interval,
-            input$hist_hideaxes, as.logical(input$hist_showlabels),
+            as.logical(input$hist_frequency), as.logical(input$hist_interval),
+            as.logical(input$hist_hideaxes), as.logical(input$hist_showlabels),
             colours_hist(), borders_hist(),
             input$hist_coltitle, input$hist_colsub, input$hist_colaxis,
             input$hist_collabel, fontmain = input$hist_fontmain, fontsub = input$hist_fontsub,
             fontaxis = input$hist_fontaxis, fontlab = input$hist_fontlab, input$hist_cexmain,
             input$hist_cexsub, input$hist_cexaxis, input$hist_cexlab,
-            leg = input$hist_leg_yn, leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
+            leg = as.logical(input$hist_leg_yn), leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
             legend = name_hist(), leg_point = point_hist(), leg_colour = colours_hist(), leg_boxtype = input$hist_leg_boxtype,
             leg_boxcol = input$hist_leg_boxcol, leg_boxlty = input$hist_leg_boxlty, leg_boxlwd = input$hist_leg_boxlwd,
             leg_boxborcol = input$hist_leg_boxborcol, leg_boxxjust = input$hist_leg_boxxjust, leg_boxyjust = input$hist_leg_boxyjust,
             leg_textcol = input$hist_leg_textcol, leg_textfont = input$hist_leg_textfont, leg_textcolumns = input$hist_leg_textcolumns,
-            leg_texthoriz = input$hist_leg_texthoriz, leg_title = input$hist_leg_title,
+            leg_texthoriz = as.logical(input$hist_leg_texthoriz), leg_title = input$hist_leg_title,
             leg_titlecol = input$hist_leg_titlecol, leg_textadj = input$hist_leg_textadj,
             text_p = input$bbox_plottext, text_x_loc = input$bbox_text_x_loc,
             text_y_loc = input$bbox_text_y_loc, text_col = input$bbox_textcolor, text_font = input$bbox_textfont,
@@ -347,19 +347,19 @@ source("helper/freq-cont.R")
 
         hist_plot(h()$dat, binner(), input$hist_title,
             input$hist_xlabel, input$hist_ylabel, ylimit = c(0, ymax()),
-            input$hist_frequency, input$hist_interval,
-            input$hist_hideaxes, as.logical(input$hist_showlabels),
+            as.logical(input$hist_frequency), as.logical(input$hist_interval),
+            as.logical(input$hist_hideaxes), as.logical(input$hist_showlabels),
             colours_hist(), borders_hist(),
             input$hist_coltitle, input$hist_colsub, input$hist_colaxis,
             input$hist_collabel, fontmain = input$hist_fontmain, fontsub = input$hist_fontsub,
             fontaxis = input$hist_fontaxis, fontlab = input$hist_fontlab, input$hist_cexmain,
             input$hist_cexsub, input$hist_cexaxis, input$hist_cexlab,
-            leg = input$hist_leg_yn, leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
+            leg = as.logical(input$hist_leg_yn), leg_x = input$hist_leg_x, leg_y = input$hist_leg_y,
             legend = name_hist(), leg_point = point_hist(), leg_colour = colours_hist(), leg_boxtype = input$hist_leg_boxtype,
             leg_boxcol = input$hist_leg_boxcol, leg_boxlty = input$hist_leg_boxlty, leg_boxlwd = input$hist_leg_boxlwd,
             leg_boxborcol = input$hist_leg_boxborcol, leg_boxxjust = input$hist_leg_boxxjust, leg_boxyjust = input$hist_leg_boxyjust,
             leg_textcol = input$hist_leg_textcol, leg_textfont = input$hist_leg_textfont, leg_textcolumns = input$hist_leg_textcolumns,
-            leg_texthoriz = input$hist_leg_texthoriz, leg_title = input$hist_leg_title,
+            leg_texthoriz = as.logical(input$hist_leg_texthoriz), leg_title = input$hist_leg_title,
             leg_titlecol = input$hist_leg_titlecol, leg_textadj = input$hist_leg_textadj,
             text_p = input$bbox_plottext, text_x_loc = input$bbox_text_x_loc,
             text_y_loc = input$bbox_text_y_loc, text_col = input$bbox_textcolor, text_font = input$bbox_textfont,

@@ -3,7 +3,7 @@
 hist_ylim <- function(x, breaks = "sturges", probability = FALSE, right = TRUE) {
 
 	if (is.null(right) || !length(right)) right <- TRUE
-	hh <- hist(x, breaks = breaks, plot = FALSE, right = isTRUE(right))
+	hh <- hist(x, breaks = breaks, plot = FALSE, right = isTRUE(as.logical(right)))
 	max(if (probability) hh$density else hh$counts) * 1.05
 
 }

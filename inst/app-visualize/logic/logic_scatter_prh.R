@@ -75,7 +75,7 @@ output$scatly_plot_1 <- plotly::renderPlotly({
     x_title = input$scatly_xlabel, y_title = input$scatly_ylabel,
     text = input$scatly_text, color = input$scatly_color, opacity = input$scatly_opacity, 
     symbol = input$scatly_symbol, size = input$scatly_size, 
-    fit_line = input$scatly_fit, line_col = input$scatly_lcol,
+    fit_line = as.logical(input$scatly_fit), line_col = input$scatly_lcol,
     line_type = input$scatly_ltype, line_width = input$scatly_lsize)
 })
 
@@ -84,7 +84,7 @@ output$hiscat_plot_1 <- highcharter::renderHighchart({
     y = input$hiscat_select_y, xax_title = input$hiscat_xlabel, 
     yax_title = input$hiscat_ylabel, point_size = input$hiscat_size, 
     scatter_series_name = ' ', point_col = input$hiscat_color, 
-    point_shape = input$hiscat_symbol, fit_line = input$hiscat_fit, 
+    point_shape = input$hiscat_symbol, fit_line = as.logical(input$hiscat_fit),
     line_col = input$hiscat_lcol, line_width = input$hiscat_lsize, 
     point_on_line = FALSE, title = input$hiscat_title, sub = input$hiscat_subtitle)
 })

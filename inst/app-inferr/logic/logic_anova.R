@@ -73,6 +73,9 @@ d_anova <- eventReactive(input$submit_anova, {
   req(input$var_anova2)
   req(all(c(input$var_anova1, input$var_anova2) %in% names(final_split$train)))
   data <- final_split$train[, c(input$var_anova1, input$var_anova2)]
+  data <- droplevels(data[stats::complete.cases(data), , drop = FALSE])
+  shiny::validate(need(length(unique(data[[input$var_anova2]])) >= 2L,
+    "The grouping variable must have at least two observed groups."))
   response <- data[[input$var_anova1]]
   # a constant response has no between- or within-group variation, so the
   # F test and R-squared are undefined (inferr 0.3.3 still prints a table)

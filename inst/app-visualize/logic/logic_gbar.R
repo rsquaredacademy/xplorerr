@@ -67,7 +67,7 @@ output$ui_gbaryrange_max <- renderUI({
 
 output$gbar_plot_1 <- renderPlot({
   ggbar1(data = final_split$train, column = input$gbar_select_x, 
-    horizontal = input$gbar_horiz, 
+    horizontal = as.logical(input$gbar_horiz),
     title = input$gbar_title, sub = input$gbar_subtitle,
     xlab = input$gbar_xlabel, ylab = input$gbar_ylabel,
     bar_col = input$gbar_barcol, bor_col = input$gbar_borcol)
@@ -75,22 +75,22 @@ output$gbar_plot_1 <- renderPlot({
 
 output$gbar_plot_2 <- renderPlot({
   ggbar1(data = final_split$train, column = input$gbar_select_x, 
-    horizontal = input$gbar_horiz,
+    horizontal = as.logical(input$gbar_horiz),
     bar_col = input$gbar_barcol, bor_col = input$gbar_borcol,
     title = input$gbar_title, sub = input$gbar_subtitle,
     xlab = input$gbar_xlabel, ylab = input$gbar_ylabel,
     yaxlimit = TRUE, y1 = input$gbary_range_min, y2 = input$gbary_range_max,
-    remove_xax = input$gbar_remx, remove_yax = input$gbar_remy)
+    remove_xax = as.logical(input$gbar_remx), remove_yax = as.logical(input$gbar_remy))
 })
 
 output$gbar_plot_3 <- renderPlot({
   ggbar1(data = final_split$train, column = input$gbar_select_x, 
-    horizontal = input$gbar_horiz, title = input$gbar_title, 
+    horizontal = as.logical(input$gbar_horiz), title = input$gbar_title,
     sub = input$gbar_subtitle, xlab = input$gbar_xlabel, 
     bar_col = input$gbar_barcol, bor_col = input$gbar_borcol,
     ylab = input$gbar_ylabel, yaxlimit = TRUE, y1 = input$gbary_range_min, 
-    y2 = input$gbary_range_max, remove_xax = input$gbar_remx, 
-    remove_yax = input$gbar_remy, add_text = input$gbar_text, 
+    y2 = input$gbary_range_max, remove_xax = as.logical(input$gbar_remx),
+    remove_yax = as.logical(input$gbar_remy), add_text = as.logical(input$gbar_text),
     xloc = input$gbar_text_x_loc, yloc = input$gbar_text_y_loc, 
     label = input$gbar_plottext, tex_color = input$gbar_textcolor, 
     tex_size = input$gbar_textsize)
@@ -98,12 +98,12 @@ output$gbar_plot_3 <- renderPlot({
 
 output$gbar_plot_4 <- renderPlot({
   ggbar1(data = final_split$train, column = input$gbar_select_x, 
-    horizontal = input$gbar_horiz, title = input$gbar_title, 
+    horizontal = as.logical(input$gbar_horiz), title = input$gbar_title,
     sub = input$gbar_subtitle, xlab = input$gbar_xlabel, 
     bar_col = input$gbar_barcol, bor_col = input$gbar_borcol,
     ylab = input$gbar_ylabel, yaxlimit = TRUE, y1 = input$gbary_range_min, 
-    y2 = input$gbary_range_max, remove_xax = input$gbar_remx, 
-    remove_yax = input$gbar_remy, add_text = input$gbar_text, 
+    y2 = input$gbary_range_max, remove_xax = as.logical(input$gbar_remx),
+    remove_yax = as.logical(input$gbar_remy), add_text = as.logical(input$gbar_text),
     xloc = input$gbar_text_x_loc, yloc = input$gbar_text_y_loc, 
     label = input$gbar_plottext, tex_color = input$gbar_textcolor, 
     tex_size = input$gbar_textsize, title_col = input$gbar_title_col, 
@@ -123,12 +123,12 @@ output$gbar_plot_4 <- renderPlot({
 
 output$gbar_plot_5 <- renderPlot({
   ggbar1(data = final_split$train, column = input$gbar_select_x, 
-    horizontal = input$gbar_horiz, title = input$gbar_title, 
+    horizontal = as.logical(input$gbar_horiz), title = input$gbar_title,
     sub = input$gbar_subtitle, xlab = input$gbar_xlabel, 
     bar_col = input$gbar_barcol, bor_col = input$gbar_borcol,
     ylab = input$gbar_ylabel, yaxlimit = TRUE, y1 = input$gbary_range_min, 
-    y2 = input$gbary_range_max, remove_xax = input$gbar_remx, 
-    remove_yax = input$gbar_remy, add_text = input$gbar_text, 
+    y2 = input$gbary_range_max, remove_xax = as.logical(input$gbar_remx),
+    remove_yax = as.logical(input$gbar_remy), add_text = as.logical(input$gbar_text),
     xloc = input$gbar_text_x_loc, yloc = input$gbar_text_y_loc, 
     label = input$gbar_plottext, tex_color = input$gbar_textcolor, 
     tex_size = input$gbar_textsize, title_col = input$gbar_title_col, 
@@ -148,12 +148,12 @@ output$gbar_plot_5 <- renderPlot({
 
 output$gbar_plot_6 <- renderPlot({
   ggbar1(data = final_split$train, column = input$gbar_select_x, 
-    horizontal = input$gbar_horiz, title = input$gbar_title, 
+    horizontal = as.logical(input$gbar_horiz), title = input$gbar_title,
     sub = input$gbar_subtitle, xlab = input$gbar_xlabel, 
     bar_col = input$gbar_barcol, bor_col = input$gbar_borcol,
     ylab = input$gbar_ylabel, yaxlimit = TRUE, y1 = input$gbary_range_min, 
-    y2 = input$gbary_range_max, remove_xax = input$gbar_remx, 
-    remove_yax = input$gbar_remy, add_text = input$gbar_text, 
+    y2 = input$gbary_range_max, remove_xax = as.logical(input$gbar_remx),
+    remove_yax = as.logical(input$gbar_remy), add_text = as.logical(input$gbar_text),
     xloc = input$gbar_text_x_loc, yloc = input$gbar_text_y_loc, 
     label = input$gbar_plottext, tex_color = input$gbar_textcolor, 
     tex_size = input$gbar_textsize, title_col = input$gbar_title_col, 

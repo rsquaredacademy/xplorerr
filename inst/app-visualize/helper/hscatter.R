@@ -18,10 +18,10 @@ hscatter <- function(data, x, y, xax_title = '', xax_title_align = 'center',
     stats::na.omit()
 
   colnames(da) <- c('x', 'y')
+  da <- da[is.finite(da$x) & is.finite(da$y), , drop = FALSE]
 
-  fit <- stats::lm(y ~ x, data = da)
-  fits <- data.frame(x = da$x,
-                     y = stats::predict(fit, newdata = da))
+  shiny::validate(shiny::need(nrow(da) > 0L,
+    "The selected variables have no complete pairs."))
 
   h <- highchart() %>%
 
@@ -62,6 +62,11 @@ hscatter <- function(data, x, y, xax_title = '', xax_title_align = 'center',
                              fontSize = sub_size))
 
   if (fit_line) {
+
+    shiny::validate(shiny::need(nrow(da) >= 2L && length(unique(da$x)) >= 2L,
+      "A fitted line needs at least two complete pairs with distinct X values."))
+    fit <- stats::lm(y ~ x, data = da)
+    fits <- data.frame(x = da$x, y = stats::predict(fit, newdata = da))
 
     h <- h %>%
       hc_add_series(type = "line",

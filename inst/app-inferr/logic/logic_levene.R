@@ -88,6 +88,7 @@ d_levtestg <- eventReactive(input$submit_levtestg, {
   req(input$var_levtestg2)
   req(all(c(input$var_levtestg1, input$var_levtestg2) %in% names(final_split$train)))
   data <- final_split$train[, c(input$var_levtestg1, input$var_levtestg2)]
+  data <- droplevels(data[stats::complete.cases(data), , drop = FALSE])
   # Levene's test needs at least two observed groups; a one-level factor
   # otherwise fails inside the contrasts machinery with an internal error
   groups <- as.factor(data[[input$var_levtestg2]])

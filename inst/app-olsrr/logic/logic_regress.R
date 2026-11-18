@@ -4,7 +4,7 @@
 # (for example after changing the training partition).
 model <- eventReactive(input$submit_regress, {
   req(input$regress_fmla)
-  lm(input$regress_fmla, data = final_split$train)
+  lm(stats::as.formula(input$regress_fmla), data = final_split$train)
 })
 
 d_regress <- reactive({

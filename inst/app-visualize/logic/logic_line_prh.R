@@ -107,5 +107,5 @@ output$linely_plot_1 <- plotly::renderPlotly({
 
 output$hiline_plot_1 <- highcharter::renderHighchart({
   highline(data = final_split$train, x = input$hiline_select_x, 
-    columns = input$hiline_select_y, add_labels = input$hiline_labels)
+    columns = input$hiline_select_y, add_labels = as.logical(input$hiline_labels))
 })

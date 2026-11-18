@@ -201,7 +201,9 @@ scatterly <- function(data, x, y, name = NA, text = NA,
     # fit on the same complete x/y rows as the marked points; otherwise the
     # fitted line is longer than the marker trace when either column has NA
     fit_data <- data.frame(x = x, y = y)
-    fit_data <- fit_data[stats::complete.cases(fit_data), , drop = FALSE]
+    fit_data <- fit_data[is.finite(fit_data$x) & is.finite(fit_data$y), , drop = FALSE]
+    shiny::validate(shiny::need(nrow(fit_data) >= 2L && length(unique(fit_data$x)) >= 2L,
+      "A fitted line needs at least two complete pairs with distinct X values."))
     fit <- stats::lm(y ~ x, data = fit_data)
 
     p <- p %>%

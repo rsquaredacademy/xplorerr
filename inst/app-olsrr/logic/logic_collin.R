@@ -6,7 +6,7 @@ d_diag_coll <- eventReactive(input$submit_colldiag, {
 
 
 diag_coll_mod <- eventReactive(input$submit_colldiag, {
-	k <- lm(input$collin_fmla, data = d_diag_coll())
+	k <- lm(stats::as.formula(input$collin_fmla), data = d_diag_coll())
   k
 })
 

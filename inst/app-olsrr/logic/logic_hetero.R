@@ -22,7 +22,7 @@ mnames <- eventReactive(input$submit_regress, {
 
 
 het_bp_mod <- eventReactive(input$submit_het_bp, {
-	k <- lm(input$het_bp_fmla, data = d_het_bp())
+	k <- lm(stats::as.formula(input$het_bp_fmla), data = d_het_bp())
   k
 })
 
@@ -32,7 +32,7 @@ bpvars <- eventReactive(input$submit_het_bp, {
 })
 
 observe({
-  if (input$het_bp_fv == FALSE) {
+  if (as.logical(input$het_bp_fv) == FALSE) {
     if (input$bp_use_prev) {
       updateSelectInput(session, inputId = "het_bp_vars", choices = mnames(),
           selected = mnames()[1])
@@ -52,7 +52,7 @@ observe({
 })
 
 result_bp <- eventReactive(input$submit_het_bp, {
-  if (input$het_bp_fv == FALSE) {
+  if (as.logical(input$het_bp_fv) == FALSE) {
     if (input$bp_use_prev) {
       ols_test_breusch_pagan(all_use_n(), as.logical(input$het_bp_fv), as.logical(input$het_bp_rhs),
         as.logical(input$het_bp_mult), as.character(input$het_bp_padj), input$het_bp_vars)
@@ -82,7 +82,7 @@ d_het_f <- eventReactive(input$submit_het_f, {
 })
 
 het_f_mod <- eventReactive(input$submit_het_f, {
-	k <- lm(input$het_f_fmla, data = d_het_f())
+	k <- lm(stats::as.formula(input$het_f_fmla), data = d_het_f())
   k
 })
 
@@ -92,7 +92,7 @@ fvars <- eventReactive(input$submit_het_f, {
 })
 
 observe({
-  if (input$het_f_fv == FALSE) {
+  if (as.logical(input$het_f_fv) == FALSE) {
     if (input$f_use_prev) {
       updateSelectInput(session, inputId = "het_f_vars", choices = mnames(),
           selected = mnames()[1])
@@ -112,7 +112,7 @@ observe({
 })
 
 result_f <- eventReactive(input$submit_het_f, {
-  if (input$het_f_fv == FALSE) {
+  if (as.logical(input$het_f_fv) == FALSE) {
     if (input$f_use_prev) {
       ols_test_f(all_use_n(), as.logical(input$het_f_fv), as.logical(input$het_f_rhs),
         input$het_f_vars)
@@ -142,7 +142,7 @@ d_het_score <- eventReactive(input$submit_het_score, {
 })
 
 het_score_mod <- eventReactive(input$submit_het_score, {
-	k <- lm(input$het_score_fmla, data = d_het_score())
+	k <- lm(stats::as.formula(input$het_score_fmla), data = d_het_score())
   k
 })
 
@@ -152,7 +152,7 @@ scorevars <- eventReactive(input$submit_het_score, {
 })
 
 observe({
-  if (input$het_score_fv == FALSE) {
+  if (as.logical(input$het_score_fv) == FALSE) {
     if (input$score_use_prev) {
       updateSelectInput(session, inputId = "het_score_vars", choices = mnames(),
           selected = mnames()[1])
@@ -172,7 +172,7 @@ observe({
 })
 
 result_score <- eventReactive(input$submit_het_score, {
-  if (input$het_score_fv == FALSE) {
+  if (as.logical(input$het_score_fv) == FALSE) {
     if (input$score_use_prev) {
       ols_test_score(all_use_n(), as.logical(input$het_score_fv), as.logical(input$het_score_rhs),
         input$het_score_vars)

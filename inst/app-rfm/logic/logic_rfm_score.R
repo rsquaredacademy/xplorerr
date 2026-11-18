@@ -1,16 +1,14 @@
 # validate the scoring inputs before rfm computes quantiles; an invalid
 # selection must show a message instead of ending the session
-xpl_rfm_check_columns <- function(data, cols) {
-  shiny::validate(
-    need(is.data.frame(data) && nrow(data) > 0,
-      "The data has no rows; submit a non-empty dataset."),
-    need(all(nzchar(cols)),
-      "Select a column for every RFM field."),
-    need(all(cols %in% names(data)),
-      "Select a valid column for every RFM field."),
-    need(!anyDuplicated(cols),
-      "Select a different column for each RFM field.")
-  )
+xpl_rfm_check_columns <- function(data, cols, expected = 4L) {
+  shiny::validate(need(is.data.frame(data) && nrow(data) > 0,
+    "The data has no rows; submit a non-empty dataset."))
+  shiny::validate(need(length(cols) == expected && all(!is.na(cols) & nzchar(cols)),
+    "Select a column for every RFM field."))
+  shiny::validate(need(all(cols %in% names(data)),
+    "Select a valid column for every RFM field."))
+  shiny::validate(need(!anyDuplicated(cols),
+    "Select a different column for each RFM field."))
 }
 
 xpl_rfm_check_numeric <- function(data, cols) {
@@ -25,6 +23,13 @@ xpl_rfm_check_numeric <- function(data, cols) {
 xpl_rfm_check_analysis_date <- function(x) {
   shiny::validate(need(!is.null(x) && length(x) == 1 && !is.na(x),
     "Select an analysis date."))
+}
+
+xpl_rfm_check_dates <- function(data, col) {
+  x <- data[[col]]
+  shiny::validate(need((inherits(x, "Date") || inherits(x, "POSIXt")) &&
+    all(is.finite(as.numeric(x))),
+    "The selected date column must contain dates without missing values."))
 }
 
 observeEvent(input$finalok, {
@@ -120,7 +125,8 @@ observeEvent(input$finalok, {
 comp_rfm_transaction_score <- eventReactive(input$submit_rfm_transaction_score, {
 
 		cols <- c(input$rfm_customer_id_t, input$rfm_order_date_t, input$rfm_revenue_t)
-		xpl_rfm_check_columns(final_sel$a, cols)
+		xpl_rfm_check_columns(final_sel$a, cols, expected = 3L)
+		xpl_rfm_check_dates(final_sel$a, input$rfm_order_date_t)
 		xpl_rfm_check_numeric(final_sel$a, input$rfm_revenue_t)
 		xpl_rfm_check_analysis_date(input$rfm_analysis_date_t)
 
@@ -156,6 +162,7 @@ comp_rfm_customer_score_2 <- eventReactive(input$submit_rfm_customer_score_2, {
 		cols <- c(input$rfm_customer_id_c_2, input$rfm_n_transactions_c_2,
 			input$rfm_order_date_c, input$rfm_total_revenue_c_2)
 		xpl_rfm_check_columns(final_sel$a, cols)
+		xpl_rfm_check_dates(final_sel$a, input$rfm_order_date_c)
 		xpl_rfm_check_numeric(final_sel$a,
 			c(input$rfm_n_transactions_c_2, input$rfm_total_revenue_c_2))
 		xpl_rfm_check_analysis_date(input$rfm_analysis_date_c_2)
@@ -190,63 +197,36 @@ output$rfm_customer_score_out_2 <- DT::renderDT({
 
 })
 
+# Clear the shared score and every derived plot before evaluating a new
+# submission. Validation failures must not leave the previous customers shown.
 rfm_final_score <- reactiveValues(a = NULL)
-
-observeEvent(input$submit_rfm_transaction_score, {
-  rfm_final_score$a <- comp_rfm_transaction_score()
-})
-
-observeEvent(input$submit_rfm_customer_score, {
-  rfm_final_score$a <- comp_rfm_customer_score()
-})
-
-observeEvent(input$submit_rfm_customer_score_2, {
-  rfm_final_score$a <- comp_rfm_customer_score_2()
-})
-
 rfm_heatmap_generate <- reactiveValues(a = NULL)
-
-observeEvent(input$submit_rfm_transaction_score, {
-  req(rfm_final_score$a)
-  rfm_heatmap_generate$a <- rfm_plot_heatmap(rfm_final_score$a)
-})
-
-observeEvent(input$submit_rfm_customer_score, {
-  req(rfm_final_score$a)
-  rfm_heatmap_generate$a <- rfm_plot_heatmap(rfm_final_score$a)
-})
-
-observeEvent(input$submit_rfm_customer_score_2, {
-  req(rfm_final_score$a)
-  rfm_heatmap_generate$a <- rfm_plot_heatmap(rfm_final_score$a)
-})
-
-output$plot_heatmap <- renderPlot({
-  print(rfm_heatmap_generate$a)
-})
-
 rfm_barchart_generate <- reactiveValues(a = NULL)
+rfm_histogram_generate <- reactiveValues(a = NULL)
+rfm_score_message <- reactiveVal("Submit valid RFM data to view plots.")
+
+xpl_accept_rfm_score <- function(compute) {
+  rfm_final_score$a <- NULL
+  rfm_heatmap_generate$a <- NULL
+  rfm_barchart_generate$a <- NULL
+  rfm_histogram_generate$a <- NULL
+  tryCatch({
+    rfm_final_score$a <- compute()
+    rfm_score_message("Submit valid RFM data to view plots.")
+  }, shiny.silent.error = function(e) {
+    rfm_score_message(conditionMessage(e))
+  })
+}
 
 observeEvent(input$submit_rfm_transaction_score, {
-  req(rfm_final_score$a)
-  rfm_barchart_generate$a <- rfm_plot_bar_chart(rfm_final_score$a)
+  xpl_accept_rfm_score(comp_rfm_transaction_score)
 })
-
 observeEvent(input$submit_rfm_customer_score, {
-  req(rfm_final_score$a)
-  rfm_barchart_generate$a <- rfm_plot_bar_chart(rfm_final_score$a)
+  xpl_accept_rfm_score(comp_rfm_customer_score)
 })
-
 observeEvent(input$submit_rfm_customer_score_2, {
-  req(rfm_final_score$a)
-  rfm_barchart_generate$a <- rfm_plot_bar_chart(rfm_final_score$a)
+  xpl_accept_rfm_score(comp_rfm_customer_score_2)
 })
-
-output$plot_barchart <- renderPlot({
-  print(rfm_barchart_generate$a)
-})
-
-rfm_histogram_generate <- reactiveValues(a = NULL)
 
 rfm_hist_metric <- reactive({
   metric <- input$rfm_hist_metric
@@ -256,27 +236,24 @@ rfm_hist_metric <- reactive({
   metric
 })
 
-observeEvent(input$submit_rfm_transaction_score, {
+observeEvent(rfm_final_score$a, {
+  rfm_heatmap_generate$a <- rfm_plot_heatmap(rfm_final_score$a)
+  rfm_barchart_generate$a <- rfm_plot_bar_chart(rfm_final_score$a)
+})
+observeEvent(list(rfm_final_score$a, rfm_hist_metric()), {
   req(rfm_final_score$a)
   rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
 })
 
-observeEvent(input$submit_rfm_customer_score, {
-  req(rfm_final_score$a)
-  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
+output$plot_heatmap <- renderPlot({
+  shiny::validate(need(!is.null(rfm_final_score$a), rfm_score_message()))
+  print(rfm_heatmap_generate$a)
 })
-
-observeEvent(input$submit_rfm_customer_score_2, {
-  req(rfm_final_score$a)
-  rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
+output$plot_barchart <- renderPlot({
+  shiny::validate(need(!is.null(rfm_final_score$a), rfm_score_message()))
+  print(rfm_barchart_generate$a)
 })
-
-observeEvent(input$rfm_hist_metric, {
-  if (!is.null(rfm_final_score$a)) {
-    rfm_histogram_generate$a <- rfm_plot_histogram(rfm_final_score$a, metric = rfm_hist_metric())
-  }
-}, ignoreInit = TRUE)
-
 output$plot_histogram <- renderPlot({
+  shiny::validate(need(!is.null(rfm_final_score$a), rfm_score_message()))
   print(rfm_histogram_generate$a)
 })

@@ -2,33 +2,53 @@
 # work and dplyr::filter_() (defunct) is not needed
 xpl_coerce_filter_value <- function(value, x) {
   value <- trimws(as.character(value))
-  if (is.factor(x) || is.character(x)) {
-    return(value)
+  shiny::validate(need(length(value) == 1L, "Enter one filter value."))
+  if (is.factor(x) || is.character(x)) return(value)
+  if (inherits(x, "Date") || inherits(x, "POSIXt")) {
+    is_date <- inherits(x, "Date")
+    pattern <- if (is_date) "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" else
+      "^[0-9]{4}-[0-9]{2}-[0-9]{2}([ T][0-9]{2}:[0-9]{2}(:[0-9]{2}(\\.[0-9]+)?)?)?$"
+    message <- if (is_date) "Enter a valid date as YYYY-MM-DD." else
+      "Enter a valid date/time as YYYY-MM-DD HH:MM:SS in the column's time zone."
+    shiny::validate(need(grepl(pattern, value), message))
+    parsed <- tryCatch(suppressWarnings({
+      if (is_date) as.Date(value, format = "%Y-%m-%d") else {
+        tz <- attr(x, "tzone")
+        if (is.null(tz) || !length(tz) || is.na(tz[1])) tz <- ""
+        stamp <- gsub("T", " ", value, fixed = TRUE)
+        fmt <- if (nchar(stamp) == 10L) "%Y-%m-%d" else
+          if (nchar(stamp) == 16L) "%Y-%m-%d %H:%M" else "%Y-%m-%d %H:%M:%OS"
+        as.POSIXct(stamp, format = fmt, tz = tz[1])
+      }
+    }), error = function(e) NA)
+    # Some platforms normalize impossible dates (e.g. February 30).
+    valid <- length(parsed) == 1L && !is.na(parsed) &&
+      identical(format(parsed, "%Y-%m-%d"), substr(value, 1, 10))
+    shiny::validate(need(valid, message))
+    return(parsed)
   }
   if (is.numeric(x)) {
     num <- suppressWarnings(as.numeric(value))
-    if (!is.na(num)) return(num)
-  }
-  if (inherits(x, "Date")) {
-    date <- suppressWarnings(as.Date(value))
-    if (!is.na(date)) return(date)
+    shiny::validate(need(length(num) == 1L && is.finite(num), "Please enter a numeric value."))
+    return(num)
   }
   if (is.logical(x)) {
     lgl <- suppressWarnings(as.logical(value))
-    if (!is.na(lgl)) return(lgl)
+    shiny::validate(need(!is.na(lgl), "Please enter TRUE or FALSE."))
+    return(lgl)
   }
   value
 }
 
 xpl_filter_rows <- function(data, col, op, value) {
   x <- data[[col]]
-  v <- xpl_coerce_filter_value(value, x)
   # only the comparison operators offered in the UI; the value comes from the
   # browser, so never look up an arbitrary function name
   ops <- list("<" = `<`, ">" = `>`, "<=" = `<=`, ">=" = `>=`, "==" = `==`)
   if (!is.character(op) || length(op) != 1L || !op %in% names(ops)) {
     return(data)
   }
+  v <- xpl_coerce_filter_value(value, x)
   keep <- ops[[op]](x, v)
   keep[is.na(keep)] <- FALSE
   data[keep, , drop = FALSE]
@@ -113,16 +133,17 @@ observeEvent(input$button_filt_yes, {
 })
 
 observeEvent(input$submit_dply_filt, {
-
-  req(input$dplyr_filter, input$dplyr_filt_op, input$dplyr_filt_val)
-
-  filt_data$p <- xpl_filter_rows(
-    filt_data$p,
-    input$dplyr_filter,
-    input$dplyr_filt_op,
-    input$dplyr_filt_val
-  )
-
+  col <- input$dplyr_filter
+  op <- input$dplyr_filt_op
+  if (length(col) != 1L || !col %in% names(filt_data$p)) return()
+  if (length(op) != 1L || !op %in% c("<", ">", "<=", ">=", "==")) return()
+  # Failed coercion leaves the previous data intact and keeps the session live.
+  tryCatch({
+    filtered <- xpl_filter_rows(filt_data$p, col, op, input$dplyr_filt_val)
+    filt_data$p <- filtered
+  }, shiny.silent.error = function(e) {
+    showNotification(conditionMessage(e), type = "error")
+  })
 })
 
 observeEvent(input$button_filt_no, {

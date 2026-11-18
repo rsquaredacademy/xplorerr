@@ -224,24 +224,16 @@ gselectedline2 <- reactive({
   out
 })
 
-yline2min <- reactive({
-  out <- gselectedline2() %>%
-    select(1) %>%
-    unlist() %>%
-    min
-
-  result <- out - ceiling(out * 0.1)
-  result
-})
-
-ylinemax2 <- reactive({
-  out <- gselectedline2() %>%
-    select(1) %>%
-    unlist() %>%
-    max
-     
+yline2_values <- reactive({
+  req(input$gline2_y)
+  out <- unlist(final_split$train[, input$gline2_y, drop = FALSE], use.names = FALSE)
+  out <- out[is.finite(out)]
+  shiny::validate(need(length(out) > 0, "The selected Y series have no non-missing values."))
   out
 })
+
+yline2min <- reactive(min(yline2_values()))
+ylinemax2 <- reactive(max(yline2_values()))
 
 output$ui_gline2yrange_min <- renderUI({
   df <- final_split$train
@@ -281,7 +273,7 @@ output$gline2_plot_3 <- renderPlot({
     title = input$gline2_title, sub = input$gline2_subtitle,
     xlab = input$gline2_xlabel, ylab = input$gline2_ylabel,
     yaxlimit = TRUE, y1 = input$gline2y_range_min, y2 = input$gline2y_range_max,
-    remove_xax = input$gline2_remx, remove_yax = input$gline2_remy)
+    remove_xax = as.logical(input$gline2_remx), remove_yax = as.logical(input$gline2_remy))
 })
 
 output$gline2_plot_4 <- renderPlot({
@@ -292,8 +284,8 @@ output$gline2_plot_4 <- renderPlot({
     title = input$gline2_title, sub = input$gline2_subtitle,
     xlab = input$gline2_xlabel, ylab = input$gline2_ylabel,
     yaxlimit = TRUE, y1 = input$gline2y_range_min, y2 = input$gline2y_range_max,
-    remove_xax = input$gline2_remx, remove_yax = input$gline2_remy,
-    add_text = input$gline2_text, xloc = input$gline2_text_x_loc, 
+    remove_xax = as.logical(input$gline2_remx), remove_yax = as.logical(input$gline2_remy),
+    add_text = as.logical(input$gline2_text), xloc = input$gline2_text_x_loc,
     yloc = input$gline2_text_y_loc, label = input$gline2_plottext, 
     tex_color = input$gline2_textcolor, tex_size = input$gline2_textsize)
 })
@@ -306,11 +298,11 @@ output$gline2_plot_5 <- renderPlot({
     title = input$gline2_title, sub = input$gline2_subtitle,
     xlab = input$gline2_xlabel, ylab = input$gline2_ylabel,
     yaxlimit = TRUE, y1 = input$gline2y_range_min, y2 = input$gline2y_range_max,
-    remove_xax = input$gline2_remx, remove_yax = input$gline2_remy,
-    add_text = input$gline2_text, xloc = input$gline2_text_x_loc, 
+    remove_xax = as.logical(input$gline2_remx), remove_yax = as.logical(input$gline2_remy),
+    add_text = as.logical(input$gline2_text), xloc = input$gline2_text_x_loc,
     yloc = input$gline2_text_y_loc, label = input$gline2_plottext, 
     tex_color = input$gline2_textcolor, tex_size = input$gline2_textsize,
-    title_col = input$gline22_title_col, 
+    title_col = input$gline2_title_col,
     title_fam = input$gline2_title_fam, title_face = input$gline2_title_font, 
     title_size = input$gline2_title_size, title_hjust = input$gline2_title_hjust, 
     title_vjust = input$gline2_title_vjust, sub_col = input$gline2_sub_col, 
@@ -333,11 +325,11 @@ output$gline2_plot_6 <- renderPlot({
     title = input$gline2_title, sub = input$gline2_subtitle,
     xlab = input$gline2_xlabel, ylab = input$gline2_ylabel,
     yaxlimit = TRUE, y1 = input$gline2y_range_min, y2 = input$gline2y_range_max,
-    remove_xax = input$gline2_remx, remove_yax = input$gline2_remy,
-    add_text = input$gline2_text, xloc = input$gline2_text_x_loc, 
+    remove_xax = as.logical(input$gline2_remx), remove_yax = as.logical(input$gline2_remy),
+    add_text = as.logical(input$gline2_text), xloc = input$gline2_text_x_loc,
     yloc = input$gline2_text_y_loc, label = input$gline2_plottext, 
     tex_color = input$gline2_textcolor, tex_size = input$gline2_textsize,
-    title_col = input$gline22_title_col, 
+    title_col = input$gline2_title_col,
     title_fam = input$gline2_title_fam, title_face = input$gline2_title_font, 
     title_size = input$gline2_title_size, title_hjust = input$gline2_title_hjust, 
     title_vjust = input$gline2_title_vjust, sub_col = input$gline2_sub_col, 
@@ -360,11 +352,11 @@ output$gline2_plot_7 <- renderPlot({
     title = input$gline2_title, sub = input$gline2_subtitle,
     xlab = input$gline2_xlabel, ylab = input$gline2_ylabel,
     yaxlimit = TRUE, y1 = input$gline2y_range_min, y2 = input$gline2y_range_max,
-    remove_xax = input$gline2_remx, remove_yax = input$gline2_remy,
-    add_text = input$gline2_text, xloc = input$gline2_text_x_loc, 
+    remove_xax = as.logical(input$gline2_remx), remove_yax = as.logical(input$gline2_remy),
+    add_text = as.logical(input$gline2_text), xloc = input$gline2_text_x_loc,
     yloc = input$gline2_text_y_loc, label = input$gline2_plottext, 
     tex_color = input$gline2_textcolor, tex_size = input$gline2_textsize,
-    title_col = input$gline22_title_col, 
+    title_col = input$gline2_title_col,
     title_fam = input$gline2_title_fam, title_face = input$gline2_title_font, 
     title_size = input$gline2_title_size, title_hjust = input$gline2_title_hjust, 
     title_vjust = input$gline2_title_vjust, sub_col = input$gline2_sub_col, 

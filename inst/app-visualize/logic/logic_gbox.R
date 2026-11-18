@@ -51,10 +51,18 @@ yboxmax <- reactive({
   max(out)
 })
 
+yboxmin <- reactive({
+  out <- final_split$train[[input$gbox_select_x]]
+  out <- out[is.finite(out)]
+  shiny::validate(need(length(out) > 0, "The selected variable has no non-missing values."))
+  min(out)
+})
+
+
 output$ui_gboxyrange_min <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gboxy_range_min', 'Y Axis Min', value = 0, min = 0)
+  numericInput('gboxy_range_min', 'Y Axis Min', value = yboxmin())
 })
 
 output$ui_gboxyrange_max <- renderUI({
@@ -68,7 +76,7 @@ output$ui_gboxyrange_max <- renderUI({
 
 output$gbox_plot_1 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col)
@@ -76,7 +84,7 @@ output$gbox_plot_1 <- renderPlot({
 
 output$gbox_plot_2 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col,
@@ -88,13 +96,13 @@ output$gbox_plot_2 <- renderPlot({
 
 output$gbox_plot_3 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col,
     o_col = input$gbox_ocol, o_fill = input$gbox_ofill, 
     o_shape = input$gbox_oshape, o_alpha = input$gbox_oalpha, 
-    o_size = input$gbox_osize, add_jitter = input$gbox_jitter,  
+    o_size = input$gbox_osize, add_jitter = as.logical(input$gbox_jitter),
     j_width = input$gbox_jwidth, j_height = input$gbox_jheight, 
     j_fill = input$gbox_jfill, j_col = input$gbox_jcol, 
     j_shape = input$gbox_jshape, j_size = input$gbox_jsize, 
@@ -104,38 +112,38 @@ output$gbox_plot_3 <- renderPlot({
 
 output$gbox_plot_4 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col,
     o_col = input$gbox_ocol, o_fill = input$gbox_ofill, 
     o_shape = input$gbox_oshape, o_alpha = input$gbox_oalpha, 
-    o_size = input$gbox_osize, add_jitter = input$gbox_jitter,  
+    o_size = input$gbox_osize, add_jitter = as.logical(input$gbox_jitter),
     j_width = input$gbox_jwidth, j_height = input$gbox_jheight, 
     j_fill = input$gbox_jfill, j_col = input$gbox_jcol, 
     j_shape = input$gbox_jshape, j_size = input$gbox_jsize, 
     j_alpha = input$gbox_jalpha, yaxlimit = TRUE, 
     y1 = input$gboxy_range_min, y2 = input$gboxy_range_max, 
-    remove_xax = input$gbox_remx, remove_yax = input$gbox_remy
+    remove_xax = as.logical(input$gbox_remx), remove_yax = as.logical(input$gbox_remy)
   )
 })
 
 output$gbox_plot_5 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col,
     o_col = input$gbox_ocol, o_fill = input$gbox_ofill, 
     o_shape = input$gbox_oshape, o_alpha = input$gbox_oalpha, 
-    o_size = input$gbox_osize, add_jitter = input$gbox_jitter,  
+    o_size = input$gbox_osize, add_jitter = as.logical(input$gbox_jitter),
     j_width = input$gbox_jwidth, j_height = input$gbox_jheight, 
     j_fill = input$gbox_jfill, j_col = input$gbox_jcol, 
     j_shape = input$gbox_jshape, j_size = input$gbox_jsize, 
     j_alpha = input$gbox_jalpha, yaxlimit = TRUE, 
     y1 = input$gboxy_range_min, y2 = input$gboxy_range_max, 
-    remove_xax = input$gbox_remx, remove_yax = input$gbox_remy,
-    add_text = input$gbox_text, xloc = input$gbox_text_x_loc, 
+    remove_xax = as.logical(input$gbox_remx), remove_yax = as.logical(input$gbox_remy),
+    add_text = as.logical(input$gbox_text), xloc = input$gbox_text_x_loc,
     yloc = input$gbox_text_y_loc, label = input$gbox_plottext, 
     tex_color = input$gbox_textcolor, tex_size = input$gbox_textsize
   )
@@ -143,20 +151,20 @@ output$gbox_plot_5 <- renderPlot({
 
 output$gbox_plot_6 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col,
     o_col = input$gbox_ocol, o_fill = input$gbox_ofill, 
     o_shape = input$gbox_oshape, o_alpha = input$gbox_oalpha, 
-    o_size = input$gbox_osize, add_jitter = input$gbox_jitter,  
+    o_size = input$gbox_osize, add_jitter = as.logical(input$gbox_jitter),
     j_width = input$gbox_jwidth, j_height = input$gbox_jheight, 
     j_fill = input$gbox_jfill, j_col = input$gbox_jcol, 
     j_shape = input$gbox_jshape, j_size = input$gbox_jsize, 
     j_alpha = input$gbox_jalpha, yaxlimit = TRUE, 
     y1 = input$gboxy_range_min, y2 = input$gboxy_range_max, 
-    remove_xax = input$gbox_remx, remove_yax = input$gbox_remy,
-    add_text = input$gbox_text, xloc = input$gbox_text_x_loc, 
+    remove_xax = as.logical(input$gbox_remx), remove_yax = as.logical(input$gbox_remy),
+    add_text = as.logical(input$gbox_text), xloc = input$gbox_text_x_loc,
     yloc = input$gbox_text_y_loc, label = input$gbox_plottext, 
     tex_color = input$gbox_textcolor, tex_size = input$gbox_textsize,
     title_col = input$gbox_title_col, 
@@ -177,20 +185,20 @@ output$gbox_plot_6 <- renderPlot({
 
 output$gbox_plot_7 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col,
     o_col = input$gbox_ocol, o_fill = input$gbox_ofill, 
     o_shape = input$gbox_oshape, o_alpha = input$gbox_oalpha, 
-    o_size = input$gbox_osize, add_jitter = input$gbox_jitter,  
+    o_size = input$gbox_osize, add_jitter = as.logical(input$gbox_jitter),
     j_width = input$gbox_jwidth, j_height = input$gbox_jheight, 
     j_fill = input$gbox_jfill, j_col = input$gbox_jcol, 
     j_shape = input$gbox_jshape, j_size = input$gbox_jsize, 
     j_alpha = input$gbox_jalpha, yaxlimit = TRUE, 
     y1 = input$gboxy_range_min, y2 = input$gboxy_range_max, 
-    remove_xax = input$gbox_remx, remove_yax = input$gbox_remy,
-    add_text = input$gbox_text, xloc = input$gbox_text_x_loc, 
+    remove_xax = as.logical(input$gbox_remx), remove_yax = as.logical(input$gbox_remy),
+    add_text = as.logical(input$gbox_text), xloc = input$gbox_text_x_loc,
     yloc = input$gbox_text_y_loc, label = input$gbox_plottext, 
     tex_color = input$gbox_textcolor, tex_size = input$gbox_textsize,
     title_col = input$gbox_title_col, 
@@ -211,20 +219,20 @@ output$gbox_plot_7 <- renderPlot({
 
 output$gbox_plot_8 <- renderPlot({
   ggbox1(data = final_split$train, y = input$gbox_select_x, 
-    horizontal = input$gbox_horiz, notch = input$gbox_notch,
+    horizontal = as.logical(input$gbox_horiz), notch = as.logical(input$gbox_notch),
     title = input$gbox_title, sub = input$gbox_subtitle,
     xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
     fill = input$gbox_fill, col = input$gbox_col,
     o_col = input$gbox_ocol, o_fill = input$gbox_ofill, 
     o_shape = input$gbox_oshape, o_alpha = input$gbox_oalpha, 
-    o_size = input$gbox_osize, add_jitter = input$gbox_jitter,  
+    o_size = input$gbox_osize, add_jitter = as.logical(input$gbox_jitter),
     j_width = input$gbox_jwidth, j_height = input$gbox_jheight, 
     j_fill = input$gbox_jfill, j_col = input$gbox_jcol, 
     j_shape = input$gbox_jshape, j_size = input$gbox_jsize, 
     j_alpha = input$gbox_jalpha, yaxlimit = TRUE, 
     y1 = input$gboxy_range_min, y2 = input$gboxy_range_max, 
-    remove_xax = input$gbox_remx, remove_yax = input$gbox_remy,
-    add_text = input$gbox_text, xloc = input$gbox_text_x_loc, 
+    remove_xax = as.logical(input$gbox_remx), remove_yax = as.logical(input$gbox_remy),
+    add_text = as.logical(input$gbox_text), xloc = input$gbox_text_x_loc,
     yloc = input$gbox_text_y_loc, label = input$gbox_plottext, 
     tex_color = input$gbox_textcolor, tex_size = input$gbox_textsize,
     title_col = input$gbox_title_col, 

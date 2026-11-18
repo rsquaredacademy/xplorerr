@@ -126,19 +126,21 @@ gselectedline <- reactive({
   out
 })
 
-ylinemax <- reactive({
-  # all requested Y series, including one that is also selected as X
-  out <- final_split$train[, input$gline_y, drop = FALSE] %>%
-    unlist() %>%
-    stats::na.omit() %>%
-    max
+yline_values <- reactive({
+  req(input$gline_y)
+  out <- unlist(final_split$train[, input$gline_y, drop = FALSE], use.names = FALSE)
+  out <- out[is.finite(out)]
+  shiny::validate(need(length(out) > 0, "The selected Y series have no non-missing values."))
   out
 })
+
+ylinemin <- reactive(min(yline_values()))
+ylinemax <- reactive(max(yline_values()))
 
 output$ui_glineyrange_min <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gliney_range_min', 'Y Axis Min', value = 0, min = 0)
+  numericInput('gliney_range_min', 'Y Axis Min', value = ylinemin())
 })
 
 output$ui_glineyrange_max <- renderUI({
@@ -182,7 +184,7 @@ output$gline_plot_3 <- renderPlot({
     title = input$gline_title, sub = input$gline_subtitle,
     xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy)
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy))
 })
 
 
@@ -192,8 +194,8 @@ output$gline_plot_4 <- renderPlot({
     title = input$gline_title, sub = input$gline_subtitle,
     xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize)
 })
@@ -204,8 +206,8 @@ output$gline_plot_5 <- renderPlot({
     title = input$gline_title, sub = input$gline_subtitle,
     xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize,
     title_col = input$gline_title_col, 
@@ -230,8 +232,8 @@ output$gline_plot_6 <- renderPlot({
     title = input$gline_title, sub = input$gline_subtitle,
     xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize,
     title_col = input$gline_title_col, 
@@ -255,8 +257,8 @@ output$gline_plot_7 <- renderPlot({
     title = input$gline_title, sub = input$gline_subtitle,
     xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize,
     title_col = input$gline_title_col, 

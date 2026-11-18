@@ -117,6 +117,8 @@ app_visualizer()
 
 ## Resources
 
+Formula boxes accept R formulas, which are evaluated in your R session.
+
 - [Rsquared Academy courses](https://www.rsquaredacademy.com/courses/)
 
 <div data-rsa-signup data-site="xplorerr.rsquaredacademy.com" data-privacy-url="https://www.rsquaredacademy.com/privacy-policy.html"></div>

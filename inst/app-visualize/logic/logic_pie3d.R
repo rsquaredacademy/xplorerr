@@ -172,7 +172,7 @@ source("helper/pie3d-plot.R")
             png(file)
 
             plot <-  bar_plotb(
-                counts(), input$ubar_horiz,
+                counts(), as.logical(input$ubar_horiz),
                 input$ubar_beside, input$ubar_barspace, input$ubar_title,
                 input$ubar_subtitle, input$ubar_xlabel, input$ubar_ylabel,
                 input$ubar_coltitle, input$ubar_colsub, input$ubar_colaxis,

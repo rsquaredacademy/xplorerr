@@ -2,7 +2,7 @@ d_cprp_mod <- eventReactive(input$submit_cprp_plot, {
   if(input$cprp_use_prev) {
     ols_plot_comp_plus_resid(all_use_n())
   } else {
-    k <- lm(input$cprp_fmla, data = final_split$train)
+    k <- lm(stats::as.formula(input$cprp_fmla), data = final_split$train)
     ols_plot_comp_plus_resid(k)
   }
 })
@@ -17,9 +17,11 @@ d_diag_advar <- eventReactive(input$submit_avplot, {
   if (input$advar_use_prev) {
     model <- all_use_n()
   } else {
-    model <- lm(input$avplot_fmla, data = final_split$train)
+    model <- lm(stats::as.formula(input$avplot_fmla), data = final_split$train)
   }
 
+  shiny::validate(need(ncol(model.matrix(model)) - attr(terms(model), "intercept") >= 2L,
+    "The model must have at least two predictors to construct an added variable plot."))
   ols_plot_added_variable(model)
 })
 
@@ -45,7 +47,7 @@ d_resreg_mod <- eventReactive(input$submit_resreg_plot, {
   if(input$resreg_use_prev) {
     k <- all_use_n()
   } else {
-    k <- lm(input$resreg_fmla, data = final_split$train)
+    k <- lm(stats::as.formula(input$resreg_fmla), data = final_split$train)
   }
   # align the supplied data to the rows actually used by the fit (dropped NAs)
   data <- as.data.frame(final_split$train)

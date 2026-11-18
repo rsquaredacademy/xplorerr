@@ -243,7 +243,7 @@ d_rfs_mod <- eventReactive(input$submit_rfsplot, {
   if (input$rfs_use_prev) {
     ols_plot_resid_fit_spread(all_use_n())
   } else {
-    k <- lm(input$rfs_fmla, data = final_split$train)
+    k <- lm(stats::as.formula(input$rfs_fmla), data = final_split$train)
     ols_plot_resid_fit_spread(k)
   }
 })
@@ -252,7 +252,7 @@ d_corr_mod <- eventReactive(input$submit_corr, {
   if(input$corr_use_prev) {
     ols_correlations(all_use_n())
   } else {
-    k <- lm(input$corr_fmla, data = final_split$train)
+    k <- lm(stats::as.formula(input$corr_fmla), data = final_split$train)
     ols_correlations(k)
   }
 })
@@ -261,25 +261,27 @@ d_ovsp_mod <- eventReactive(input$submit_ovsplot, {
   if (input$ovsp_use_prev) {
     ols_plot_obs_fit(all_use_n())
   } else {
-    k <- lm(input$ovsp_fmla, data = final_split$train)
+    k <- lm(stats::as.formula(input$ovsp_fmla), data = final_split$train)
     ols_plot_obs_fit(k)
   }
 })
 
 d_lfit_mod <- eventReactive(input$submit_lfit, {
   if (input$lfit_use_prev) {
-    ols_pure_error_anova(all_use_n())
+    k <- all_use_n()
   } else {
-    k <- lm(input$lfit_fmla, data = final_split$train)
-    ols_pure_error_anova(k)
+    k <- lm(stats::as.formula(input$lfit_fmla), data = final_split$train)
   }
+  shiny::validate(need(ncol(model.matrix(k)) - attr(terms(k), "intercept") == 1L,
+    "The lack-of-fit F test requires a simple linear regression with one predictor."))
+  ols_pure_error_anova(k)
 })
 
 d_dpanel_mod <- eventReactive(input$submit_dpanel, {
   if(input$dpanel_use_prev) {
     ols_plot_diagnostics(all_use_n())
   } else {
-    k <- lm(input$dpanel_fmla, data = final_split$train)
+    k <- lm(stats::as.formula(input$dpanel_fmla), data = final_split$train)
     ols_plot_diagnostics(k)
   }
 })
