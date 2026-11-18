@@ -197,12 +197,12 @@ test_that("N2: OLS regression supports transformed response, polynomial and fact
 })
 
 test_that("N6 NOT A BUG: formula expressions run in the user's R session", {
-  marker <- new.env(parent = emptyenv())
-  marker$evaluated <- FALSE
+  .GlobalEnv$.xplfx4_formula_evaluated <- FALSE
+  on.exit(rm(list = ".xplfx4_formula_evaluated", envir = .GlobalEnv), add = TRUE)
   fx4_run("olsrr", "logic_regress.R", mtcars, {
-    session$setInputs(regress_fmla = "mpg ~ I({marker$evaluated <- TRUE; wt})", submit_regress = 1)
+    session$setInputs(regress_fmla = "mpg ~ I({.GlobalEnv$.xplfx4_formula_evaluated <- TRUE; wt})", submit_regress = 1)
     expect_equal(unname(coef(model())), unname(coef(lm(mpg ~ wt, mtcars))))
-    expect_true(marker$evaluated)
+    expect_true(.GlobalEnv$.xplfx4_formula_evaluated)
   })
 })
 
