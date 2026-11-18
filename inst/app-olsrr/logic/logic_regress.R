@@ -1,14 +1,10 @@
-regress_fmla <- reactiveVal(NULL)
-
-observeEvent(input$submit_regress, {
-  regress_fmla(input$regress_fmla)
-})
-
-# one fitted model per submitted regression; every tab reuses this fit
-model <- eventReactive(regress_fmla(), {
-  req(regress_fmla())
-  data <- final_split$train
-  lm(regress_fmla(), data = data)
+# one fitted model per submitted regression; every tab reuses this fit.
+# bind to Submit, not to the formula value: an unsubmitted formula edit must
+# be ignored, but Submit must refit even when the formula text is unchanged
+# (for example after changing the training partition).
+model <- eventReactive(input$submit_regress, {
+  req(input$regress_fmla)
+  lm(input$regress_fmla, data = final_split$train)
 })
 
 d_regress <- reactive({
