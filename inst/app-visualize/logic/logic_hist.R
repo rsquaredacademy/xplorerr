@@ -242,7 +242,8 @@ source("helper/freq-cont.R")
     })
 
     ymax <- reactive({
-        hist_ylim(h()$data, binner(), input$hist_frequency)
+        hist_ylim(h()$data, binner(), input$hist_frequency,
+          right = input$hist_interval)
     })
 
     # histogram

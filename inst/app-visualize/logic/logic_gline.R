@@ -127,10 +127,11 @@ gselectedline <- reactive({
 })
 
 ylinemax <- reactive({
-  out <- gselectedline() %>%
-    select(-1) %>%
+  # all requested Y series, including one that is also selected as X
+  out <- final_split$train[, input$gline_y, drop = FALSE] %>%
     unlist() %>%
-    max 
+    stats::na.omit() %>%
+    max
   out
 })
 
@@ -150,8 +151,8 @@ output$ui_glineyrange_max <- renderUI({
 output$gline_plot_1 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel)
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel)
 })
 
 
@@ -178,8 +179,8 @@ output$gline_plot_1 <- renderPlot({
 output$gline_plot_3 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
     remove_xax = input$gline_remx, remove_yax = input$gline_remy)
 })
@@ -188,8 +189,8 @@ output$gline_plot_3 <- renderPlot({
 output$gline_plot_4 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
     remove_xax = input$gline_remx, remove_yax = input$gline_remy,
     add_text = input$gline_text, xloc = input$gline_text_x_loc, 
@@ -200,8 +201,8 @@ output$gline_plot_4 <- renderPlot({
 output$gline_plot_5 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
     remove_xax = input$gline_remx, remove_yax = input$gline_remy,
     add_text = input$gline_text, xloc = input$gline_text_x_loc, 
@@ -226,8 +227,8 @@ output$gline_plot_5 <- renderPlot({
 output$gline_plot_6 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
     remove_xax = input$gline_remx, remove_yax = input$gline_remy,
     add_text = input$gline_text, xloc = input$gline_text_x_loc, 
@@ -251,8 +252,8 @@ output$gline_plot_6 <- renderPlot({
 output$gline_plot_7 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
     remove_xax = input$gline_remx, remove_yax = input$gline_remy,
     add_text = input$gline_text, xloc = input$gline_text_x_loc, 

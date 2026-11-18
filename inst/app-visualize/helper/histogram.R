@@ -1,8 +1,9 @@
-# y axis limit: the tallest bar plus a little headroom, for the breaks that
-# are actually drawn
-hist_ylim <- function(x, breaks = "sturges", probability = FALSE) {
+# y axis limit: the tallest bar plus a little headroom, for the breaks and
+# the left/right interval convention actually used to draw the histogram
+hist_ylim <- function(x, breaks = "sturges", probability = FALSE, right = TRUE) {
 
-	hh <- hist(x, breaks = breaks, plot = FALSE)
+	if (is.null(right) || !length(right)) right <- TRUE
+	hh <- hist(x, breaks = breaks, plot = FALSE, right = isTRUE(right))
 	max(if (probability) hh$density else hh$counts) * 1.05
 
 }
