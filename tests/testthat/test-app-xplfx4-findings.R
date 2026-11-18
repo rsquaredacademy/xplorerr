@@ -349,7 +349,7 @@ test_that("F3 E1: ANOVA removes missing pairs before checking response and group
   })
 })
 
-test_that("F4: RFM transaction and Customer II validate missing dates and recover", {
+test_that("F4: RFM transaction and Customer II validate missing or unsupported dates and recover", {
   for (method in c("transaction", "customer2")) {
     d <- if (method == "transaction") rfm::rfm_data_orders[1:30, ] else rfm::rfm_data_customer[1:30, ]
     fx4_run("rfm", "logic_rfm_score.R", d, {
@@ -377,8 +377,18 @@ test_that("F4: RFM transaction and Customer II validate missing dates and recove
       expect_identical(fx4_message(output[[result]]), message)
       expect_identical(fx4_message(output$plot_heatmap), message)
       expect_null(rfm_final_score$a)
+      tick <- 1
+      for (invalid_dates in list(as.character(d[[date_col]]), as.POSIXct(d[[date_col]], tz = "UTC"))) {
+        bad <- d
+        bad[[date_col]] <- invalid_dates
+        final_sel$a <- bad
+        tick <- tick + 1
+        do.call(session$setInputs, setNames(list(tick), submit))
+        expect_identical(fx4_message(output[[result]]), message)
+        expect_null(rfm_final_score$a)
+      }
       final_sel$a <- d
-      do.call(session$setInputs, setNames(list(2), submit))
+      do.call(session$setInputs, setNames(list(4), submit))
       expect_equal(sum(rfm_final_score$a$rfm$amount), sum(d$revenue))
     })
   }

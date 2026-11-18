@@ -27,7 +27,9 @@ xpl_rfm_check_analysis_date <- function(x) {
 
 xpl_rfm_check_dates <- function(data, col) {
   x <- data[[col]]
-  shiny::validate(need((inherits(x, "Date") || inherits(x, "POSIXt")) &&
+  # The engine subtracts these from a Date analysis date; POSIXct mixes
+  # epoch seconds with days and can silently produce incorrect recencies.
+  shiny::validate(need(inherits(x, "Date") &&
     all(is.finite(as.numeric(x))),
     "The selected date column must contain dates without missing values."))
 }
