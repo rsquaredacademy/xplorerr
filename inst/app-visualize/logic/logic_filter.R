@@ -23,7 +23,13 @@ xpl_coerce_filter_value <- function(value, x) {
 xpl_filter_rows <- function(data, col, op, value) {
   x <- data[[col]]
   v <- xpl_coerce_filter_value(value, x)
-  keep <- match.fun(op)(x, v)
+  # only the comparison operators offered in the UI; the value comes from the
+  # browser, so never look up an arbitrary function name
+  ops <- list("<" = `<`, ">" = `>`, "<=" = `<=`, ">=" = `>=`, "==" = `==`)
+  if (!is.character(op) || length(op) != 1L || !op %in% names(ops)) {
+    return(data)
+  }
+  keep <- ops[[op]](x, v)
   keep[is.na(keep)] <- FALSE
   data[keep, , drop = FALSE]
 }
