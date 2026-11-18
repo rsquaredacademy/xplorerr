@@ -29,9 +29,23 @@ observeEvent(input$submit_part_train_per, {
 
 # selected data
 d_group_summary <- eventReactive(input$submit_gsummary, {
-    # validate(need(input$var_group != '', 'Please select a grouping and summary variable.'))
-    data <- final_split$train[, c(input$var_group,
-                        input$var_grp_summary)]
+    data <- final_split$train
+    group <- input$var_group
+    summary <- input$var_grp_summary
+    shiny::validate(
+      need(!is.null(group) && nzchar(group) &&
+        !is.null(summary) && nzchar(summary),
+        "Select a grouping variable and numeric summary variable."),
+      need(all(c(group, summary) %in% names(data)),
+        "Select a grouping variable and numeric summary variable."),
+      need(group != summary,
+        "Select different grouping and summary variables."),
+      need(is.factor(data[[group]]) || is.character(data[[group]]),
+        "The grouping variable must be categorical."),
+      need(is.numeric(data[[summary]]),
+        "The summary variable must be numeric.")
+    )
+    data[, c(group, summary), drop = FALSE]
 })
 
 
