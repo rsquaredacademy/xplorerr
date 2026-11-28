@@ -1,0 +1,13 @@
+test,before_failed,before_error,after_failed,after_error,after_passed,regression_proved
+X1: every histogram output scales to its own drawn bars,148,FALSE,0,FALSE,816,True
+X2: six logistic validation tabs y ~ log(age) + duration previous FALSE test FALSE,0,TRUE,0,FALSE,17,True
+X2: six logistic validation tabs y ~ log(age) + duration previous FALSE test TRUE,0,TRUE,0,FALSE,17,True
+X2: six logistic validation tabs y ~ log(age) + duration previous TRUE test FALSE,0,TRUE,0,FALSE,19,True
+X2: six logistic validation tabs y ~ log(age) + duration previous TRUE test TRUE,0,TRUE,0,FALSE,18,True
+X2: six logistic validation tabs y ~ age + factor(housing) previous FALSE test FALSE,0,TRUE,0,FALSE,17,True
+X2: six logistic validation tabs y ~ age + factor(housing) previous FALSE test TRUE,0,TRUE,0,FALSE,17,True
+X2: six logistic validation tabs y ~ age + factor(housing) previous TRUE test FALSE,0,TRUE,0,FALSE,19,True
+X2: six logistic validation tabs y ~ age + factor(housing) previous TRUE test TRUE,0,TRUE,0,FALSE,18,True
+X3: residual vs regressor uses retained rows after data edits,1,TRUE,0,FALSE,10,True
+Fresh F2: zero custom bar widths use the default width and correct counts,0,TRUE,0,FALSE,6,True
+R1: supported BP function terms match olsrr and unsupported combinations validate,4,FALSE,0,FALSE,10,True

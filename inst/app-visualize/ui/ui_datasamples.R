@@ -16,15 +16,6 @@ tabPanel('Sample Data', value = 'tab_use_sample',
 
 			column(4, align = 'center',
 				actionButton(
-					inputId = 'german_data',
-					label = 'German Credit',
-					width = '200px',
-					onclick ="window.open('https://archive.ics.uci.edu/ml/datasets/Statlog+(German+Credit+Data)', 'newwindow', 'width=800,height=600')"
-				)
-			),
-
-			column(4, align = 'center',
-				actionButton(
 					inputId = 'iris_data',
 					label = 'Iris',
 					width = '200px',

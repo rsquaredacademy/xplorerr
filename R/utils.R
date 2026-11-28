@@ -1,24 +1,28 @@
-#' @importFrom utils packageVersion menu install.packages
+# check that the packages an app needs are installed; never installs anything
 check_suggests <- function(pkg) {
 
-  pkg_flag <- tryCatch(utils::packageVersion(pkg), error = function(e) NA)
+  installed <- vapply(pkg, requireNamespace, logical(1), quietly = TRUE)
 
-  if (is.na(pkg_flag)) {
-
-    msg <- message(paste0(pkg, ' must be installed for this functionality.'))
-
-    if (interactive()) {
-      message(msg, "\nWould you like to install it?")
-      if (utils::menu(c("Yes", "No")) == 1) {
-        utils::install.packages(pkg)
-      } else {
-        stop(paste0(pkg, ' must be installed for this functionality.'), call. = FALSE)
-      }
-    } else {
-      stop(paste0(pkg, ' must be installed for this functionality.'), call. = FALSE)
-    }
+  if (any(!installed)) {
+    stop("The following packages must be installed for this functionality: ",
+         paste(pkg[!installed], collapse = ", "),
+         call. = FALSE)
   }
+
+  invisible(TRUE)
 
 }
 
+# locate and run a bundled app, with a clear error if the install is broken
+run_xplorerr_app <- function(app) {
 
+  dir <- system.file(app, package = "xplorerr")
+
+  if (!nzchar(dir)) {
+    stop("Could not find the ", app, " app. Reinstall xplorerr.",
+         call. = FALSE)
+  }
+
+  shiny::runApp(appDir = dir)
+
+}

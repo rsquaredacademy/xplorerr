@@ -10,7 +10,7 @@ source("helper/scatter-plot.R")
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'scatter_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -32,7 +32,7 @@ source("helper/scatter-plot.R")
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'scatter_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -102,7 +102,7 @@ source("helper/scatter-plot.R")
       input$scatter_subtitle, input$scatter_xlabel, input$scatter_ylabel,
       input$scatter_colors, input$scatter_fill, input$scatter_shape, 
       input$x_range_min, input$x_range_max, input$y_range_min, input$y_range_max,
-      input$scatter_size1, fitline = input$fitline_y, col_abline = input$col_fitline,
+      input$scatter_size1, fitline = as.logical(input$fitline_y), col_abline = input$col_fitline,
       lty_abline = input$lty_fitline, lwd_abline = input$lwd_fitline)
     })
 
@@ -117,7 +117,7 @@ source("helper/scatter-plot.R")
             input$scatter_collabel, input$scatter_fontmain, input$scatter_fontsub,
             input$scatter_fontaxis, input$scatter_fontlab, input$scatter_cexmain,
             input$scatter_cexsub, input$scatter_cexaxis, input$scatter_cexlab,
-            fitline = input$fitline_y, col_abline = input$col_fitline,
+            fitline = as.logical(input$fitline_y), col_abline = input$col_fitline,
             lty_abline = input$lty_fitline, lwd_abline = input$lwd_fitline
         )
     })
@@ -137,7 +137,7 @@ source("helper/scatter-plot.R")
             input$scatter_textcolor, input$scatter_textfont, input$scatter_textsize,
             input$scatter_mtextplot, input$scatter_mtext_side, input$scatter_mtext_line,
             input$scatter_mtextadj, input$scatter_mtextcolor, input$scatter_mtextfont,
-            input$scatter_mtextsize, input$fitline_y, input$col_fitline, input$lty_fitline,
+            input$scatter_mtextsize, as.logical(input$fitline_y), input$col_fitline, input$lty_fitline,
             input$lwd_fitline
         )
     })
@@ -157,7 +157,7 @@ source("helper/scatter-plot.R")
             input$scatter_textcolor, input$scatter_textfont, input$scatter_textsize,
             input$scatter_mtextplot, input$scatter_mtext_side, input$scatter_mtext_line,
             input$scatter_mtextadj, input$scatter_mtextcolor, input$scatter_mtextfont,
-            input$scatter_mtextsize, input$fitline_y, input$col_fitline, input$lty_fitline,
+            input$scatter_mtextsize, as.logical(input$fitline_y), input$col_fitline, input$lty_fitline,
             input$lwd_fitline
         )
     })

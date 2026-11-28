@@ -25,7 +25,7 @@ observeEvent(input$finalok, {
     }
     colnames(num_data) <- j
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'linely_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'linely_select_y',
@@ -73,7 +73,7 @@ observeEvent(input$submit_part_train_per, {
     }
     colnames(num_data) <- j
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'linely_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'linely_select_y',
@@ -107,5 +107,5 @@ output$linely_plot_1 <- plotly::renderPlotly({
 
 output$hiline_plot_1 <- highcharter::renderHighchart({
   highline(data = final_split$train, x = input$hiline_select_x, 
-    columns = input$hiline_select_y, add_labels = input$hiline_labels)
+    columns = input$hiline_select_y, add_labels = as.logical(input$hiline_labels))
 })

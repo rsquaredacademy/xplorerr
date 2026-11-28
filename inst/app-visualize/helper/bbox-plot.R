@@ -8,9 +8,9 @@ box_plotb <- function(x, y, color = 'blue', borders = 'black', title = NA, subs 
 	text_size = NA, m_text = NA, m_side = 3, m_line = 0.5, m_adj = 0.5,
 	m_col = "black", m_font = 1, m_cex = 1, ab_col = "black") {
 
-	x <- as.factor(x)
+	x <- droplevels(as.factor(x))
 
-	boxplot(y ~ x, col = color, border = borders, main = title, sub = subs, xlab = xlabel, ylab = ylabel,
+	result <- boxplot(y ~ x, col = color, border = borders, main = title, sub = subs, xlab = xlabel, ylab = ylabel,
 	horizontal = horiz, notch = notches, range = ranges, outline = outlines, names = labels,
 	varwidth = varwidths, col.main = colmain, col.sub = colsub,
   	col.axis = colaxis, col.lab = collab, font.main = fontmain,
@@ -26,6 +26,8 @@ box_plotb <- function(x, y, color = 'blue', borders = 'black', title = NA, subs 
 	# add text on the mar-gins of the plot
    	mtext(m_text, side = m_side, line = m_line, adj = m_adj,
   		col = m_col, font = m_font, cex = m_cex)
+
+  invisible(result)
 
 }
 

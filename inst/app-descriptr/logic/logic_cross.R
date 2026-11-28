@@ -1,52 +1,23 @@
+xpl_update_cross <- function(data) {
+    f_data <- xpl_factor_data(data)
+    if (ncol(f_data) < 1) {
+        updateSelectInput(session, 'var1_cross',
+          choices = '', selected = '')
+        updateSelectInput(session, 'var2_cross',
+          choices = '', selected = '')
+    } else {
+        updateSelectInput(session, 'var1_cross', choices = names(f_data))
+        updateSelectInput(session, 'var2_cross', choices = names(f_data))
+    }
+}
+
 observeEvent(input$finalok, {
-
-    num_data <- final_split$train[, sapply(final_split$train, is.factor)]
-    # validate(need(!is.null(dim(num_data)), 'Please select two factor variables.'))
-    if (is.null(dim(num_data))) {
-            k <- final_split$train %>% map(is.factor) %>% unlist()
-            j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
-            colnames(numdata) <- j
-            updateSelectInput(session, 'var1_cross',
-              choices = names(numdata), selected = names(numdata))
-            updateSelectInput(session, 'var2_cross',
-              choices = names(numdata), selected = names(numdata))
-        } else if (ncol(num_data) < 1) {
-             updateSelectInput(session, 'var1_cross',
-              choices = '', selected = '')
-             updateSelectInput(session, 'var2_cross',
-              choices = '', selected = '')
-        } else {
-             updateSelectInput(session, 'var1_cross', choices = names(num_data))
-             updateSelectInput(session, 'var2_cross', choices = names(num_data))
-        }
-
+    xpl_update_cross(final_split$train)
 })
 
-# observeEvent(input$finalok, {
-
-#     num_data <- final_split$train[, sapply(final_split$train, is.factor)]
-#     # validate(need(!is.null(dim(num_data)), 'Please select two factor variables.'))
-#     if (is.null(dim(num_data))) {
-#             k <- final_split$train %>% map(is.factor) %>% unlist()
-#             j <- names(which(k == TRUE))
-#             numdata <- tibble::as_data_frame(num_data)
-#             colnames(numdata) <- j
-#             updateSelectInput(session, 'var1_cross',
-#               choices = names(numdata), selected = names(numdata))
-#             updateSelectInput(session, 'var2_cross',
-#               choices = names(numdata), selected = names(numdata))
-#         } else if (ncol(num_data) < 1) {
-#              updateSelectInput(session, 'var1_cross',
-#               choices = '', selected = '')
-#              updateSelectInput(session, 'var2_cross',
-#               choices = '', selected = '')
-#         } else {
-#              updateSelectInput(session, 'var1_cross', choices = names(num_data))
-#              updateSelectInput(session, 'var2_cross', choices = names(num_data))
-#         }
-
-# })
+observeEvent(input$submit_part_train_per, {
+    xpl_update_cross(final_split$train)
+})
 
 # selected data
 d_cross <- eventReactive(input$submit_cross, {
@@ -109,6 +80,3 @@ output$cross_bar_grouped <- renderPlot({
 output$cross_bar_proportional <- renderPlot({
   plot(cross_out(), proportional = TRUE)
 })
-
-
-

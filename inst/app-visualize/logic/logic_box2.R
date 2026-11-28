@@ -15,7 +15,7 @@ source("helper/bbox-plot.R")
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "bbox_select_x",
             choices = names(fdata))
@@ -25,7 +25,7 @@ source("helper/bbox-plot.R")
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'bbox_select_y',
               choices = names(numdata), selected = names(numdata))
@@ -44,7 +44,7 @@ source("helper/bbox-plot.R")
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "bbox_select_x",
             choices = names(fdata))
@@ -54,7 +54,7 @@ source("helper/bbox-plot.R")
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'bbox_select_y',
               choices = names(numdata), selected = names(numdata))
@@ -66,61 +66,30 @@ source("helper/bbox-plot.R")
         }
     })
 
-    f_split <- reactiveValues(num_data = NULL)
-
-    num_data1 <- eventReactive(input$button_split_no, {
-      numdata <- final_split$train[, sapply(final_split$train, is.factor)]
-      if (is.factor(numdata)) {
-        out <- 1
-      } else {
-        out <- ncol(numdata)  
-      }
-      out
-    })
-
-    num_data2 <- eventReactive(input$submit_part_train_per, {
-      numdata <- final_split$train[, sapply(final_split$train, is.factor)]
-      if (is.factor(numdata)) {
-        out <- 1
-      } else {
-        out <- ncol(numdata)  
-      }
-      out
-    })  
-
-    observeEvent(input$button_split_no, {
-      f_split$num_data <- num_data1()
-    })
-
-    observeEvent(input$submit_part_train_per, {
-      f_split$num_data <- num_data2()
-    })
-
-    # selected data
+    # selected data: read the current training data when Generate is pressed.
+    # The old code depended on f_split$num_data, which only the partition
+    # controls filled, so this visualizer's Generate button always failed.
     bbox_x <- eventReactive(input$box2_create, {
-        # req(input$bbox_select_x)
-        if (f_split$num_data > 0) {
-          box_data <- final_split$train[, input$bbox_select_x]          
-        } else {
-          box_data <- NULL
-        }
-        box_data
+        req(input$bbox_select_x, input$bbox_select_x %in% names(final_split$train))
+        final_split$train[[input$bbox_select_x]]
     })
 
     bbox_y <- eventReactive(input$box2_create, {
-      # req(input$bbox_select_y)
-      box_data <- final_split$train[, input$bbox_select_y]
+        req(input$bbox_select_y, input$bbox_select_y %in% names(final_split$train))
+        final_split$train[[input$bbox_select_y]]
     })
 
     n_labels <- eventReactive(input$box2_create, {
-        if (!is.null(bbox_x())) {
-          k <- nlevels(bbox_x())    
+        x <- bbox_x()
+        if (is.null(x)) return(0)
+        if (is.factor(x)) {
+          nlevels(droplevels(x))
+        } else {
+          length(unique(stats::na.omit(x)))
         }
-        k
     })
 
     observeEvent(input$box2_create, {
-        # req(input$bbox_select_x)
         if (!is.null(bbox_x())) {
           updateNumericInput(session, 'nbox2label', value = n_labels())    
         }

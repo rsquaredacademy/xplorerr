@@ -49,6 +49,7 @@ tabPanel('Fit Diagnostics', value = 'tab_diag_fit',
     
     fluidRow(
         br(),
+        column(12, align = 'center', helpText('The delta deviance (DIFDEV) plot is available with blorr 0.3.3.')),
         column(12, align = 'center', plotOutput('fit_out', height = '1000px'))
     )
 

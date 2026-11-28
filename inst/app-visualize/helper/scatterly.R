@@ -45,8 +45,8 @@ scatterly <- function(data, x, y, name = NA, text = NA,
                       annotate_family = 'sans-serif',
                       annotate_size = 14, annotate_col = 'red') {
   
-  x <- data %>% select_(x) %>% unlist() 
-  y <- data %>% select_(y) %>% unlist()
+  x <- data %>% dplyr::select(dplyr::all_of(x)) %>% unlist() 
+  y <- data %>% dplyr::select(dplyr::all_of(y)) %>% unlist()
   
   # style axes title and tickfont
   f1 <- list(
@@ -198,9 +198,17 @@ scatterly <- function(data, x, y, name = NA, text = NA,
   
   if(fit_line) {
     
+    # fit on the same complete x/y rows as the marked points; otherwise the
+    # fitted line is longer than the marker trace when either column has NA
+    fit_data <- data.frame(x = x, y = y)
+    fit_data <- fit_data[is.finite(fit_data$x) & is.finite(fit_data$y), , drop = FALSE]
+    shiny::validate(shiny::need(nrow(fit_data) >= 2L && length(unique(fit_data$x)) >= 2L,
+      "A fitted line needs at least two complete pairs with distinct X values."))
+    fit <- stats::lm(y ~ x, data = fit_data)
+
     p <- p %>%
-      add_trace(x = x,
-                y = ~fitted(lm(y ~ x)),
+      add_trace(x = fit_data$x,
+                y = stats::fitted(fit),
                 mode = 'markers+lines',
                 line = list(
                   color = line_col,

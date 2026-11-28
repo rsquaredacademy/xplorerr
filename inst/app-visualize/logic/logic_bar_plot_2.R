@@ -8,7 +8,7 @@ observeEvent(input$finalok, {
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'barly2_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -38,7 +38,7 @@ observeEvent(input$submit_part_train_per, {
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'barly2_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -63,13 +63,19 @@ observeEvent(input$submit_part_train_per, {
 
 
 output$barly2_plot_1 <- plotly::renderPlotly({
+  shiny::validate(shiny::need(
+    input$barly2_select_x != input$barly2_select_y,
+    'Choose two different variables.'))
   barly2(data = final_split$train, x = input$barly2_select_x, 
     y = input$barly2_select_y, title = input$barly2_title, 
     x_title = input$barly2_xlabel, y_title = input$barly2_ylabel)
 })
 
 output$hibar2_plot_1 <- highcharter::renderHighchart({
+  shiny::validate(shiny::need(
+    input$hibar2_select_x != input$hibar2_select_y,
+    'Choose two different variables.'))
   bibar(data = final_split$train, x = input$hibar2_select_x, 
-    y = input$hibar2_select_y, horizontal = input$hibar2_horiz,
-    stacked = input$hibar2_stack)
+    y = input$hibar2_select_y, horizontal = as.logical(input$hibar2_horiz),
+    stacked = as.logical(input$hibar2_stack))
 })

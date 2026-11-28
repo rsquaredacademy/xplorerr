@@ -5,7 +5,7 @@ library(magrittr)
 highbar <- function(data, column, title = '', name = '', horizontal = FALSE) {
   
   da <- data %>%
-    select_(column) %>%
+    dplyr::select(dplyr::all_of(column)) %>%
     pull(1) %>%
     as.factor()
   

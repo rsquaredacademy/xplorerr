@@ -298,28 +298,6 @@ pol_t <- function(l1, l2, df, col) {
 }
 
 
-paired_data <- function(x, y) {
-  d <- tibble(x = x, y = y) %>%
-    mutate(z = x - y) %>%
-    gather()
-  return(d)
-}
-
-
-paired_stats <- function(data, key, value) {
-  d <- data %>%
-    group_by_(key) %>%
-    select_(value, key) %>%
-    summarise_each(funs(length, mean, sd)) %>%
-    as_data_frame() %>%
-    mutate(
-        se = sd / sqrt(length)
-    ) %>%
-    select(-(key:length)) %>%
-    round(2)
-  return(d)
-}
-
 samp_err <- function(sigma, n) {
   sigma / (n ^ 0.5)
 }

@@ -49,7 +49,7 @@ output$ui_partition <- renderUI({
 
 final_split <- reactiveValues(train = NULL, test = NULL)
 
-trainpart <- eventReactive(input$button_split_yes, {
+trainpart <- eventReactive(input$submit_part_train_per, {
 
 	out <- createDataPartition(
 	  y = final_sample$d[[1]],
@@ -62,12 +62,14 @@ trainpart <- eventReactive(input$button_split_yes, {
 })
 
 observeEvent(input$submit_part_train_per, {
-	final_split$train <- final_sample$d[trainpart(), ]
-	final_split$test <- final_sample$d[-trainpart(), ]
+	train <- trainpart()
+	final_split$train <- final_sample$d[train, ]
+	final_split$test <- final_sample$d[-train, ]
 })
 
 observeEvent(input$button_split_no, {
-	final_split$train <- final_sample$d	
+	final_split$train <- final_sample$d
+	final_split$test <- NULL
 })
 
 output$downloadTrain <- downloadHandler(

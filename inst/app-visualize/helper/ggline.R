@@ -50,17 +50,18 @@ ggline <- function(data, x, columns, cols = 'black', theme = "Default",
 
   for (i in n) {
     p <- p +
-      geom_line(aes(x = x, y = column[[i]]),
-                           color = cols[[i]], alpha = alphas[[i]],
-                           linetype = ltypes[[i]], linewidth = sizes[[i]])
+      geom_line(data = column,
+                aes(x = x, y = .data[[nam[[i]]]]),
+                color = cols[[i]], alpha = alphas[[i]],
+                linetype = ltypes[[i]], linewidth = sizes[[i]])
   }
   
   if (yaxlimit) {
-    p <- p + ylim(y1, y2)
+    p <- p + coord_cartesian(ylim = c(y1, y2))
     p
   }
   
-  p <- p + ggtitle(title) + xlab(xlab) + ylab(ylab) +
+  p <- p + ggtitle(title, subtitle = sub) + xlab(xlab) + ylab(ylab) +
     theme(
       plot.title = element_text(color = title_col, family = title_fam,
                                 face = title_face, size = title_size, hjust = title_hjust,

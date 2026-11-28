@@ -5,7 +5,7 @@ observeEvent(input$finalok, {
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'ghist_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -23,7 +23,7 @@ observeEvent(input$submit_part_train_per, {
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'ghist_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -51,7 +51,7 @@ output$ghist_plot_2 <- renderPlot({
     title = input$ghist_title, sub = input$ghist_subtitle,
     xlab = input$ghist_xlabel, ylab = input$ghist_ylabel,
     fill = input$ghist_fill, col = input$ghist_col,
-    remove_xax = input$ghist_remx, remove_yax = input$ghist_remy)
+    remove_xax = as.logical(input$ghist_remx), remove_yax = as.logical(input$ghist_remy))
 })
 
 output$ghist_plot_3 <- renderPlot({
@@ -60,8 +60,8 @@ output$ghist_plot_3 <- renderPlot({
     title = input$ghist_title, sub = input$ghist_subtitle,
     xlab = input$ghist_xlabel, ylab = input$ghist_ylabel,
     fill = input$ghist_fill, col = input$ghist_col,
-    remove_xax = input$ghist_remx, remove_yax = input$ghist_remy,
-    add_text = input$ghist_text, xloc = input$ghist_text_x_loc, 
+    remove_xax = as.logical(input$ghist_remx), remove_yax = as.logical(input$ghist_remy),
+    add_text = as.logical(input$ghist_text), xloc = input$ghist_text_x_loc,
     yloc = input$ghist_text_y_loc, label = input$ghist_plottext, 
     tex_color = input$ghist_textcolor, tex_size = input$ghist_textsize)
 })
@@ -72,8 +72,8 @@ output$ghist_plot_4 <- renderPlot({
     title = input$ghist_title, sub = input$ghist_subtitle,
     xlab = input$ghist_xlabel, ylab = input$ghist_ylabel,
     fill = input$ghist_fill, col = input$ghist_col,
-    remove_xax = input$ghist_remx, remove_yax = input$ghist_remy,
-    add_text = input$ghist_text, xloc = input$ghist_text_x_loc, 
+    remove_xax = as.logical(input$ghist_remx), remove_yax = as.logical(input$ghist_remy),
+    add_text = as.logical(input$ghist_text), xloc = input$ghist_text_x_loc,
     yloc = input$ghist_text_y_loc, label = input$ghist_plottext, 
     tex_color = input$ghist_textcolor, tex_size = input$ghist_textsize,
     title_col = input$ghist_title_col, 
@@ -97,8 +97,8 @@ output$ghist_plot_5 <- renderPlot({
     title = input$ghist_title, sub = input$ghist_subtitle,
     xlab = input$ghist_xlabel, ylab = input$ghist_ylabel,
     fill = input$ghist_fill, col = input$ghist_col,
-    remove_xax = input$ghist_remx, remove_yax = input$ghist_remy,
-    add_text = input$ghist_text, xloc = input$ghist_text_x_loc, 
+    remove_xax = as.logical(input$ghist_remx), remove_yax = as.logical(input$ghist_remy),
+    add_text = as.logical(input$ghist_text), xloc = input$ghist_text_x_loc,
     yloc = input$ghist_text_y_loc, label = input$ghist_plottext, 
     tex_color = input$ghist_textcolor, tex_size = input$ghist_textsize,
     title_col = input$ghist_title_col, 
@@ -122,8 +122,8 @@ output$ghist_plot_6 <- renderPlot({
     title = input$ghist_title, sub = input$ghist_subtitle,
     xlab = input$ghist_xlabel, ylab = input$ghist_ylabel,
     fill = input$ghist_fill, col = input$ghist_col,
-    remove_xax = input$ghist_remx, remove_yax = input$ghist_remy,
-    add_text = input$ghist_text, xloc = input$ghist_text_x_loc, 
+    remove_xax = as.logical(input$ghist_remx), remove_yax = as.logical(input$ghist_remy),
+    add_text = as.logical(input$ghist_text), xloc = input$ghist_text_x_loc,
     yloc = input$ghist_text_y_loc, label = input$ghist_plottext, 
     tex_color = input$ghist_textcolor, tex_size = input$ghist_textsize,
     title_col = input$ghist_title_col, 

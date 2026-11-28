@@ -7,7 +7,7 @@ observeEvent(input$finalok, {
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'scatly_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -41,7 +41,7 @@ observeEvent(input$submit_part_train_per, {
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'scatly_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -75,7 +75,7 @@ output$scatly_plot_1 <- plotly::renderPlotly({
     x_title = input$scatly_xlabel, y_title = input$scatly_ylabel,
     text = input$scatly_text, color = input$scatly_color, opacity = input$scatly_opacity, 
     symbol = input$scatly_symbol, size = input$scatly_size, 
-    fit_line = input$scatly_fit, line_col = input$scatly_lcol,
+    fit_line = as.logical(input$scatly_fit), line_col = input$scatly_lcol,
     line_type = input$scatly_ltype, line_width = input$scatly_lsize)
 })
 
@@ -84,7 +84,7 @@ output$hiscat_plot_1 <- highcharter::renderHighchart({
     y = input$hiscat_select_y, xax_title = input$hiscat_xlabel, 
     yax_title = input$hiscat_ylabel, point_size = input$hiscat_size, 
     scatter_series_name = ' ', point_col = input$hiscat_color, 
-    point_shape = input$hiscat_symbol, fit_line = input$hiscat_fit, 
+    point_shape = input$hiscat_symbol, fit_line = as.logical(input$hiscat_fit),
     line_col = input$hiscat_lcol, line_width = input$hiscat_lsize, 
     point_on_line = FALSE, title = input$hiscat_title, sub = input$hiscat_subtitle)
 })

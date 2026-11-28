@@ -87,10 +87,10 @@ output$ui_inflobslink <- renderUI({
             onclick ="window.open('https://olsrr.rsquaredacademy.com/reference/ols_plot_resid_stud.html', '_blank')")
         )
       )
-    } else if (input$inflobs_select == "Studentized Residual Chart") {
+    } else if (input$inflobs_select == "Standardized Residual Chart") {
       fluidRow(
         column(6, align = 'left',
-          h4('Studentized Residual Chart'),
+          h4('Standardized Residual Chart'),
           p('Graph for identifying outliers.')
         ),
         column(6, align = 'right',
@@ -185,7 +185,7 @@ output$ui_inflobsfmla <- renderUI({
             bsTooltip("studres_fmla", "Specify model formula",
                       "left", options = list(container = "body")))
       )
-    } else if (input$inflobs_select == "Studentized Residual Chart") {
+    } else if (input$inflobs_select == "Standardized Residual Chart") {
       fluidRow(
         column(2, align = 'right', br(), h5('Model Formula:')),
         column(10, align = 'left',
@@ -279,7 +279,7 @@ output$ui_inflobssubmit <- renderUI({
           bsTooltip("submit_cprp_plot", "Click here to view regression result.",
                         "bottom", options = list(container = "body")))
       )
-    } else if (input$inflobs_select == "Studentized Residual Chart") {
+    } else if (input$inflobs_select == "Standardized Residual Chart") {
       fluidRow(
           column(12, align = 'center',
           br(),
@@ -382,7 +382,7 @@ output$ui_inflobsprev <- renderUI({
                     "left", options = list(container = "body"))
       )
     )
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
+  } else if (input$inflobs_select == "Standardized Residual Chart") {
     fluidRow(
       column(2, align = 'right', br(), h5('Use previous model:')),
       column(2, align = 'left', br(),
@@ -457,47 +457,47 @@ d_hadi <- eventReactive(input$submit_hadiplot, {
 
 
 potres_mod <- reactive({
-  k <- lm(input$potres_fmla, data = d_potres_mod())
+  k <- lm(stats::as.formula(input$potres_fmla), data = d_potres_mod())
   k
 })
 
 dsresp_mod <- reactive({
-  k <- lm(input$dsresp_fmla, data = d_dsresp_mod())
+  k <- lm(stats::as.formula(input$dsresp_fmla), data = d_dsresp_mod())
   k
 })
 
 sreslev_mod <- reactive({
-  k <- lm(input$sreslev_fmla, data = d_sreslev_mod())
+  k <- lm(stats::as.formula(input$sreslev_fmla), data = d_sreslev_mod())
   k
 })
 
 sres_mod <- reactive({
-  k <- lm(input$studres_fmla, data = d_sres_mod())
+  k <- lm(stats::as.formula(input$studres_fmla), data = d_sres_mod())
   k
 })
 
 sreschart_mod <- reactive({
-  k <- lm(input$sreschart_fmla, data = d_sreschart_mod())
+  k <- lm(stats::as.formula(input$sreschart_fmla), data = d_sreschart_mod())
   k
 })
 
 dfits_mod <- eventReactive(input$submit_dffits, {
-  k <- lm(input$dffits_fmla, data = d_dffits())
+  k <- lm(stats::as.formula(input$dffits_fmla), data = d_dffits())
   k
 })
 
 cdbp_mod <- eventReactive(input$submit_cooksb, {
-  k <- lm(input$cooksb_fmla, data = d_cdbp())
+  k <- lm(stats::as.formula(input$cooksb_fmla), data = d_cdbp())
   k
 })
 
 cdc_mod <- eventReactive(input$submit_cooksc, {
-  k <- lm(input$cooksc_fmla, data = d_cdc())
+  k <- lm(stats::as.formula(input$cooksc_fmla), data = d_cdc())
   k
 })
 
 hadi_mod <- eventReactive(input$submit_hadiplot, {
-  k <- lm(input$hadiplot_fmla, data = d_hadi())
+  k <- lm(stats::as.formula(input$hadiplot_fmla), data = d_hadi())
   k
 })
 
@@ -507,7 +507,7 @@ d_dfbetas <- eventReactive(input$submit_dfbetas, {
 })
 
 dfbetas_mod <- eventReactive(input$submit_dfbetas, {
-  k <- lm(input$dfbetas_fmla, data = d_dfbetas())
+  k <- lm(stats::as.formula(input$dfbetas_fmla), data = d_dfbetas())
   k
 })
 
@@ -536,7 +536,7 @@ output$ui_inflobsplot <- renderUI({
     column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
   } else if (input$inflobs_select == "Studentized Residual Plot") {
    column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
+  } else if (input$inflobs_select == "Standardized Residual Chart") {
     column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
   } else if (input$inflobs_select == "Hadi Plot") {
     column(12, align = 'center', plotOutput('inflobsplot', height = '500px'))
@@ -544,26 +544,12 @@ output$ui_inflobsplot <- renderUI({
 })
 
 output$ui_inflobsprint <- renderUI({
+  # only Cook's D Bar Plot has a numeric text result; the other procedures
+  # are plots and previously showed an empty text panel
   if (input$inflobs_select == "Cook's D Bar Plot") {
     column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Potential Residual Plot") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Cook's D Chart") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "DFBETAs Panel") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Deleted Stud Resid vs Fitted") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "DFFITS Plot") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Studentized Residuals vs Leverage") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Studentized Residual Plot") {
-   column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
-  } else if (input$inflobs_select == "Hadi Plot") {
-    column(12, align = 'center', verbatimTextOutput('inflobs'))
+  } else {
+    NULL
   }
 })
 
@@ -671,30 +657,16 @@ output$inflobsplot <- renderPlot({
   }
 })
 
+# The plot outputs are ggplot objects, so printing them as text leaves an
+# empty panel. Cook's D is summarised as numbers; the other plot-only choices
+# no longer render an empty text box (see ui_inflobsprint).
 output$inflobs <- renderPrint({
   if (input$inflobs_select == "Cook's D Bar Plot") {
-    k <- result_cdbp()
-    k
-  } else if (input$inflobs_select == "Cook's D Chart") {
-    k <- result_cdc()
-    k
-  } else if (input$inflobs_select == "DFBETAs Panel") {
-    k <- result_dfbetas()
-    k
-  } else if (input$inflobs_select == "Deleted Stud Resid vs Fitted") {
-    k <- result_dsrvsp()
-    k
-  } else if (input$inflobs_select == "DFFITS Plot") {
-    k <- result_dffits()
-    k
-  } else if (input$inflobs_select == "Studentized Residuals vs Leverage") {
-    k <- result_srvslev()
-    k
-  } else if (input$inflobs_select == "Studentized Residual Plot") {
-    k <- result_srplot()
-    k
-  } else if (input$inflobs_select == "Studentized Residual Chart") {
-    k <- result_srchart()
-    k
+    m <- if (input$cdbp_use_prev) all_use_n() else cdbp_mod()
+    cd <- stats::cooks.distance(m)
+    top <- utils::head(sort(cd, decreasing = TRUE), 5)
+    cat("Largest Cook's D values\n")
+    print(data.frame(observation = names(top),
+      cooks_d = round(as.numeric(top), 4)), row.names = FALSE)
   }
 })

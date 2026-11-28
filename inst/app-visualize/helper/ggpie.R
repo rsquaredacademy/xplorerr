@@ -16,10 +16,11 @@ ggpie <- function(data, x, title = NULL, xlab = NULL, ylab = NULL,
                   label = NA, tex_color = NA, tex_size = NA) {
   
   da <- data %>%
-    select(x)
+    dplyr::select(dplyr::all_of(x))
   
-  df <- tibble::as_data_frame(table(da))
-  colnames(df) <- c('group', 'value')
+  tb <- table(droplevels(da[[1]]))
+  df <- data.frame(group = names(tb), value = as.vector(tb),
+    stringsAsFactors = FALSE)
   
   p <- ggplot(df, aes(x = '', y = value, fill = group)) +
     geom_bar(width = 1, stat = 'identity') + xlab('') + ylab('') +

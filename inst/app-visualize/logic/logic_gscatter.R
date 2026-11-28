@@ -5,7 +5,7 @@ observeEvent(input$finalok, {
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'gscatter_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -22,11 +22,11 @@ observeEvent(input$finalok, {
         }
 
         f_data <- final_split$train[, sapply(final_split$train, is.factor)]
-        # validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
+        # shiny::validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "gaes_color",
             choices = names(fdata))
@@ -50,7 +50,7 @@ observeEvent(input$submit_part_train_per, {
         if (is.null(dim(num_data))) {
             k <- final_split$train %>% map(is.numeric) %>% unlist()
             j <- names(which(k == TRUE))
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             colnames(numdata) <- j
             updateSelectInput(session, 'gscatter_select_x',
               choices = names(numdata), selected = names(numdata))
@@ -67,11 +67,11 @@ observeEvent(input$submit_part_train_per, {
         }
 
         f_data <- final_split$train[, sapply(final_split$train, is.factor)]
-        # validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
+        # shiny::validate(need(!dim(f_data)[2] == 0, 'No factor variables in the data.'))
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "gaes_color",
             choices = names(fdata))
@@ -93,32 +93,52 @@ observeEvent(input$submit_part_train_per, {
 # selected data
 gselectedscat <- reactive({
   req(input$gscatter_select_x)
-	out <- final_split$train[, c(input$gscatter_select_x, input$gscatter_select_y,
-    input$gaes_color, input$gaes_shape, input$gaes_size)]
+  aes_cols <- Filter(nzchar, c(input$gaes_color, input$gaes_shape, input$gaes_size))
+  cols <- unique(c(input$gscatter_select_x, input$gscatter_select_y, aes_cols))
+	out <- final_split$train[, cols, drop = FALSE]
 })
+
+# finite range of the column that is actually plotted, ignoring missing values
+xpl_scatter_range <- function(x) {
+  x <- suppressWarnings(as.numeric(x))
+  x <- x[is.finite(x)]
+  x
+}
 
 output$ui_gxrange_min <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gx_range_min', 'X Axis Min', value = min(as.numeric(gselectedscat()[[1]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_x]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected X variable has no non-missing values."))
+  numericInput('gx_range_min', 'X Axis Min', value = min(vals))
 })
 
 output$ui_gxrange_max <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gx_range_max', 'X Axis Max', value = max(as.numeric(gselectedscat()[[1]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_x]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected X variable has no non-missing values."))
+  numericInput('gx_range_max', 'X Axis Max', value = max(vals))
 })
 
 output$ui_gyrange_min <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gy_range_min', 'Y Axis Min', value = min(as.numeric(gselectedscat()[[2]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_y]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected Y variable has no non-missing values."))
+  numericInput('gy_range_min', 'Y Axis Min', value = min(vals))
 })
 
 output$ui_gyrange_max <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gy_range_max', 'Y Axis Max', value = max(as.numeric(gselectedscat()[[2]])))
+  vals <- xpl_scatter_range(df[[input$gscatter_select_y]])
+  shiny::validate(need(length(vals) > 0,
+    "The selected Y variable has no non-missing values."))
+  numericInput('gy_range_max', 'Y Axis Max', value = max(vals))
 })
 
 # gselected_y <- reactive({
@@ -191,8 +211,8 @@ output$gscatter_plot_4 <- renderPlot({
     size = input$gaes_size, xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se)
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se))
   } else {
     gscatter(data = gselectedscat(), x = input$gscatter_select_x, 
     y = input$gscatter_select_y, aes_var = FALSE, 
@@ -203,8 +223,8 @@ output$gscatter_plot_4 <- renderPlot({
     xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se)
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se))
   }
 
   
@@ -221,8 +241,8 @@ output$gscatter_plot_5 <- renderPlot({
     size = input$gaes_size, xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize)
@@ -236,8 +256,8 @@ output$gscatter_plot_5 <- renderPlot({
     xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize)
@@ -257,8 +277,8 @@ output$gscatter_plot_6 <- renderPlot({
     size = input$gaes_size, xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize, title_col = input$gscat_title_col, 
@@ -282,8 +302,8 @@ output$gscatter_plot_6 <- renderPlot({
     xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize, title_col = input$gscat_title_col, 
@@ -313,8 +333,8 @@ output$gscatter_plot_7 <- renderPlot({
     size = input$gaes_size, xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize, title_col = input$gscat_title_col, 
@@ -338,8 +358,8 @@ output$gscatter_plot_7 <- renderPlot({
     xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize, title_col = input$gscat_title_col, 
@@ -369,8 +389,8 @@ output$gscatter_plot_8 <- renderPlot({
     size = input$gaes_size, xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize, title_col = input$gscat_title_col, 
@@ -394,8 +414,8 @@ output$gscatter_plot_8 <- renderPlot({
     xaxlimit = TRUE, yaxlimit = TRUE, 
     x1 = input$gx_range_min, x2 = input$gx_range_max, 
     y1 = input$gy_range_min, y2 = input$gy_range_max,
-    reg_line = input$gscat_line, reg_method = as.character(input$greg_type), 
-    reg_se = input$greg_se, add_text = input$gscat_text, 
+    reg_line = as.logical(input$gscat_line), reg_method = as.character(input$greg_type),
+    reg_se = as.logical(input$greg_se), add_text = as.logical(input$gscat_text),
     xloc = input$gscatter_text_x_loc, yloc = input$gscatter_text_y_loc, 
     label = input$gscatter_plottext, tex_color = input$gscatter_textcolor, 
     tex_size = input$gscatter_textsize, title_col = input$gscat_title_col, 

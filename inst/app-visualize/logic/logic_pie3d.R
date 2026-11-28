@@ -13,7 +13,7 @@ source("helper/pie3d-plot.R")
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "pie3_select",
             choices = names(fdata))
@@ -33,7 +33,7 @@ source("helper/pie3d-plot.R")
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, inputId = "pie3_select",
             choices = names(fdata))
@@ -172,7 +172,7 @@ source("helper/pie3d-plot.R")
             png(file)
 
             plot <-  bar_plotb(
-                counts(), input$ubar_horiz,
+                counts(), as.logical(input$ubar_horiz),
                 input$ubar_beside, input$ubar_barspace, input$ubar_title,
                 input$ubar_subtitle, input$ubar_xlabel, input$ubar_ylabel,
                 input$ubar_coltitle, input$ubar_colsub, input$ubar_colaxis,

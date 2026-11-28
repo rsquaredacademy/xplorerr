@@ -7,7 +7,7 @@ observeEvent(input$finalok, {
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'gbar2_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -28,7 +28,7 @@ observeEvent(input$submit_part_train_per, {
         if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'gbar2_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -47,7 +47,7 @@ observeEvent(input$submit_part_train_per, {
 gselectedbar2 <- reactive({
   req(input$gbar_select_x)
   out <- final_split$train %>%
-    select(input$gbar2_select_x, input$gbar2_select_y)
+    dplyr::select(dplyr::all_of(c(input$gbar2_select_x, input$gbar2_select_y)))
   out
 })
 
@@ -76,7 +76,7 @@ output$ui_gbar2yrange_max <- renderUI({
 output$gbar2_plot_1 <- renderPlot({
   ggbibar(data = final_split$train, x = input$gbar2_select_x, 
     y = input$gbar2_select_y,
-    stacked = input$gbar2_stack, horizontal = input$gbar2_horiz, 
+    stacked = as.logical(input$gbar2_stack), horizontal = as.logical(input$gbar2_horiz),
     title = input$gbar2_title, sub = input$gbar2_subtitle,
     xlab = input$gbar2_xlabel, ylab = input$gbar2_ylabel)
 })
@@ -84,22 +84,22 @@ output$gbar2_plot_1 <- renderPlot({
 output$gbar2_plot_2 <- renderPlot({
   ggbibar(data = final_split$train, x = input$gbar2_select_x, 
     y = input$gbar2_select_y,
-    stacked = input$gbar2_stack, horizontal = input$gbar2_horiz, 
+    stacked = as.logical(input$gbar2_stack), horizontal = as.logical(input$gbar2_horiz),
     title = input$gbar2_title, sub = input$gbar2_subtitle,
     xlab = input$gbar2_xlabel, ylab = input$gbar2_ylabel,
     yaxlimit = TRUE, y1 = input$gbar2y_range_min, y2 = input$gbar2y_range_max,
-    remove_xax = input$gbar2_remx, remove_yax = input$gbar2_remy)
+    remove_xax = as.logical(input$gbar2_remx), remove_yax = as.logical(input$gbar2_remy))
 })
 
 output$gbar2_plot_3 <- renderPlot({
   ggbibar(data = final_split$train, x = input$gbar2_select_x, 
     y = input$gbar2_select_y,
-    stacked = input$gbar2_stack, horizontal = input$gbar2_horiz, 
+    stacked = as.logical(input$gbar2_stack), horizontal = as.logical(input$gbar2_horiz),
     title = input$gbar2_title, sub = input$gbar2_subtitle,
     xlab = input$gbar2_xlabel, ylab = input$gbar2_ylabel,
     yaxlimit = TRUE, y1 = input$gbar2y_range_min, 
-    y2 = input$gbar2y_range_max, remove_xax = input$gbar2_remx, 
-    remove_yax = input$gbar2_remy, add_text = input$gbar2_text, 
+    y2 = input$gbar2y_range_max, remove_xax = as.logical(input$gbar2_remx),
+    remove_yax = as.logical(input$gbar2_remy), add_text = as.logical(input$gbar2_text),
     xloc = input$gbar2_text_x_loc, yloc = input$gbar2_text_y_loc, 
     label = input$gbar2_plottext, tex_color = input$gbar2_textcolor, 
     tex_size = input$gbar2_textsize)
@@ -108,12 +108,12 @@ output$gbar2_plot_3 <- renderPlot({
 output$gbar2_plot_4 <- renderPlot({
   ggbibar(data = final_split$train, x = input$gbar2_select_x, 
     y = input$gbar2_select_y,
-    stacked = input$gbar2_stack, horizontal = input$gbar2_horiz, 
+    stacked = as.logical(input$gbar2_stack), horizontal = as.logical(input$gbar2_horiz),
     title = input$gbar2_title, sub = input$gbar2_subtitle,
     xlab = input$gbar2_xlabel, ylab = input$gbar2_ylabel,
     yaxlimit = TRUE, y1 = input$gbar2y_range_min, 
-    y2 = input$gbar2y_range_max, remove_xax = input$gbar2_remx, 
-    remove_yax = input$gbar2_remy, add_text = input$gbar2_text, 
+    y2 = input$gbar2y_range_max, remove_xax = as.logical(input$gbar2_remx),
+    remove_yax = as.logical(input$gbar2_remy), add_text = as.logical(input$gbar2_text),
     xloc = input$gbar2_text_x_loc, yloc = input$gbar2_text_y_loc, 
     label = input$gbar2_plottext, tex_color = input$gbar2_textcolor, 
     tex_size = input$gbar2_textsize, title_col = input$gbar2_title_col, 
@@ -134,12 +134,12 @@ output$gbar2_plot_4 <- renderPlot({
 output$gbar2_plot_5 <- renderPlot({
   ggbibar(data = final_split$train, x = input$gbar2_select_x, 
     y = input$gbar2_select_y,
-    stacked = input$gbar2_stack, horizontal = input$gbar2_horiz, 
+    stacked = as.logical(input$gbar2_stack), horizontal = as.logical(input$gbar2_horiz),
     title = input$gbar2_title, sub = input$gbar2_subtitle,
     xlab = input$gbar2_xlabel, ylab = input$gbar2_ylabel,
     yaxlimit = TRUE, y1 = input$gbar2y_range_min, 
-    y2 = input$gbar2y_range_max, remove_xax = input$gbar2_remx, 
-    remove_yax = input$gbar2_remy, add_text = input$gbar2_text, 
+    y2 = input$gbar2y_range_max, remove_xax = as.logical(input$gbar2_remx),
+    remove_yax = as.logical(input$gbar2_remy), add_text = as.logical(input$gbar2_text),
     xloc = input$gbar2_text_x_loc, yloc = input$gbar2_text_y_loc, 
     label = input$gbar2_plottext, tex_color = input$gbar2_textcolor, 
     tex_size = input$gbar2_textsize, title_col = input$gbar2_title_col, 
@@ -160,12 +160,12 @@ output$gbar2_plot_5 <- renderPlot({
 output$gbar2_plot_6 <- renderPlot({
   ggbibar(data = final_split$train, x = input$gbar2_select_x, 
     y = input$gbar2_select_y,
-    stacked = input$gbar2_stack, horizontal = input$gbar2_horiz, 
+    stacked = as.logical(input$gbar2_stack), horizontal = as.logical(input$gbar2_horiz),
     title = input$gbar2_title, sub = input$gbar2_subtitle,
     xlab = input$gbar2_xlabel, ylab = input$gbar2_ylabel,
     yaxlimit = TRUE, y1 = input$gbar2y_range_min, 
-    y2 = input$gbar2y_range_max, remove_xax = input$gbar2_remx, 
-    remove_yax = input$gbar2_remy, add_text = input$gbar2_text, 
+    y2 = input$gbar2y_range_max, remove_xax = as.logical(input$gbar2_remx),
+    remove_yax = as.logical(input$gbar2_remy), add_text = as.logical(input$gbar2_text),
     xloc = input$gbar2_text_x_loc, yloc = input$gbar2_text_y_loc, 
     label = input$gbar2_plottext, tex_color = input$gbar2_textcolor, 
     tex_size = input$gbar2_textsize, title_col = input$gbar2_title_col, 

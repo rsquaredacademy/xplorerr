@@ -57,7 +57,7 @@ observeEvent(input$finalok, {
             
             
         if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'gline_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'gline_y',
@@ -100,7 +100,7 @@ observeEvent(input$submit_part_train_per, {
     colnames(num_data) <- j
 
     if (is.null(dim(num_data))) {
-            numdata <- tibble::as_data_frame(num_data)
+            numdata <- tibble::as_tibble(num_data)
             updateSelectInput(session, 'gline_select_x',
               choices = names(numdata), selected = names(numdata))
             updateSelectInput(session, 'gline_y',
@@ -122,22 +122,25 @@ observeEvent(input$submit_part_train_per, {
 gselectedline <- reactive({
   req(input$gline_select_x)
   out <- final_split$train %>%
-    select(input$gline_select_x, input$gline_y)
+    dplyr::select(dplyr::all_of(c(input$gline_select_x, input$gline_y)))
   out
 })
 
-ylinemax <- reactive({
-  out <- gselectedline() %>%
-    select(-1) %>%
-    unlist() %>%
-    max 
+yline_values <- reactive({
+  req(input$gline_y)
+  out <- unlist(final_split$train[, input$gline_y, drop = FALSE], use.names = FALSE)
+  out <- out[is.finite(out)]
+  shiny::validate(need(length(out) > 0, "The selected Y series have no non-missing values."))
   out
 })
+
+ylinemin <- reactive(min(yline_values()))
+ylinemax <- reactive(max(yline_values()))
 
 output$ui_glineyrange_min <- renderUI({
   df <- final_split$train
   if (is.null(df)) return(NULL)
-  numericInput('gliney_range_min', 'Y Axis Min', value = 0, min = 0)
+  numericInput('gliney_range_min', 'Y Axis Min', value = ylinemin())
 })
 
 output$ui_glineyrange_max <- renderUI({
@@ -150,8 +153,8 @@ output$ui_glineyrange_max <- renderUI({
 output$gline_plot_1 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel)
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel)
 })
 
 
@@ -178,21 +181,21 @@ output$gline_plot_1 <- renderPlot({
 output$gline_plot_3 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy)
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy))
 })
 
 
 output$gline_plot_4 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize)
 })
@@ -200,11 +203,11 @@ output$gline_plot_4 <- renderPlot({
 output$gline_plot_5 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize,
     title_col = input$gline_title_col, 
@@ -226,11 +229,11 @@ output$gline_plot_5 <- renderPlot({
 output$gline_plot_6 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize,
     title_col = input$gline_title_col, 
@@ -251,11 +254,11 @@ output$gline_plot_6 <- renderPlot({
 output$gline_plot_7 <- renderPlot({
   ggline(data = final_split$train, x = input$gline_select_x, 
     columns = input$gline_y,
-    title = input$gbox_title, sub = input$gbox_subtitle,
-    xlab = input$gbox_xlabel, ylab = input$gbox_ylabel,
+    title = input$gline_title, sub = input$gline_subtitle,
+    xlab = input$gline_xlabel, ylab = input$gline_ylabel,
     yaxlimit = TRUE, y1 = input$gliney_range_min, y2 = input$gliney_range_max,
-    remove_xax = input$gline_remx, remove_yax = input$gline_remy,
-    add_text = input$gline_text, xloc = input$gline_text_x_loc, 
+    remove_xax = as.logical(input$gline_remx), remove_yax = as.logical(input$gline_remy),
+    add_text = as.logical(input$gline_text), xloc = input$gline_text_x_loc,
     yloc = input$gline_text_y_loc, label = input$gline_plottext, 
     tex_color = input$gline_textcolor, tex_size = input$gline_textsize,
     title_col = input$gline_title_col, 
