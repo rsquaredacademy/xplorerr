@@ -1,17 +1,50 @@
+# Validation data for the blorr procedures.
+# Training validation uses the retained raw fitted rows, including columns
+# referenced by function terms; test validation requires a nonempty set.
+# blorr's explicit-data path cannot look up a transformed response, so test
+# validation rejects that case instead of falling back to training data.
+validation_data <- function(model, use_test) {
+
+  if (!isTRUE(use_test)) {
+    # Keep blorr's model-frame path for transformed responses, which its
+    # explicit-data interface cannot address. Ordinary responses need raw
+    # predictors, since predict() re-evaluates log(), factor(), etc.
+    if (!is.name(formula(model)[[2]])) return(NULL)
+    train <- as.data.frame(eval(model$call$data, environment(formula(model))))
+    used <- match(rownames(model.frame(model)), rownames(train))
+    return(train[used, , drop = FALSE])
+  }
+
+  test <- final_split$test
+
+  shiny::validate(need(!is.null(test) && nrow(test) > 0,
+    'No test data available. Partition the data and click Partition before selecting "Use test data".'))
+
+  namu <- formula(model)[[2]]
+  resp_name <- deparse(namu)
+
+  if (!resp_name %in% names(test)) {
+    # blorr's explicit-data path looks the response up with as.character() on
+    # the response call, which cannot address a transformed response
+    shiny::validate(need(is.name(namu),
+      'Test-data validation is not available for a transformed response. Use training data or refit with a simple response variable.'))
+    test[[resp_name]] <- eval(namu, test, environment(formula(model)))
+  }
+
+  test
+}
+
 conf_result <- eventReactive(input$submit_conf, {
   
   if (input$conf_use_prev) {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$conf_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$conf_fmla), data = data, family = binomial(link = "logit"))
   }
 
-  if (input$conf_use_test_data) {
-    out <- blr_confusion_matrix(k, cutoff = input$conf_cutoff, data = final_split$test)
-  } else {
-    out <- blr_confusion_matrix(k, cutoff = input$conf_cutoff, data = final_split$train)
-  }
+  out <- blr_confusion_matrix(k, cutoff = input$conf_cutoff,
+    data = validation_data(k, input$conf_use_test_data))
 
   return(out)
   
@@ -38,14 +71,11 @@ hoslem_result <- eventReactive(input$submit_hoslem, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$hoslem_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$hoslem_fmla), data = data, family = binomial(link = "logit"))
   }
 
-  if (input$hoslem_use_test_data) {
-    out <- blr_test_hosmer_lemeshow(k, data = final_split$test)
-  } else {
-    out <- blr_test_hosmer_lemeshow(k, data = final_split$train)
-  }
+  out <- blr_test_hosmer_lemeshow(k,
+    data = validation_data(k, input$hoslem_use_test_data))
 
   return(out)
 
@@ -62,14 +92,10 @@ lift_result <- eventReactive(input$submit_lift, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$lift_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$lift_fmla), data = data, family = binomial(link = "logit"))
   }
 
-  if (input$lift_use_test_data) {
-    out <- blr_gains_table(k, data = final_split$test)
-  } else {
-    out <- blr_gains_table(k, data = final_split$train)
-  }
+  out <- blr_gains_table(k, data = validation_data(k, input$lift_use_test_data))
 
   return(out)
 
@@ -98,14 +124,10 @@ roc_result <- eventReactive(input$submit_roc, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$roc_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$roc_fmla), data = data, family = binomial(link = "logit"))
   }
 
-  if (input$roc_use_test_data) {
-    out <- blr_gains_table(k, data = final_split$test)
-  } else {
-    out <- blr_gains_table(k, data = final_split$train)
-  }
+  out <- blr_gains_table(k, data = validation_data(k, input$roc_use_test_data))
 
   return(out)
 
@@ -123,14 +145,10 @@ ks_result <- eventReactive(input$submit_ks, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$ks_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$ks_fmla), data = data, family = binomial(link = "logit"))
   }
 
-  if (input$ks_use_test_data) {
-    out <- blr_gains_table(k, data = final_split$test)
-  } else {
-    out <- blr_gains_table(k, data = final_split$train)
-  }
+  out <- blr_gains_table(k, data = validation_data(k, input$ks_use_test_data))
 
   return(out)
 
@@ -149,13 +167,14 @@ lorenz_result <- eventReactive(input$submit_lorenz, {
     k <- model()
   } else {
     data <- final_split$train
-    k <- glm(input$lorenz_fmla, data = data, family = binomial(link = "logit"))
+    k <- glm(stats::as.formula(input$lorenz_fmla), data = data, family = binomial(link = "logit"))
   }
 
-  return(k)
+  blorr::blr_lorenz_curve(k,
+    data = validation_data(k, input$lorenz_use_test_data), print_plot = FALSE)
 
 })
 
 output$lorenz_out <- renderPlot({
-	blorr::blr_lorenz_curve(lorenz_result())
+  print(lorenz_result())
 })

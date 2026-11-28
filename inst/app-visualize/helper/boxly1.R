@@ -144,7 +144,7 @@ boxly1 <- function(data = NULL, y = NULL, b_points = "outliers",
   
   if(!is.null(data)) {
     y <- data %>%
-      select_(y) %>%
+      dplyr::select(dplyr::all_of(y)) %>%
       unlist()
   }
   

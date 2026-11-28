@@ -38,18 +38,13 @@ barly2 <- function(x, y, data, auto_size = TRUE,
                       annotate_size = 14, annotate_col = 'red') {
   
   d <- data %>%
-    select_(x, y) 
+    dplyr::select(dplyr::all_of(c(x, y))) 
   
   t <- d %>%
     table() %>%
     as.data.frame.matrix()
   
-  col1 <- t %>%
-    rownames() %>%
-    as.numeric()
-  
-  dat <- cbind(col1, t) 
-  
+  dat <- data.frame(x = rownames(t), t, check.names = FALSE)
   colnames(dat)[1] <- x
   
   cname <- colnames(dat)

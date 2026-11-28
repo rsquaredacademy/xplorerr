@@ -11,5 +11,8 @@
 ^_pkgdown\.yml$
 ^hex_xplorerr\.png$
 ^docs$
+^pkgdown$
 ^\.github$
 ^revdep$
+^docs-dev$
+^\.xpl021-tmp$

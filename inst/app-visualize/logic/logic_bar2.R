@@ -15,7 +15,7 @@ source("helper/bbar-plot.R")
         if (is.null(dim(f_data))) {
             k <- final_split$train %>% map(is.factor) %>% unlist()
             j <- names(which(k == TRUE))
-            fdata <- tibble::as_data_frame(f_data)
+            fdata <- tibble::as_tibble(f_data)
             colnames(fdata) <- j
             updateSelectInput(session, 'bar2_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -39,7 +39,7 @@ source("helper/bbar-plot.R")
         if (is.null(dim(f_data))) {
             k <- final_split$train %>% map(is.factor) %>% unlist()
             j <- names(which(k == TRUE))
-            fdata <- tibble::as_data_frame(f_data)
+            fdata <- tibble::as_tibble(f_data)
             colnames(fdata) <- j
             updateSelectInput(session, 'bar2_select_x',
               choices = names(fdata), selected = names(fdata))
@@ -169,7 +169,7 @@ source("helper/bbar-plot.R")
     widths_bar2 <- reactive({
         ncol <- as.integer(input$nbarwidth2)
         if (ncol < 1) {
-          colors <- NULL
+          colors <- 1
         } else {
           collect <- list(lapply(1:ncol, function(i) {
                           input[[paste("n_bar2width_", i)]]
@@ -254,7 +254,7 @@ source("helper/bbar-plot.R")
         beside = as.logical(input$bar2_beside), main = input$bar2_title,
         xlab = input$bar2_xlabel, ylab =  input$bar2_ylabel,
         col = colours_bar2(), border = borders_bar2(), width = widths_bar2(),
-        names.arg = labels_bar2(), axes = input$bar2_axes, axis.lty = input$bar2_axislty,
+        names.arg = labels_bar2(), axes = as.logical(input$bar2_axes), axis.lty = input$bar2_axislty,
         offset = input$bar2_offset)
     })
 
@@ -263,7 +263,7 @@ source("helper/bbar-plot.R")
                 counts_bar2(), as.logical(input$bar2_horiz), colours_bar2(),
                 borders_bar2(), besides = as.logical(input$bar2_beside),
                 title = input$bar2_title, xlab = input$bar2_xlabel,
-                labels_bar2(), width = widths_bar2(), axes = input$bar2_axes, axislty = input$bar2_axislty,
+                labels_bar2(), width = widths_bar2(), axes = as.logical(input$bar2_axes), axislty = input$bar2_axislty,
                 offset = input$bar2_offset, ylab =  input$bar2_ylabel,
                 leg = as.logical(input$bar2_leg_yn), leg_x = input$bar2_leg_x,
                 leg_y = input$bar2_leg_y, legend = name_bar2(),
@@ -278,7 +278,7 @@ source("helper/bbar-plot.R")
                 leg_textcol = input$bar2_leg_textcol,
                 leg_textfont = input$bar2_leg_textfont,
                 leg_textcolumns = input$bar2_leg_textcolumns,
-                leg_texthoriz = input$bar2_leg_texthoriz,
+                leg_texthoriz = as.logical(input$bar2_leg_texthoriz),
                 leg_title = input$bar2_leg_title,
                 leg_titlecol = input$bar2_leg_titlecol,
                 leg_textadj = input$bar2_leg_textadj)
@@ -290,7 +290,7 @@ source("helper/bbar-plot.R")
               counts_bar2(), as.logical(input$bar2_horiz), colours_bar2(),
               borders_bar2(), besides = as.logical(input$bar2_beside),
               title = input$bar2_title, xlab = input$bar2_xlabel,
-              labels_bar2(), width = widths_bar2(), axes = input$bar2_axes, axislty = input$bar2_axislty,
+              labels_bar2(), width = widths_bar2(), axes = as.logical(input$bar2_axes), axislty = input$bar2_axislty,
                 offset = input$bar2_offset, ylab =  input$bar2_ylabel,
               leg = as.logical(input$bar2_leg_yn), leg_x = input$bar2_leg_x,
               leg_y = input$bar2_leg_y, legend = name_bar2(),
@@ -305,7 +305,7 @@ source("helper/bbar-plot.R")
               leg_textcol = input$bar2_leg_textcol,
               leg_textfont = input$bar2_leg_textfont,
               leg_textcolumns = input$bar2_leg_textcolumns,
-              leg_texthoriz = input$bar2_leg_texthoriz,
+              leg_texthoriz = as.logical(input$bar2_leg_texthoriz),
               leg_title = input$bar2_leg_title,
               leg_titlecol = input$bar2_leg_titlecol,
               leg_textadj = input$bar2_leg_textadj,
@@ -332,7 +332,7 @@ source("helper/bbar-plot.R")
         counts_bar2(), as.logical(input$bar2_horiz), colours_bar2(),
         borders_bar2(), besides = as.logical(input$bar2_beside),
         title = input$bar2_title, xlab = input$bar2_xlabel,
-        labels_bar2(), width = widths_bar2(), axes = input$bar2_axes, axislty = input$bar2_axislty,
+        labels_bar2(), width = widths_bar2(), axes = as.logical(input$bar2_axes), axislty = input$bar2_axislty,
                 offset = input$bar2_offset, ylab =  input$bar2_ylabel,
         leg = as.logical(input$bar2_leg_yn), leg_x = input$bar2_leg_x,
         leg_y = input$bar2_leg_y, legend = name_bar2(),
@@ -347,7 +347,7 @@ source("helper/bbar-plot.R")
         leg_textcol = input$bar2_leg_textcol,
         leg_textfont = input$bar2_leg_textfont,
         leg_textcolumns = input$bar2_leg_textcolumns,
-        leg_texthoriz = input$bar2_leg_texthoriz,
+        leg_texthoriz = as.logical(input$bar2_leg_texthoriz),
         leg_title = input$bar2_leg_title,
         leg_titlecol = input$bar2_leg_titlecol,
         leg_textadj = input$bar2_leg_textadj,

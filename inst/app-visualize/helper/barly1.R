@@ -38,12 +38,12 @@ barly1 <- function(x_data = NULL, data = NULL, b_name = NULL,
   
   
   x <- data %>%
-    select(x_data) %>%
+    dplyr::select(dplyr::all_of(x_data)) %>%
     unlist() %>%
     levels()
   
   y <- data %>% 
-    select(x_data) %>%
+    dplyr::select(dplyr::all_of(x_data)) %>%
     table() %>% 
     as.vector()
   

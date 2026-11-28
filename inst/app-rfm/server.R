@@ -15,8 +15,6 @@ library(rlang)
 library(ggplot2)
 library(forcats)
 library(purrr)
-library(RColorBrewer)
-library(knitr)
 
 
 shinyServer(function(input, output, session) {

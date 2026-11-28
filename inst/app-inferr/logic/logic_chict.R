@@ -1,6 +1,4 @@
 source("xpl-helpers.R")
-source("xpl-output.R")
-source("xpl-format.R")
 
 observe({
     updateSelectInput(session, 'var_chict1', choices = names(data()))
@@ -12,7 +10,7 @@ observeEvent(input$finalok, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'var_chict1', choices = names(fdata))
     		updateSelectInput(session, 'var_chict2', choices = names(fdata))
@@ -28,7 +26,7 @@ observeEvent(input$submit_part_train_per, {
     if (is.null(dim(f_data))) {
         k <- final_split$train %>% map(is.factor) %>% unlist()
         j <- names(which(k == TRUE))
-        fdata <- tibble::as_data_frame(f_data)
+        fdata <- tibble::as_tibble(f_data)
         colnames(fdata) <- j
         updateSelectInput(session, 'var_chict1', choices = names(fdata))
             updateSelectInput(session, 'var_chict2', choices = names(fdata))

@@ -1,8 +1,8 @@
 highpie <- function(data, column) {
   
   da <- data %>%
-    select_(column) %>%
-    pull(1) %>%
+    dplyr::select(dplyr::all_of(column)) %>%
+    dplyr::pull(1) %>%
     as.factor() 
   
   freq <- da %>%
@@ -14,9 +14,8 @@ highpie <- function(data, column) {
   
   highchart() %>%
     hc_chart(type = 'pie') %>%
-    hc_add_series_labels_values(labels, freq, 
-                                name = "Pie", colorByPoint = TRUE, 
-                                type = "pie")
+    hc_add_series(data = list_parse(data.frame(name = labels, y = freq)),
+                  name = "Pie", colorByPoint = TRUE, 
+                  type = "pie")
   
 }
-

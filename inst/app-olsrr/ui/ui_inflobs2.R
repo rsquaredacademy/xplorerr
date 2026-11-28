@@ -6,7 +6,7 @@ tabPanel('Measures of Influence', value = 'tab_inflobs',
         selectInput('inflobs_select', label = '', width = '300px',
           choices = c("Cook's D Bar Plot", "Cook's D Chart", 
             "DFBETAs Panel", "DFFITS Plot", "Studentized Residual Plot",
-            "Studentized Residual Chart", "Studentized Residuals vs Leverage",
+            "Standardized Residual Chart", "Studentized Residuals vs Leverage",
             "Deleted Stud Resid vs Fitted", "Hadi Plot", "Potential Residual Plot"),
           selected = "Cook's D Bar Plot")
         )

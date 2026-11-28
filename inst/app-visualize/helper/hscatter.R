@@ -13,66 +13,67 @@ hscatter <- function(data, x, y, xax_title = '', xax_title_align = 'center',
                     sub_ftype = 'italic', sub_size = '12px') {
 
   da <- data %>%
-    select_(x, y) %>%
-    arrange_(x) 
-  
+    dplyr::select(dplyr::all_of(c(x, y))) %>%
+    dplyr::arrange(.data[[x]]) %>%
+    stats::na.omit()
+
   colnames(da) <- c('x', 'y')
-  
-  j <- seq(from = min(da$x),
-           to = max(da$x),
-           length.out = length(da$x))
-  
-  fit <- lm(y ~ x, data = da)
-  new <- tibble::tibble(x = j)
-  fits <- tibble::tibble(value = predict(fit, newdata = new))
-  
+  da <- da[is.finite(da$x) & is.finite(da$y), , drop = FALSE]
+
+  shiny::validate(shiny::need(nrow(da) > 0L,
+    "The selected variables have no complete pairs."))
+
   h <- highchart() %>%
-    
-    hc_xAxis(categories = da$x,
-             tickInterval = xax_tick_int,
+
+    hc_xAxis(tickInterval = xax_tick_int,
              title = list(text = xax_title,
                           align = xax_title_align,
                           style = list(color = xax_title_col,
                                        fontWeight = xax_title_ftype,
                                        fontSize = xax_title_fsize))) %>%
-    
+
     hc_yAxis(title = list(text = yax_title,
                           style = list(color = yax_title_col,
                                        fontWeight = yax_title_ftype,
                                        fontSize = yax_title_fsize)),
              opposite = FALSE) %>%
-    
+
     hc_add_series(type = "scatter",
-                  data = da$y,
+                  data = list_parse2(da),
                   name = scatter_series_name,
                   marker = list(radius = point_size)) %>%
-    
+
     hc_plotOptions(line = list(color = line_col,
                                marker = list(lineWidth = line_width,
                                              enabled = point_on_line)),
                    scatter = list(marker = list(symbol = point_shape),
                                   color = point_col)) %>%
-    
+
     hc_title(text = title,
              align = title_align,
              style = list(color = title_col,
                           fontWeight = title_ftype,
                           fontSize = title_size)) %>%
-    
+
     hc_subtitle(text = sub,
                 align = sub_align,
                 style = list(color = sub_col,
                              fontWeight = sub_ftype,
                              fontSize = sub_size))
-  
+
   if (fit_line) {
-    
+
+    shiny::validate(shiny::need(nrow(da) >= 2L && length(unique(da$x)) >= 2L,
+      "A fitted line needs at least two complete pairs with distinct X values."))
+    fit <- stats::lm(y ~ x, data = da)
+    fits <- data.frame(x = da$x, y = stats::predict(fit, newdata = da))
+
     h <- h %>%
       hc_add_series(type = "line",
-                    data = fits$value,
+                    data = list_parse2(fits),
                     name = 'Regression Line',
-                    pointIntervalUnit = 0) 
-    
+                    pointIntervalUnit = 0)
+
   }
   
   h

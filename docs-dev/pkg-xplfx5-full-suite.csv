@@ -1,0 +1,169 @@
+"file","context","test","nb","failed","skipped","error","warning","user","system","real","passed"
+"test-app-blorr-findings.R","app-blorr-findings","H3: previous model uses the submitted formula, not an unsubmitted edit",6,0,FALSE,FALSE,0,0.44,0.0700000000000001,0.53,6
+"test-app-blorr-findings.R","app-blorr-findings","H4: a repeated partition uses the newly requested training fraction",7,0,FALSE,FALSE,0,0.350000000000001,0.01,0.36,7
+"test-app-blorr-findings.R","app-blorr-findings","H5: Use test data requires a nonempty test set",3,0,FALSE,FALSE,0,0.51,0.02,0.529999999999999,3
+"test-app-blorr-findings.R","app-blorr-findings","H5: a real test set is used instead of the training data",5,0,FALSE,FALSE,0,0.949999999999999,0.11,1.09,5
+"test-app-blorr-findings.R","app-blorr-findings","H8: filtering keeps the expected rows (current dplyr)",2,0,FALSE,FALSE,0,0.45,0.03,0.5,2
+"test-app-blorr-findings.R","app-blorr-findings","H10: bivariate, multi-WoE, segment distribution and 2-way segments run",11,0,FALSE,FALSE,0,0.779999999999999,0.0299999999999999,0.86,11
+"test-app-blorr-findings.R","app-blorr-findings","M6: transformed response validates on training and test data",5,0,FALSE,FALSE,0,1.02,0.11,1.13,5
+"test-app-blorr-findings.R","app-blorr-findings","M5: the association table shows the blorr proportions as percentages",14,0,FALSE,FALSE,0,0.25,0.05,0.300000000000001,14
+"test-app-blorr-findings.R","app-blorr-findings","M7: segment tables show the factor levels and the selected names",16,0,FALSE,FALSE,0,1.12,0.0600000000000001,1.2,16
+"test-app-blorr-findings.R","app-blorr-findings","L2: Transform offers and keeps logical, ordered and POSIXct columns",12,0,FALSE,FALSE,0,0.24,0.0399999999999998,0.289999999999999,12
+"test-app-blorr-findings.R","app-blorr-findings","H2: the app returns the blorr DIFDEV coordinates (app = package)",9,0,FALSE,FALSE,0,2.19,0.0600000000000001,2.29,9
+"test-app-blorr-findings.R","app-blorr-findings","shared Transform: Date conversion and space-containing names work",4,0,FALSE,FALSE,0,0.0999999999999996,0.03,0.119999999999999,4
+"test-app-blorr-findings.R","app-blorr-findings","DIFDEV panels are hidden until blorr 0.3.3 (Aravind 2026-11-16, option a)",11,0,FALSE,FALSE,0,2.08,0.0600000000000001,2.2,11
+"test-app-descriptr.R","app-descriptr","H5: first submit after switching the variable uses the new range",4,0,FALSE,FALSE,2,2.74,0.25,3.03,2
+"test-app-descriptr.R","app-descriptr","H5: a slider value set for the current variable still filters",1,0,FALSE,FALSE,0,1.78,0.0800000000000001,1.87,1
+"test-app-descriptr.R","app-descriptr","H6: the filter step filters the data (no filter_())",3,0,FALSE,FALSE,0,1.5,0.16,1.63,3
+"test-app-descriptr.R","app-descriptr","H7: one numeric column (iris) does not crash the EDA tabs",3,0,FALSE,FALSE,0,1.84,0.14,2,3
+"test-app-descriptr.R","app-descriptr","H7: one factor column (iris) does not crash the EDA tabs",3,0,FALSE,FALSE,0,1.89,0.15,2.08,3
+"test-app-descriptr.R","app-descriptr","descriptr tabs match descriptr on mtcars and iris",4,0,FALSE,FALSE,0,6.5,0.25,7.04,4
+"test-app-descriptr.R","app-descriptr","M1: the transform offers the real type for ordered/logical columns",1,0,FALSE,FALSE,0,1.15,0.1,1.26,1
+"test-app-descriptr.R","app-descriptr","M1: the transform keeps ordered factors as factors",3,0,FALSE,FALSE,0,1.39,0.18,1.6,3
+"test-app-descriptr.R","app-descriptr","H4/M7: Date columns and non-syntactic names convert",3,0,FALSE,FALSE,0,1.22,0.0499999999999998,1.27,3
+"test-app-descriptr.R","app-descriptr","N7: every output in the descriptr UI has server code",1,0,FALSE,FALSE,0,0.0200000000000031,0.0300000000000002,0.0600000000000023,1
+"test-app-descriptr.R","app-descriptr","M4: the German Credit sample button is gone",1,0,FALSE,FALSE,0,0.00999999999999801,0,0.00999999999999801,1
+"test-app-inferr-calls.R","app-inferr-calls","one sample t shows inferr's p for every alternative and both signs",81,0,FALSE,FALSE,0,0.609999999999999,0.15,0.770000000000003,81
+"test-app-inferr-calls.R","app-inferr-calls","one way anova shows inferr's F and p on ordinary and awkward data",14,0,FALSE,FALSE,0,0.170000000000002,0.02,0.189999999999998,14
+"test-app-inferr-calls.R","app-inferr-calls","chi square association matches stats and keeps the effect sizes",12,0,FALSE,FALSE,0,0.100000000000001,0.0299999999999998,0.119999999999997,12
+"test-app-inferr-calls.R","app-inferr-calls","chi square goodness of fit honours the correction flag",7,0,FALSE,FALSE,0,0.0399999999999991,0.0300000000000002,0.0700000000000003,7
+"test-app-inferr-calls.R","app-inferr-calls","cochran's Q handles factor, 0/1 and logical codings",7,0,FALSE,FALSE,0,0.0500000000000043,0.04,0.0600000000000023,7
+"test-app-inferr-calls.R","app-inferr-calls","independent t shows pooled and Welch results from inferr",67,0,FALSE,FALSE,0,0.419999999999995,0.26,0.689999999999998,67
+"test-app-inferr-calls.R","app-inferr-calls","levene test reports the three centres with retained data",11,0,FALSE,FALSE,0,0.130000000000003,0.0300000000000002,0.149999999999999,11
+"test-app-inferr-calls.R","app-inferr-calls","mcnemar exact p is bounded and the matrix shape is checked",9,0,FALSE,FALSE,0,0.0600000000000023,0.0299999999999998,0.0799999999999983,9
+"test-app-inferr-calls.R","app-inferr-calls","one proportion uses the selected alternative",19,0,FALSE,FALSE,0,0.140000000000001,0.0500000000000003,0.18,19
+"test-app-inferr-calls.R","app-inferr-calls","one variance shows the repaired SD interval",8,0,FALSE,FALSE,0,0.0599999999999952,0.0299999999999998,0.100000000000001,8
+"test-app-inferr-calls.R","app-inferr-calls","paired t uses raw t and the corrected correlation p",23,0,FALSE,FALSE,0,0.199999999999996,0.0800000000000001,0.289999999999999,23
+"test-app-inferr-calls.R","app-inferr-calls","runs test shows retained N and the normal upper tail",17,0,FALSE,FALSE,0,0.0900000000000034,0.0800000000000001,0.18,17
+"test-app-inferr-calls.R","app-inferr-calls","two proportion tests label the two-sided tail and use raw z",11,0,FALSE,FALSE,0,0.0799999999999983,0.0500000000000003,0.140000000000001,11
+"test-app-inferr-calls.R","app-inferr-calls","two variance tests work through both tabs",20,0,FALSE,FALSE,0,0.259999999999998,0.0299999999999998,0.289999999999999,20
+"test-app-inferr-calls.R","app-inferr-calls","binomial test shows the two-sided result",8,0,FALSE,FALSE,0,0.0499999999999972,0.0500000000000003,0.0899999999999963,8
+"test-app-inferr-calls.R","app-inferr-calls","alpha and confidence controls reach the export",18,0,FALSE,FALSE,0,0.200000000000003,0.0899999999999999,0.32,18
+"test-app-inferr-findings.R","app-inferr-findings","N1: every sample-data button loads its data without the packages attached",12,0,FALSE,FALSE,0,3.79,0.86,4.8,12
+"test-app-inferr-findings.R","app-inferr-findings","N2: the transform offers and keeps ordered, logical and POSIXct columns",9,0,FALSE,FALSE,0,2.55,0.72,3.33,9
+"test-app-inferr-findings.R","app-inferr-findings","N3: invalid confidence levels and standard deviations are refused",12,0,FALSE,FALSE,0,2.9,0.8,3.75,12
+"test-app-inferr-findings.R","app-inferr-findings","N3: the two-proportion calculator refuses sample sizes and probabilities",8,0,FALSE,FALSE,0,2.05,0.51,2.61,8
+"test-app-inferr-findings.R","app-inferr-findings","N3: the McNemar calculator refuses negative and fractional counts",5,0,FALSE,FALSE,0,2.2,0.49,2.71,5
+"test-app-inferr-findings.R","app-inferr-findings","N4: loading data fills the one-sample mean, not NA",2,0,FALSE,FALSE,0,2.02,0.45,2.53,2
+"test-app-inferr-findings.R","app-inferr-findings","N6: the app uses as_tibble and all_of()",3,0,FALSE,FALSE,0,0.0300000000000011,0.0199999999999996,0.0399999999999991,3
+"test-app-inferr-findings.R","app-inferr-findings","aud1 M1: the two-variance tabs show the two-sided p as well",5,0,FALSE,FALSE,0,2.56,0.699999999999999,3.48,5
+"test-app-inferr-server.R","app-inferr-server","the app shows inferr's one-sample t, proportion and variance results",24,0,FALSE,FALSE,0,2.79,0.74,3.62,24
+"test-app-inferr-server.R","app-inferr-server","the app's filter step keeps the requested rows",5,0,FALSE,FALSE,0,1.61,0.449999999999999,2.08,5
+"test-app-inferr-server.R","app-inferr-server","the transform step converts Date and keeps names with spaces",8,0,FALSE,FALSE,0,1.44,0.470000000000001,1.95,8
+"test-app-olsrr-findings.R","app-olsrr-findings","H3: previous model uses the submitted formula, not an unsubmitted edit",6,0,FALSE,FALSE,0,0.119999999999997,0,0.140000000000001,6
+"test-app-olsrr-findings.R","app-olsrr-findings","H4: a repeated partition uses the newly requested training fraction",9,0,FALSE,FALSE,0,0.130000000000003,0.0299999999999994,0.159999999999997,9
+"test-app-olsrr-findings.R","app-olsrr-findings","H8: filtering keeps the expected rows (current dplyr)",3,0,FALSE,FALSE,0,0.18,0.0300000000000011,0.219999999999999,3
+"test-app-olsrr-findings.R","app-olsrr-findings","H9: all three Bartlett modes use the supported olsrr interface",9,0,FALSE,FALSE,0,0.240000000000002,0.0299999999999994,0.260000000000005,9
+"test-app-olsrr-findings.R","app-olsrr-findings","H11: added-variable plot uses olsrr::ols_plot_added_variable()",12,0,FALSE,FALSE,0,1.34,0.0800000000000001,1.44,12
+"test-app-olsrr-findings.R","app-olsrr-findings","M1: the selectable chart is Standardized Residual Chart and it dispatches",7,0,FALSE,FALSE,0,0.390000000000001,0.0199999999999996,0.420000000000002,7
+"test-app-olsrr-findings.R","app-olsrr-findings","M2: residual-vs-regressor aligns data to the fitted rows",4,0,FALSE,FALSE,0,0.190000000000005,0.0300000000000011,0.200000000000003,4
+"test-app-olsrr-findings.R","app-olsrr-findings","M3: single-predictor and no-intercept models keep their variable names",4,0,FALSE,FALSE,0,0.329999999999998,0.0499999999999989,0.370000000000005,4
+"test-app-olsrr-findings.R","app-olsrr-findings","M4: p-value and AIC wrappers pass Details by name",6,0,FALSE,FALSE,0,7.03999999999999,0.31,7.53,6
+"test-app-olsrr-findings.R","app-olsrr-findings","H1: the app returns the olsrr Holm cells (app = package)",3,0,FALSE,FALSE,0,0.27000000000001,0,0.259999999999991,3
+"test-app-olsrr-findings.R","app-olsrr-findings","H6: the app returns the olsrr component-plus-residual plot data",2,0,FALSE,FALSE,0,0.329999999999998,0.0800000000000001,0.430000000000007,2
+"test-app-olsrr-findings.R","app-olsrr-findings","H7: the app returns the olsrr residual histogram plot data",1,0,FALSE,FALSE,0,0.609999999999999,0.0299999999999994,0.640000000000001,1
+"test-app-olsrr-findings.R","app-olsrr-findings","shared Transform: Date conversion and space-containing names work",4,0,FALSE,FALSE,0,0.159999999999997,0,0.150000000000006,4
+"test-app-rfm.R","app-rfm","H1: Customer Data - I scores equal rfm_table_customer()",4,0,FALSE,FALSE,0,4.69000000000001,0.0800000000000001,4.85000000000001,4
+"test-app-rfm.R","app-rfm","H2: Customer Data - II scores equal rfm_table_customer() on the date column",2,0,FALSE,FALSE,0,4.36,0.200000000000001,4.61,2
+"test-app-rfm.R","app-rfm","H2: Customer Data II inputs are populated from the data",36,0,FALSE,FALSE,0,1.22,0.109999999999999,1.39,36
+"test-app-rfm.R","app-rfm","rfm 0.5.1 behaviour: duplicate customer ids are rejected",2,0,FALSE,FALSE,0,1.30999999999999,0.16,1.52999999999999,2
+"test-app-rfm.R","app-rfm","rfm 0.5.1 behaviour: bins are right closed",3,0,FALSE,FALSE,0,3.47,0.25,3.83,3
+"test-app-rfm.R","app-rfm","H3/M2: segmentation uses rfm_segment() and shows its summary",6,0,FALSE,FALSE,0,7.19,0.289999999999999,7.86000000000001,6
+"test-app-rfm.R","app-rfm","H3: segment '1' takes precedence (first match wins)",3,0,FALSE,FALSE,0,7.01000000000001,0.220000000000001,7.95999999999999,3
+"test-app-rfm.R","app-rfm","M3: the median plots build for 1, 2 and 10 segments",12,0,FALSE,FALSE,0,21.72,1.18,24.95,12
+"test-app-rfm.R","app-rfm","M5: the histogram shows the selected metric",9,0,FALSE,FALSE,0,23.7,0.969999999999999,28.08,9
+"test-app-rfm.R","app-rfm","H4: the transform converts the shipped Date columns",4,0,FALSE,FALSE,0,3.28,0.27,3.76999999999998,4
+"test-app-rfm.R","app-rfm","L1: the score tables use DT::renderDT (no deprecation)",1,0,FALSE,FALSE,0,0.0100000000000193,0,0.0300000000000011,1
+"test-app-rfm.R","app-rfm","L2: the dead scatter plot UI file is gone",1,0,FALSE,FALSE,0,0.0199999999999818,0.0100000000000016,0.0200000000000102,1
+"test-app-vistributions.R","app-vistributions","H8: the binomial percentile caption is a true statement",4,0,FALSE,FALSE,0,0.20999999999998,0.0699999999999985,0.259999999999991,4
+"test-app-vistributions.R","app-vistributions","H8: the upper-tail binomial percentile caption is true",2,0,FALSE,FALSE,0,0.230000000000018,0.0200000000000014,0.300000000000011,2
+"test-app-vistributions.R","app-vistributions","M11: a reversed binomial interval is refused, not negative",2,0,FALSE,FALSE,0,0.22999999999999,0.0199999999999996,0.27000000000001,2
+"test-app-vistributions.R","app-vistributions","M12: a chi-square df below the UI minimum is refused",3,0,FALSE,FALSE,0,0.789999999999992,0.00999999999999979,0.839999999999975,3
+"test-app-vistributions.R","app-vistributions","the default inputs print the base R probability",5,0,FALSE,FALSE,0,2.13,0.130000000000001,2.28,5
+"test-app-vistributions.R","app-vistributions","the default percentile captions are true statements",12,0,FALSE,FALSE,0,1.94,0.0899999999999999,2.18000000000001,12
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the ggplot2 pie slices are the table counts",5,0,FALSE,FALSE,0,0.230000000000018,0.0400000000000009,0.269999999999982,5
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the ggplot2 scatter maps the selected variables",7,0,FALSE,FALSE,0,0.319999999999993,0.0299999999999994,0.340000000000003,7
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the ggplot2 line draws every selected column",4,0,FALSE,FALSE,0,0.280000000000001,0.0199999999999996,0.310000000000002,4
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the visualizer scatter renders without a factor column",4,0,FALSE,FALSE,1,17.07,0.620000000000001,18.63,3
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the visualizer pie asks for a factor variable",1,0,FALSE,FALSE,0,16.86,0.879999999999999,18.99,1
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the visualizer bar tabs ask for two different variables",2,0,FALSE,FALSE,0,14.92,0.810000000000002,16.91,2
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the HSB sample button works without attaching xplorerr",2,0,FALSE,FALSE,0,9.78,0.879999999999999,11.36,2
+"test-app-visualizer-ggplot.R","app-visualizer-ggplot","the Transform step converts Date with the id the UI creates",28,0,FALSE,FALSE,0,15.09,2.15,18.4,28
+"test-app-visualizer-output.R","app-visualizer-output","frequency table counts every value once, including bin edges",6,0,FALSE,FALSE,0,0.310000000000002,0.0100000000000016,0.46999999999997,6
+"test-app-visualizer-output.R","app-visualizer-output","highcharter bar and pie show the table counts",4,0,FALSE,FALSE,0,0.0900000000000034,0,0.0800000000000409,4
+"test-app-visualizer-output.R","app-visualizer-output","two-variable highcharter bar plots the columns, not the rows",4,0,FALSE,FALSE,0,0.110000000000014,0.0300000000000011,0.139999999999986,4
+"test-app-visualizer-output.R","app-visualizer-output","highcharter line labels are enabled when asked",1,0,FALSE,FALSE,0,0.0199999999999818,0.0499999999999972,0.0500000000000114,1
+"test-app-visualizer-output.R","app-visualizer-output","highcharter scatter fit line follows the points",6,0,FALSE,FALSE,0,0.110000000000014,0.0200000000000031,0.150000000000034,6
+"test-app-visualizer-output.R","app-visualizer-output","histogram y limit fits the tallest bar",4,0,FALSE,FALSE,0,0.039999999999992,0.0199999999999996,0.0600000000000023,4
+"test-app-visualizer-output.R","app-visualizer-output","the visualizer app renders the histogram limit and the sample tabs",10,0,FALSE,FALSE,0,13.09,0.920000000000002,14.79,10
+"test-app-xplfx3-findings.R","app-xplfx3-findings","H1: OLS Submit refits on the current training data",5,0,FALSE,FALSE,0,0.120000000000005,0.0199999999999996,0.139999999999986,5
+"test-app-xplfx3-findings.R","app-xplfx3-findings","H2: logistic Submit refits on the current training data",8,0,FALSE,FALSE,4,0.280000000000001,0,0.310000000000002,4
+"test-app-xplfx3-findings.R","app-xplfx3-findings","H3: visualizer Date filters compare dates, for every operator",5,0,FALSE,FALSE,0,0.490000000000009,0.0399999999999991,0.519999999999982,5
+"test-app-xplfx3-findings.R","app-xplfx3-findings","H4: visualizer factor filters accept an ordinary label",2,0,FALSE,FALSE,0,0.159999999999997,0,0.149999999999977,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","H5: base grouped boxplot Generate works without a partition",2,0,FALSE,FALSE,0,0.509999999999991,0.0800000000000018,0.590000000000032,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","H6: multi-line Y range includes a selected Y that is also X",1,0,FALSE,FALSE,0,0.580000000000013,0.0399999999999991,0.639999999999986,1
+"test-app-xplfx3-findings.R","app-xplfx3-findings","H7: histogram Y limit follows the interval convention",4,0,FALSE,FALSE,0,0.0300000000000011,0.0199999999999996,0.0400000000000205,4
+"test-app-xplfx3-findings.R","app-xplfx3-findings","E1: a constant ANOVA response is rejected before inferr",2,0,FALSE,FALSE,0,0.0600000000000023,0.0300000000000011,0.110000000000014,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","M1: OLS and visualizer default Transform keep POSIXct and logical",8,0,FALSE,FALSE,0,0.20999999999998,0.0199999999999996,0.21999999999997,8
+"test-app-xplfx3-findings.R","app-xplfx3-findings","M2: axis ranges ignore NA rows in the plotted columns",7,0,FALSE,FALSE,1,1.48999999999998,0.0700000000000003,1.61000000000001,6
+"test-app-xplfx3-findings.R","app-xplfx3-findings","M3: grouped ggplot lines map aesthetic columns, not constants",2,0,FALSE,FALSE,0,0.140000000000015,0,0.120000000000005,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","M4: invalid RFM scores show validation, not a dead session",4,0,FALSE,FALSE,0,3.97999999999999,0.18,4.39999999999998,4
+"test-app-xplfx3-findings.R","app-xplfx3-findings","M5: empty Group Summary selection shows a validation message",2,0,FALSE,FALSE,0,0.340000000000003,0.0599999999999987,0.430000000000007,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","M6: grouped Levene rejects a one-level factor with a message",2,0,FALSE,FALSE,0,0.0799999999999841,0.0300000000000011,0.120000000000005,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","M7: Plotly fit line uses the same complete rows as the points",3,0,FALSE,FALSE,1,0.0999999999999943,0,0.129999999999995,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","L1: line titles and axis labels use the gline inputs",5,0,FALSE,FALSE,0,0.370000000000005,0.0199999999999996,0.420000000000016,5
+"test-app-xplfx3-findings.R","app-xplfx3-findings","L2: Cook's D text output shows the largest diagnostic values",2,0,FALSE,FALSE,0,0.829999999999984,0.0899999999999999,0.95999999999998,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","L3: the transform helper uses each app's rename ids",6,0,FALSE,FALSE,0,1.66000000000003,0.0599999999999987,1.73000000000002,6
+"test-app-xplfx3-findings.R","app-xplfx3-findings","L4: OLS Bartlett choices do not use deprecated tibble calls",2,0,FALSE,FALSE,0,0.240000000000009,0.0500000000000007,0.28000000000003,2
+"test-app-xplfx3-findings.R","app-xplfx3-findings","L5: the influence panel UI ends with a newline",2,0,FALSE,FALSE,0,0.0299999999999727,0,0.0299999999999727,2
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N1 H7: drawn histogram counts and density agree with string interval controls",16,0,FALSE,FALSE,0,2.21000000000004,0.300000000000001,2.61000000000001,16
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N2: every OLS model tab accepts function terms in new and previous models",448,0,FALSE,FALSE,8,342.1,17.92,398.83,440
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N2: OLS regression supports transformed response, polynomial and factor terms",12,0,FALSE,FALSE,0,0.470000000000027,0.0799999999999983,0.629999999999995,12
+"test-app-xplfx4-findings.R","app-xplfx4-findings","Fresh FV4: a submitted OLS function-term fit retains its training data",5,0,FALSE,FALSE,0,0.180000000000064,0.0200000000000031,0.299999999999955,5
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N6 NOT A BUG: formula expressions run in the user's R session",2,0,FALSE,FALSE,0,0.120000000000005,0.00999999999999801,0.149999999999977,2
+"test-app-xplfx4-findings.R","app-xplfx4-findings","Fresh FV1: added-variable plot validates a single-predictor model",1,0,FALSE,FALSE,0,0.220000000000027,0.0200000000000031,0.330000000000041,1
+"test-app-xplfx4-findings.R","app-xplfx4-findings","Fresh FV2: lack-of-fit tab validates a multiple-predictor model",1,0,FALSE,FALSE,0,0.349999999999909,0.0300000000000011,0.519999999999982,1
+"test-app-xplfx4-findings.R","app-xplfx4-findings","Fresh FL1: line tabs use the requested subtitle and title colour",3,0,FALSE,FALSE,0,3.08000000000004,0.0599999999999952,4.21999999999991,3
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N3: box axes default to the data minimum and preserve box statistics when zoomed",8,0,FALSE,FALSE,0,7.57000000000005,0.329999999999998,11.33,8
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N3: line axes retain negative observations and use the data minimum",2,0,FALSE,FALSE,0,1.13,0.0300000000000011,1.75,2
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F1 N4: visualize rejects non-numeric filter text and preserves rows",7,0,FALSE,FALSE,0,0.240000000000009,0.0600000000000023,0.3900000000001,7
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F2 N4: visualize validates malformed Dates without destroying the session",7,0,FALSE,FALSE,0,0.229999999999905,0.0799999999999983,0.439999999999941,7
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F2 N4: visualize uses the POSIXct column time zone and validates invalid text",5,0,FALSE,FALSE,0,0.25,0.00999999999999801,0.410000000000082,5
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F1 N4: descriptr rejects non-numeric filter text and preserves rows",7,0,FALSE,FALSE,0,0.190000000000055,0.0899999999999963,0.399999999999977,7
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F2 N4: descriptr validates malformed Dates without destroying the session",7,0,FALSE,FALSE,0,0.25,0.0500000000000043,0.310000000000059,7
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F2 N4: descriptr uses the POSIXct column time zone and validates invalid text",5,0,FALSE,FALSE,0,0.230000000000018,0.00999999999999801,0.519999999999982,5
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F3 E1: ANOVA removes missing pairs before checking response and groups",2,0,FALSE,FALSE,0,0.149999999999977,0.019999999999996,0.269999999999982,2
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F4: RFM transaction and Customer II validate missing or unsupported dates and recover",16,0,FALSE,FALSE,0,8.35000000000002,0.25,13.3000000000001,16
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N5: invalid RFM resubmission clears score and all three plots",13,0,FALSE,FALSE,0,11.0600000000001,0.440000000000005,14.24,13
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F5 M2: grouped line ranges omit missing values and axes render",7,0,FALSE,FALSE,4,2.63,0.149999999999999,3.26999999999998,3
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F6 M6: Levene counts observed groups only among complete pairs",1,0,FALSE,FALSE,0,0.0699999999999363,0,0.169999999999959,1
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F7: base grouped box custom labels correspond to the observed boxes",3,0,FALSE,FALSE,0,1,0.0700000000000003,1.44000000000005,3
+"test-app-xplfx4-findings.R","app-xplfx4-findings","F8: Plotly fit validates zero and one complete pair and recovers",5,0,FALSE,FALSE,0,1.28000000000009,0.0700000000000003,1.63999999999999,5
+"test-app-xplfx4-findings.R","app-xplfx4-findings","Fresh FV3: Highcharter validates empty pairs and fits only when requested",4,0,FALSE,FALSE,0,0.360000000000014,0.0399999999999991,0.470000000000027,4
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N7: grouped line Size maps the factor selected by the real UI",1,0,FALSE,FALSE,0,1.48000000000002,0.0600000000000023,1.77999999999997,1
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N8: multi-value filter operator leaves the session and data intact",2,0,FALSE,FALSE,0,0.25,0.00999999999999801,0.279999999999973,2
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N9: empty Group Summary shows only the relevant validation message",1,0,FALSE,FALSE,0,0.17999999999995,0,0.200000000000045,1
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N9: an empty RFM ID shows only the relevant validation message",1,0,FALSE,FALSE,0,0.340000000000032,0,0.370000000000005,1
+"test-app-xplfx4-findings.R","app-xplfx4-findings","N10: all missing line Y values show validation in range controls",5,0,FALSE,FALSE,3,2.04999999999995,0.210000000000001,2.58000000000004,2
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X1: every histogram output scales to its own drawn bars",834,0,FALSE,FALSE,18,20.1099999999999,4.72,28.3100000000001,816
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ log(age) + duration previous FALSE test FALSE",17,0,FALSE,FALSE,0,4.2600000000001,0.109999999999999,4.40999999999997,17
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ log(age) + duration previous FALSE test TRUE",17,0,FALSE,FALSE,0,3.77999999999997,0.240000000000002,4.21000000000004,17
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ log(age) + duration previous TRUE test FALSE",19,0,FALSE,FALSE,0,3.64999999999998,0.210000000000001,3.95999999999992,19
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ log(age) + duration previous TRUE test TRUE",18,0,FALSE,FALSE,0,3.73000000000002,0.200000000000003,3.99000000000001,18
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ age + factor(housing) previous FALSE test FALSE",17,0,FALSE,FALSE,0,4.26999999999998,0.280000000000001,4.73000000000002,17
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ age + factor(housing) previous FALSE test TRUE",17,0,FALSE,FALSE,0,4,0.289999999999999,4.33000000000004,17
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ age + factor(housing) previous TRUE test FALSE",19,0,FALSE,FALSE,0,3.79999999999995,0.18,4.09000000000003,19
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X2: six logistic validation tabs y ~ age + factor(housing) previous TRUE test TRUE",18,0,FALSE,FALSE,0,4.04000000000008,0.219999999999999,4.41999999999996,18
+"test-app-xplfx5-findings.R","app-xplfx5-findings","X3: residual vs regressor uses retained rows after data edits",10,0,FALSE,FALSE,0,2.23000000000002,0.109999999999999,2.36000000000001,10
+"test-app-xplfx5-findings.R","app-xplfx5-findings","Fresh F2: zero custom bar widths use the default width and correct counts",6,0,FALSE,FALSE,0,1.20999999999992,0.0800000000000054,1.33000000000004,6
+"test-app-xplfx5-findings.R","app-xplfx5-findings","R1: supported BP function terms match olsrr and unsupported combinations validate",10,0,FALSE,FALSE,0,0.659999999999968,0.0899999999999963,0.799999999999955,10
+"test-apps.R","apps","all seven apps ship with a ui and a server",21,0,FALSE,FALSE,0,0.169999999999959,0.100000000000001,0.240000000000009,21
+"test-apps.R","apps","the launchers are exported",7,0,FALSE,FALSE,0,0,0.0700000000000003,0.0800000000000409,7
+"test-apps.R","apps","the bundled data sets are available",4,0,FALSE,FALSE,0,0.0300000000000864,0.019999999999996,0.0399999999999636,4
+"test-compiled-helpers.R","compiled-helpers","xpl_nsignC counts sign changes",3,0,FALSE,FALSE,0,0,0.0300000000000011,0.0499999999999545,3
+"test-compiled-helpers.R","compiled-helpers","xpl_gvar repeats each index the requested number of times",1,0,FALSE,FALSE,0,0.0199999999999818,0,0.0299999999999727,1
+"test-package.R","package","check_suggests errors with a list and never offers to install",6,0,FALSE,FALSE,0,0.07000000000005,0.00999999999999801,0.0900000000000318,6
+"test-package.R","package",".onAttach does no network work and does not prompt",5,0,FALSE,FALSE,0,0.0499999999999545,0.019999999999996,0.0600000000000591,5
+"test-package.R","package","compiled helpers reject mismatched input",3,0,FALSE,FALSE,0,0.0199999999999818,0.0200000000000031,0.0499999999999545,3
+"test-package.R","package","DESCRIPTION declares every package the apps load",1,0,FALSE,FALSE,0,0.530000000000086,0.289999999999999,0.840000000000032,1
+"test-package.R","package","each launcher checks exactly the packages its app loads",7,0,FALSE,FALSE,0,0.25,0.170000000000002,0.419999999999959,7

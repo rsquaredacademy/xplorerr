@@ -38,7 +38,7 @@ histly <- function(data = NULL, y = NULL, hist_orient = 'v',
                       annotate_size = 14, annotate_col = 'red') {
   
   y1 <- data %>%
-    select_(y) %>%
+    dplyr::select(dplyr::all_of(y)) %>%
     unlist()
   
 

@@ -17,20 +17,35 @@ ggline2 <- function(data, x, columns, groups, cols = NULL,
                    add_text = FALSE, xloc = NA, yloc = NA, 
                    label = NA, tex_color = NA, tex_size = NA) {
   
-  p <- ggplot(data)
-  
-  p <- p +
-    geom_line(aes(x = .data[[x]], y = .data[[columns]], group = .data[[groups]],
-                        color = cols, linetype = ltypes, 
-                        linewidth = sizes))
+  is_col <- function(v) {
+    length(v) == 1 && is.character(v) && nzchar(v) && v %in% names(data)
+  }
+
+  p <- ggplot(data, mapping = aes(x = .data[[x]], y = .data[[columns]],
+    group = .data[[groups]]))
+
+  # map the selected aesthetic columns as columns, not as constant strings
+  if (is_col(cols)) p <- p + aes(colour = .data[[cols]])
+  if (is_col(ltypes)) p <- p + aes(linetype = .data[[ltypes]])
+
+  size_col <- is_col(sizes)
+  if (size_col) {
+    p <- p + aes(linewidth = .data[[sizes]]) + geom_line()
+    if (!is.numeric(data[[sizes]])) {
+      lev <- levels(as.factor(data[[sizes]]))
+      p <- p + scale_linewidth_manual(values = setNames(seq(0.5, 2, length.out = length(lev)), lev))
+    }
+  } else {
+    p <- p + geom_line(linewidth = if (is.numeric(sizes) && length(sizes) == 1) sizes else 1)
+  }
   
   
   if (yaxlimit) {
-    p <- p + ylim(y1, y2)
+    p <- p + coord_cartesian(ylim = c(y1, y2))
     p
   }
   
-  p <- p + ggtitle(title) + xlab(xlab) + ylab(ylab) +
+  p <- p + ggtitle(title, subtitle = sub) + xlab(xlab) + ylab(ylab) +
     theme(
       plot.title = element_text(color = title_col, family = title_fam,
                                 face = title_face, size = title_size, hjust = title_hjust,

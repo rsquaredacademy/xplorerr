@@ -105,7 +105,7 @@ tabPanel("Home", value = "tab_analyze_home",
 			),
 			column(6, align = 'center',
 				h4('Data Visualization'),
-				p('Visualize data using ggplot2, rbokeh, plotly and highcharts.')
+				p('Visualize data using ggplot2, plotly and highcharts.')
 			),
 			column(2, align = 'left',
 				br(),

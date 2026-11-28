@@ -3,11 +3,11 @@ library(highcharter)
 highline <- function(data, x, columns, add_labels = FALSE) {
   
   x <- data %>%
-    select_(x) %>%
+    dplyr::select(dplyr::all_of(x)) %>%
     pull(1)
-  
+
   column <- data %>%
-    select(columns)
+    dplyr::select(dplyr::all_of(columns))
   
   n <- column %>% ncol() %>% seq_len()
   
@@ -22,10 +22,10 @@ highline <- function(data, x, columns, add_labels = FALSE) {
   }
   
   if (add_labels) {
-    h %>%
+    h <- h %>%
       hc_plotOptions(line = list(dataLabels = list(enabled = TRUE)))
   }
-  
+
   h
   
 }

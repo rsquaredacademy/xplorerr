@@ -56,7 +56,7 @@ final_sel <- reactiveValues(a = NULL)
 
 finalsel <- eventReactive(input$submit_dply_selvar, {
 	k <- final() %>%
-		select(input$dplyr_selvar)
+		dplyr::select(dplyr::all_of(input$dplyr_selvar))
 	k
 })
 

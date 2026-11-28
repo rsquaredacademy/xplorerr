@@ -1,0 +1,599 @@
+probe,app,tab,option,status,note
+fresh-visualize.csv,visualize,bar,sample ubar_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,sample ubar_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,sample ubar_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,sample ubar_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,sample ubar_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,sample ubar_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,sample selected frequency input,OK,values equal base R
+fresh-visualize.csv,visualize,bar2,sample bbar_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,sample bbar_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,sample bbar_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,sample bbar_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,sample bbar_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,sample bbar_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,sample drawn contingency counts,OK,values equal base R
+fresh-visualize.csv,visualize,box,sample ubox_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,sample ubox_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,sample ubox_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,sample ubox_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,sample ubox_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,sample box observations,OK,values equal base R
+fresh-visualize.csv,visualize,box2,sample bbox_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,sample bbox_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,sample bbox_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,sample bbox_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,sample bbox_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,sample bbox_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,sample grouped box labels,OK,values equal base R
+fresh-visualize.csv,visualize,box2,sample grouped box observations,OK,values equal base R
+fresh-visualize.csv,visualize,hist,sample hist_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,sample hist_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,sample hist_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,sample hist_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,sample hist_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,sample hist_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,sample hist_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,sample histogram observations,OK,values equal base R
+fresh-visualize.csv,visualize,line,sample line_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,sample line X,OK,values equal base R
+fresh-visualize.csv,visualize,line,sample line Y,OK,values equal base R
+fresh-visualize.csv,visualize,pie,sample pie_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,sample pie_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,sample pie_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,sample pie_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,sample pie counts,OK,values equal base R
+fresh-visualize.csv,visualize,pie3d,sample pie3_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,sample pie3_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,sample pie3_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,sample pie3_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,sample pie3_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,sample pie3_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,sample 3D pie counts,OK,values equal base R
+fresh-visualize.csv,visualize,scatter,sample scatter_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,sample scatter_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,sample scatter_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,sample scatter_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,sample scatter_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,sample scatter_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,sample scatter X,OK,values equal base R
+fresh-visualize.csv,visualize,scatter,sample scatter Y,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_1 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_2 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_3 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_4 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_5 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,sample gbar_plot_6 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_2 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_3 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_4 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_5 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,sample gbar2_plot_6 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_1 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_2 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_3 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_4 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_5 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_6 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_7 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,sample gbox_plot_8 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_1 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_2 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_3 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_4 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_5 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_6 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_7 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,sample gbox2_plot_8 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_1 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_2 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_3 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_4 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_5 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,sample ghist_plot_6 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,gline,sample gline_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,sample gline_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,sample gline_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,sample gline_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,sample gline_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,sample gline_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,sample gline_plot_1 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,sample gline_plot_3 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,sample gline_plot_4 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,sample gline_plot_5 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,sample gline_plot_6 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,sample gline_plot_7 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_1 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_2 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_3 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_4 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_5 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_6 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,sample gline2_plot_7 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_1 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_2 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_3 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_4 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_5 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_6 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_7 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,sample gscatter_plot_8 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gpie,sample gpie_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gpie,sample gpie_plot_1 counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_1,sample barly1_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_1,sample hibar1_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_1,sample barly1_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_1,sample hibar1_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_2,sample barly2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_2,sample hibar2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_2,sample barly2_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_2,sample hibar2_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,box_plot_1,sample boxly1_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box_plot_1,sample boxly1_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,box_plot_2,sample boxly2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box_plot_2,sample hibox2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box_plot_2,sample boxly2_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,hist_prh,sample histly_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist_prh,sample hihist_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist_prh,sample histly_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,line_prh,sample linely_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line_prh,sample hiline_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line_prh,sample linely_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,pie_prh,sample piely_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie_prh,sample hipie_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie_prh,sample hipie_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,pie_prh,sample piely_plot_1 slice counts,OK,values equal base R
+fresh-visualize.csv,visualize,scatter_prh,sample scatly_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter_prh,sample hiscat_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter_prh,sample hiscat_plot_1 scatter points,OK,values equal base R
+fresh-visualize.csv,visualize,scatter_prh,sample scatly_plot_1 scatter points,OK,values equal base R
+fresh-visualize.csv,visualize,bar,negative-reversed ubar_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,negative-reversed ubar_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,negative-reversed ubar_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,negative-reversed ubar_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,negative-reversed ubar_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,negative-reversed ubar_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar,negative-reversed selected frequency input,OK,values equal base R
+fresh-visualize.csv,visualize,bar2,negative-reversed bbar_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,negative-reversed bbar_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,negative-reversed bbar_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,negative-reversed bbar_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,negative-reversed bbar_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,negative-reversed bbar_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar2,negative-reversed drawn contingency counts,OK,values equal base R
+fresh-visualize.csv,visualize,box,negative-reversed ubox_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,negative-reversed ubox_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,negative-reversed ubox_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,negative-reversed ubox_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,negative-reversed ubox_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box,negative-reversed box observations,OK,values equal base R
+fresh-visualize.csv,visualize,box2,negative-reversed bbox_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,negative-reversed bbox_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,negative-reversed bbox_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,negative-reversed bbox_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,negative-reversed bbox_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,negative-reversed bbox_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box2,negative-reversed grouped box labels,OK,values equal base R
+fresh-visualize.csv,visualize,box2,negative-reversed grouped box observations,OK,values equal base R
+fresh-visualize.csv,visualize,hist,negative-reversed hist_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,negative-reversed hist_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,negative-reversed hist_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,negative-reversed hist_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,negative-reversed hist_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,negative-reversed hist_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,negative-reversed hist_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist,negative-reversed histogram observations,OK,values equal base R
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line,negative-reversed line X,OK,values equal base R
+fresh-visualize.csv,visualize,line,negative-reversed line Y,OK,values equal base R
+fresh-visualize.csv,visualize,pie,negative-reversed pie_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,negative-reversed pie_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,negative-reversed pie_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,negative-reversed pie_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie,negative-reversed pie counts,OK,values equal base R
+fresh-visualize.csv,visualize,pie3d,negative-reversed pie3_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,negative-reversed pie3_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,negative-reversed pie3_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,negative-reversed pie3_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,negative-reversed pie3_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,negative-reversed pie3_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie3d,negative-reversed 3D pie counts,OK,values equal base R
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter_plot_final,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter X,OK,values equal base R
+fresh-visualize.csv,visualize,scatter,negative-reversed scatter Y,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_1 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_2 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_3 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_4 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_5 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar,negative-reversed gbar_plot_6 counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_2 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_3 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_4 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_5 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbar2,negative-reversed gbar2_plot_6 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_1 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_2 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_3 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_4 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_5 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_6 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_7 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox,negative-reversed gbox_plot_8 median,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_1 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_2 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_3 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_4 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_5 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_6 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_7 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,gbox2,negative-reversed gbox2_plot_8 group medians,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_1 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_2 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_3 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_4 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_5 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,ghist,negative-reversed ghist_plot_6 total bins,OK,values equal base R
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_1 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_3 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_4 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_5 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_6 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline,negative-reversed gline_plot_7 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_1 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_2 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_3 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_4 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_5 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_6 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gline2,negative-reversed gline2_plot_7 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_2,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_3,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_4,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_5,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_6,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_7,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_8,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_1 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_2 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_3 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_4 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_5 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_6 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_7 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gscatter,negative-reversed gscatter_plot_8 Y observations,OK,values equal base R
+fresh-visualize.csv,visualize,gpie,negative-reversed gpie_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,gpie,negative-reversed gpie_plot_1 counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_1,negative-reversed barly1_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_1,negative-reversed hibar1_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_1,negative-reversed barly1_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_1,negative-reversed hibar1_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_2,negative-reversed barly2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_2,negative-reversed hibar2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,bar_plot_2,negative-reversed barly2_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,bar_plot_2,negative-reversed hibar2_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,box_plot_1,negative-reversed boxly1_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box_plot_1,negative-reversed boxly1_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,box_plot_2,negative-reversed boxly2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box_plot_2,negative-reversed hibox2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,box_plot_2,negative-reversed boxly2_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,hist_prh,negative-reversed histly_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist_prh,negative-reversed hihist_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,hist_prh,negative-reversed histly_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,line_prh,negative-reversed linely_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line_prh,negative-reversed hiline_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,line_prh,negative-reversed linely_plot_1 observations,OK,values equal base R
+fresh-visualize.csv,visualize,pie_prh,negative-reversed piely_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie_prh,negative-reversed hipie_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,pie_prh,negative-reversed hipie_plot_1 total counts,OK,values equal base R
+fresh-visualize.csv,visualize,pie_prh,negative-reversed piely_plot_1 slice counts,OK,values equal base R
+fresh-visualize.csv,visualize,scatter_prh,negative-reversed scatly_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter_prh,negative-reversed hiscat_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize.csv,visualize,scatter_prh,negative-reversed hiscat_plot_1 scatter points,OK,values equal base R
+fresh-visualize.csv,visualize,scatter_prh,negative-reversed scatly_plot_1 scatter points,OK,values equal base R
+fresh-visualize-extra.csv,visualize,box_plot_2,sample boxly2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,box_plot_2,sample hibox2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,box_plot_2,sample boxly2_plot_1 observations,OK,values equal base R
+fresh-visualize-extra.csv,visualize,box_plot_2,sample hibox2_plot_1 group medians,OK,values equal base R
+fresh-visualize-extra.csv,visualize,hist_prh,sample histly_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,hist_prh,sample hihist_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,hist_prh,sample hihist_plot_1 histogram total,OK,values equal base R
+fresh-visualize-extra.csv,visualize,hist_prh,sample histly_plot_1 observations,OK,values equal base R
+fresh-visualize-extra.csv,visualize,line_prh,sample linely_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,line_prh,sample hiline_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,line_prh,sample hiline_plot_1 line values,OK,values equal base R
+fresh-visualize-extra.csv,visualize,line_prh,sample linely_plot_1 observations,OK,values equal base R
+fresh-visualize-extra.csv,visualize,box_plot_2,negative-reversed boxly2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,box_plot_2,negative-reversed hibox2_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,box_plot_2,negative-reversed boxly2_plot_1 observations,OK,values equal base R
+fresh-visualize-extra.csv,visualize,box_plot_2,negative-reversed hibox2_plot_1 group medians,OK,values equal base R
+fresh-visualize-extra.csv,visualize,hist_prh,negative-reversed histly_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,hist_prh,negative-reversed hihist_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,hist_prh,negative-reversed hihist_plot_1 histogram total,OK,values equal base R
+fresh-visualize-extra.csv,visualize,hist_prh,negative-reversed histly_plot_1 observations,OK,values equal base R
+fresh-visualize-extra.csv,visualize,line_prh,negative-reversed linely_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,line_prh,negative-reversed hiline_plot_1,RENDERED,numeric comparisons recorded separately
+fresh-visualize-extra.csv,visualize,line_prh,negative-reversed hiline_plot_1 line values,OK,values equal base R
+fresh-visualize-extra.csv,visualize,line_prh,negative-reversed linely_plot_1 observations,OK,values equal base R
+fresh-blorr.csv,blorr,regression,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ log(age) + duration FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration infl FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration lev FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration fit FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration dfbetas FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ log(age) + duration TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration infl TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration lev TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration fit TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration dfbetas TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple model fit,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ log(age) + duration be,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ log(age) + duration fe,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ log(age) + duration se,OK,values equal direct engine
+fresh-blorr.csv,blorr,bivariate,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,WoE,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple WoE,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,segmentation,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,two-way segmentation,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,regression,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ age + factor(housing) FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) infl FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) lev FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) fit FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) dfbetas FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ age + factor(housing) TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) infl TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) lev TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) fit TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) dfbetas TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple model fit,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ age + factor(housing) be,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ age + factor(housing) fe,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ age + factor(housing) se,OK,values equal direct engine
+fresh-blorr.csv,blorr,bivariate,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,WoE,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple WoE,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,segmentation,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,two-way segmentation,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,regression,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ log(age) + duration FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration infl FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration lev FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration fit FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration dfbetas FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ log(age) + duration TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration infl TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration lev TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration fit TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ log(age) + duration dfbetas TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple model fit,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ log(age) + duration be,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ log(age) + duration fe,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ log(age) + duration se,OK,values equal direct engine
+fresh-blorr.csv,blorr,bivariate,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,WoE,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple WoE,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,segmentation,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,two-way segmentation,y ~ log(age) + duration,OK,values equal direct engine
+fresh-blorr.csv,blorr,regression,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ age + factor(housing) FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) infl FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) lev FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) fit FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) dfbetas FALSE,OK,values equal direct engine
+fresh-blorr.csv,blorr,model fit,y ~ age + factor(housing) TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) infl TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) lev TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) fit TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,diagnostics,y ~ age + factor(housing) dfbetas TRUE,OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple model fit,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ age + factor(housing) be,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ age + factor(housing) fe,OK,values equal direct engine
+fresh-blorr.csv,blorr,variable selection,y ~ age + factor(housing) se,OK,values equal direct engine
+fresh-blorr.csv,blorr,bivariate,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,WoE,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,multiple WoE,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,segmentation,y ~ age + factor(housing),OK,values equal direct engine
+fresh-blorr.csv,blorr,two-way segmentation,y ~ age + factor(housing),OK,values equal direct engine
+fresh-data.csv,olsrr,upload,csv,OK,values equal reference
+fresh-data.csv,olsrr,upload,xls,OK,values equal reference
+fresh-data.csv,olsrr,upload,xlsx,OK,values equal reference
+fresh-data.csv,olsrr,upload,json,OK,values equal reference
+fresh-data.csv,olsrr,upload,sas7bdat,OK,values equal reference
+fresh-data.csv,olsrr,upload,sav,OK,values equal reference
+fresh-data.csv,olsrr,upload,dta,OK,values equal reference
+fresh-data.csv,olsrr,upload,rds,OK,values equal reference
+fresh-data.csv,olsrr,sample data,mtcars,OK,values equal reference
+fresh-data.csv,olsrr,sample data,iris,OK,values equal reference
+fresh-data.csv,olsrr,transform,retain types 9,OK,values equal reference
+fresh-data.csv,olsrr,select,no subset 9,OK,values equal reference
+fresh-data.csv,olsrr,filter,mpg > 20 9,OK,values equal reference
+fresh-data.csv,olsrr,screen,summary 9,OK,values equal reference
+fresh-data.csv,olsrr,sample,no sample 9,OK,values equal reference
+fresh-data.csv,olsrr,partition,no split 9,OK,values equal reference
+fresh-data.csv,olsrr,sample,50% 9,OK,values equal reference
+fresh-data.csv,olsrr,sample,10 observations 9,OK,values equal reference
+fresh-data.csv,olsrr,partition,70% 9,OK,values equal reference
+fresh-data.csv,olsrr,view,table 9,OK,values equal reference
+fresh-data.csv,olsrr,transform,retain types 10,OK,values equal reference
+fresh-data.csv,olsrr,select,no subset 10,OK,values equal reference
+fresh-data.csv,olsrr,filter,mpg > 20 10,OK,values equal reference
+fresh-data.csv,olsrr,screen,summary 10,OK,values equal reference
+fresh-data.csv,olsrr,sample,no sample 10,OK,values equal reference
+fresh-data.csv,olsrr,partition,no split 10,OK,values equal reference
+fresh-data.csv,olsrr,sample,50% 10,OK,values equal reference
+fresh-data.csv,olsrr,sample,10 observations 10,OK,values equal reference
+fresh-data.csv,olsrr,partition,70% 10,OK,values equal reference
+fresh-data.csv,olsrr,view,table 10,OK,values equal reference
+fresh-data.csv,blorr,upload,csv,OK,values equal reference
+fresh-data.csv,blorr,upload,xls,OK,values equal reference
+fresh-data.csv,blorr,upload,xlsx,OK,values equal reference
+fresh-data.csv,blorr,upload,json,OK,values equal reference
+fresh-data.csv,blorr,upload,sas7bdat,OK,values equal reference
+fresh-data.csv,blorr,upload,sav,OK,values equal reference
+fresh-data.csv,blorr,upload,dta,OK,values equal reference
+fresh-data.csv,blorr,upload,rds,OK,values equal reference
+fresh-data.csv,blorr,sample data,mtcars,OK,values equal reference
+fresh-data.csv,blorr,sample data,iris,OK,values equal reference
+fresh-data.csv,blorr,transform,retain types 9,OK,values equal reference
+fresh-data.csv,blorr,select,no subset 9,OK,values equal reference
+fresh-data.csv,blorr,filter,mpg > 20 9,OK,values equal reference
+fresh-data.csv,blorr,screen,summary 9,OK,values equal reference
+fresh-data.csv,blorr,sample,no sample 9,OK,values equal reference
+fresh-data.csv,blorr,partition,no split 9,OK,values equal reference
+fresh-data.csv,blorr,sample,50% 9,OK,values equal reference
+fresh-data.csv,blorr,sample,10 observations 9,OK,values equal reference
+fresh-data.csv,blorr,partition,70% 9,OK,values equal reference
+fresh-data.csv,blorr,view,table 9,OK,values equal reference
+fresh-data.csv,blorr,transform,retain types 10,OK,values equal reference
+fresh-data.csv,blorr,select,no subset 10,OK,values equal reference
+fresh-data.csv,blorr,filter,mpg > 20 10,OK,values equal reference
+fresh-data.csv,blorr,screen,summary 10,OK,values equal reference
+fresh-data.csv,blorr,sample,no sample 10,OK,values equal reference
+fresh-data.csv,blorr,partition,no split 10,OK,values equal reference
+fresh-data.csv,blorr,sample,50% 10,OK,values equal reference
+fresh-data.csv,blorr,sample,10 observations 10,OK,values equal reference
+fresh-data.csv,blorr,partition,70% 10,OK,values equal reference
+fresh-data.csv,blorr,view,table 10,OK,values equal reference
+fresh-data.csv,visualize,upload,csv,OK,values equal reference
+fresh-data.csv,visualize,upload,xls,OK,values equal reference
+fresh-data.csv,visualize,upload,xlsx,OK,values equal reference
+fresh-data.csv,visualize,upload,json,OK,values equal reference
+fresh-data.csv,visualize,upload,sas7bdat,OK,values equal reference
+fresh-data.csv,visualize,upload,sav,OK,values equal reference
+fresh-data.csv,visualize,upload,dta,OK,values equal reference
+fresh-data.csv,visualize,upload,rds,OK,values equal reference
+fresh-data.csv,visualize,sample data,mtcars,OK,values equal reference
+fresh-data.csv,visualize,sample data,iris,OK,values equal reference
+fresh-data.csv,visualize,transform,retain types 9,OK,values equal reference
+fresh-data.csv,visualize,select,no subset 9,OK,values equal reference
+fresh-data.csv,visualize,filter,mpg > 20 9,OK,values equal reference
+fresh-data.csv,visualize,screen,summary 9,OK,values equal reference
+fresh-data.csv,visualize,view,retained rows 9,OK,values equal reference
+fresh-data.csv,visualize,view,table 9,OK,values equal reference
+fresh-data.csv,visualize,transform,retain types 10,OK,values equal reference
+fresh-data.csv,visualize,select,no subset 10,OK,values equal reference
+fresh-data.csv,visualize,filter,mpg > 20 10,OK,values equal reference
+fresh-data.csv,visualize,screen,summary 10,OK,values equal reference
+fresh-data.csv,visualize,view,retained rows 10,OK,values equal reference
+fresh-data.csv,visualize,view,table 10,OK,values equal reference

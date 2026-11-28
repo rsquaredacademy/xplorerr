@@ -49,6 +49,7 @@ tabPanel('Leverage Diagnostics', value = 'tab_diag_leverage',
     
     fluidRow(
         br(),
+        column(12, align = 'center', helpText('The delta deviance (DIFDEV) plot is available with blorr 0.3.3.')),
         column(12, align = 'center', plotOutput('lev_out', height = '1000px'))
     )
 

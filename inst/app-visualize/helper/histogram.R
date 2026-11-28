@@ -1,6 +1,15 @@
+# y axis limit: the tallest bar plus a little headroom, for the breaks and
+# the left/right interval convention actually used to draw the histogram
+hist_ylim <- function(x, breaks = "sturges", probability = FALSE, right = TRUE) {
+
+	if (is.null(right) || !length(right)) right <- TRUE
+	hh <- hist(x, breaks = breaks, plot = FALSE, right = isTRUE(as.logical(right)))
+	max(if (probability) hh$density else hh$counts) * 1.05
+
+}
+
 # histogram
-hist_plot <- function(x, bins, title = NA, xlab = NA, 
-	ylab = NA, ylimit = NULL, probability = FALSE, right = TRUE, 
+hist_plot <- function(x, bins, title = NA, xlab = NA, 	ylab = NA, ylimit = NULL, probability = FALSE, right = TRUE, 
 	axes = TRUE, labels = FALSE, 
 	col = NULL, border = 'black',
 	colmain = "black", colsub = "black", colaxis = "black",

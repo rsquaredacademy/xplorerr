@@ -148,11 +148,6 @@ ext_type <- reactive({
 # choosing sample data
 sampdata <- reactiveValues(s = NULL)
 
-observeEvent(input$german_data, {
-  data("GermanCredit")
-  sampdata$s <- GermanCredit
-})
-
 observeEvent(input$iris_data, {
   sampdata$s <- iris
 })
@@ -162,7 +157,7 @@ observeEvent(input$mtcars_data, {
 })
 
 observeEvent(input$hsb_data, {
-  sampdata$s <- hsb
+  sampdata$s <- xplorerr::hsb
 })
 
 observeEvent(input$mpg_data, {

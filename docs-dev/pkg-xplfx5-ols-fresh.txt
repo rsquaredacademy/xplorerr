@@ -1,0 +1,1202 @@
+heavy-slot: pkg-xplfx5 runs inside queue job pkg-xplfx5 (its slot is already counted)
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[4]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[4]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[4]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[4]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+[[1]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[2]]
+`geom_smooth()` using formula = 'y ~ x'
+
+[[3]]
+`geom_smooth()` using formula = 'y ~ x'
+
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+`geom_smooth()` using formula = 'y ~ x'
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+      x
+   1. +-global fx4_run(...)
+   2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   4. | \-shiny::testServer(...)
+   5. |   +-shiny:::withMockContext(...)
+   6. |   | +-shiny::isolate(...)
+   7. |   | | +-shiny::..stacktraceoff..(...)
+   8. |   | | \-ctx$run(...)
+   9. |   | |   +-promises::with_promise_domain(...)
+  10. |   | |   | \-domain$wrapSync(expr)
+  11. |   | |   +-shiny::withReactiveDomain(...)
+  12. |   | |   | \-promises::with_promise_domain(...)
+  13. |   | |   |   \-domain$wrapSync(expr)
+  14. |   | |   |     \-base::force(expr)
+  15. |   | |   +-shiny:::with_otel_span_context(...)
+  16. |   | |   | \-base::force(expr)
+  17. |   | |   +-shiny::captureStackTraces(...)
+  18. |   | |   | \-promises::with_promise_domain(...)
+  19. |   | |   |   \-domain$wrapSync(expr)
+  20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  21. |   | |   \-env$runWith(self, func)
+  22. |   | |     \-shiny (local) contextFunc()
+  23. |   | |       \-shiny::..stacktraceon..(expr)
+  24. |   | +-shiny::withReactiveDomain(...)
+  25. |   | | \-promises::with_promise_domain(...)
+  26. |   | |   \-domain$wrapSync(expr)
+  27. |   | |     \-base::force(expr)
+  28. |   | \-withr::with_options(...)
+  29. |   |   \-base::force(code)
+  30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+  31. +-base::do.call(session$setInputs, args)
+  32. \-shiny (local) `<fn>`(...)
+  33.   \-private$flush()
+  34.     \-shiny:::flushReact()
+  35.       \-.getReactiveEnvironment()$flush()
+  36.         \-ctx$executeFlushCallbacks()
+  37.           \-base::lapply(...)
+  38.             \-shiny (local) FUN(X[[i]], ...)
+  39.               \-shiny (local) flushCallback()
+  40.                 +-shiny:::hybrid_chain(...)
+  41.                 | \-shiny (local) do()
+  42.                 |   +-base::tryCatch(...)
+  43.                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  44.                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  45.                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  46.                 |   +-shiny::captureStackTraces(...)
+  47.                 |   | \-promises::with_promise_domain(...)
+  48.                 |   |   \-domain$wrapSync(expr)
+  49.                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  50.                 |   +-base::withVisible(force(expr))
+  51.                 |   \-base::force(expr)
+  52.                 +-shiny:::shinyCallingHandlers(run())
+  53.                 | +-base::withCallingHandlers(...)
+  54.                 | \-shiny::captureStackTraces(expr)
+  55.                 |   \-promises::with_promise_domain(...)
+  56.                 |     \-domain$wrapSync(expr)
+  57.                 |       \-base::withCallingHandlers(expr, error = doCaptureStack)
+  58.                 \-shiny (local) run()
+  59.                   \-ctx$run(.func)
+  60.                     +-promises::with_promise_domain(...)
+  61.                     | \-domain$wrapSync(expr)
+  62.                     +-shiny::withReactiveDomain(...)
+  63.                     | \-promises::with_promise_domain(...)
+  64.                     |   \-domain$wrapSync(expr)
+  65.                     |     \-base::force(expr)
+  66.                     +-shiny:::with_otel_span_context(...)
+  67.                     | \-base::force(expr)
+  68.                     +-shiny::captureStackTraces(...)
+  69.                     | \-promises::with_promise_domain(...)
+  70.                     |   \-domain$wrapSync(expr)
+  71.                     |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  72.                     \-env$runWith(self, func)
+  73.                       \-shiny (local) contextFunc()
+  74.                         +-shiny::..stacktraceon..(`<observer>`(...))
+  75.                         \-shiny (local) `<observer>`(...)
+  76.                           \-shiny::observe()
+  77.                             +-base::tryCatch(...)
+  78.                             | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  79.                             |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  80.                             |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  81.                             +-private$withCurrentOutput(name, func(self, name))
+  82.                             | \-promises::with_promise_domain(...)
+  83.                             |   \-domain$wrapSync(expr)
+  84.                             |     \-base::force(expr)
+  85.                             \-shiny (local) func(self, name)
+  86.                               +-shiny::..stacktraceoff..(if (is.null(formals(renderFunc))) renderFunc() else renderFunc(...))
+  87.                               \-shiny (local) renderFunc(...)
+  88.                                 +-shiny:::hybrid_chain(...)
+  89.                                 | \-shiny (local) do()
+  90.                                 |   +-base::tryCatch(...)
+  91.                                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  92.                                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  93.                                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  94.                                 |   +-shiny::captureStackTraces(...)
+  95.                                 |   | \-promises::with_promise_domain(...)
+  96.                                 |   |   \-domain$wrapSync(expr)
+  97.                                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  98.                                 |   +-base::withVisible(force(expr))
+  99.                                 |   \-base::force(expr)
+ 100.                                 +-promises::with_promise_domain(domain, ..stacktraceon..(func()))
+ 101.                                 | \-domain$wrapSync(expr)
+ 102.                                 |   \-base::force(expr)
+ 103.                                 +-shiny::..stacktraceon..(func())
+ 104.                                 \-shiny (local) func()
+ 105.                                   \-renderPrint()
+ 106.                                     +-base::print(d_resnorm_mod())
+ 107.                                     \-shiny (local) d_resnorm_mod()
+ 108.                                       +-shiny::..stacktraceoff..(self$.updateValue())
+ 109.                                       \-self$.updateValue()
+ 110.                                         \-ctx$run(...)
+ 111.                                           +-promises::with_promise_domain(...)
+ 112.                                           | \-domain$wrapSync(expr)
+ 113.                                           +-shiny::withReactiveDomain(...)
+ 114.                                           | \-promises::with_promise_domain(...)
+ 115.                                           |   \-domain$wrapSync(expr)
+ 116.                                           |     \-base::force(expr)
+ 117.                                           +-shiny:::with_otel_span_context(...)
+ 118.                                           | \-base::force(expr)
+ 119.                                           +-shiny::captureStackTraces(...)
+ 120.                                           | \-promises::with_promise_domain(...)
+ 121.                                           |   \-domain$wrapSync(expr)
+ 122.                                           |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 123.                                           \-env$runWith(self, func)
+ 124.                                             \-shiny (local) contextFunc()
+ 125.                                               +-base::withCallingHandlers(...)
+ 126.                                               +-base::withVisible(.func())
+ 127.                                               \-shiny (local) .func()
+ 128.                                                 \-shiny (local) `<reactive>`(...)
+ 129.                                                   \-shiny:::hybrid_chain(...)
+ 130.                                                     \-shiny (local) do()
+ 131.                                                       +-base::tryCatch(...)
+ 132.                                                       | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+ 133.                                                       |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+ 134.                                                       |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+ 135.                                                       +-shiny::captureStackTraces(...)
+ 136.                                                       | \-promises::with_promise_domain(...)
+ 137.                                                       |   \-domain$wrapSync(expr)
+ 138.                                                       |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 139.                                                       \-base::Reduce(...)
+ 140.                                                         \-shiny (local) f(init, x[[i]])
+ 141.                                                           +-base::withVisible(func(v$value))
+ 142.                                                           \-shiny (local) func(v$value)
+ 143.                                                             +-shiny::isolate(valueFunc())
+ 144.                                                             | +-shiny::..stacktraceoff..(...)
+ 145.                                                             | \-ctx$run(...)
+ 146.                                                             |   +-promises::with_promise_domain(...)
+ 147.                                                             |   | \-domain$wrapSync(expr)
+ 148.                                                             |   +-shiny::withReactiveDomain(...)
+ 149.                                                             |   | \-promises::with_promise_domain(...)
+ 150.                                                             |   |   \-domain$wrapSync(expr)
+ 151.                                                             |   |     \-base::force(expr)
+ 152.                                                             |   +-shiny:::with_otel_span_context(...)
+ 153.                                                             |   | \-base::force(expr)
+ 154.                                                             |   +-shiny::captureStackTraces(...)
+ 155.                                                             |   | \-promises::with_promise_domain(...)
+ 156.                                                             |   |   \-domain$wrapSync(expr)
+ 157.                                                             |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 158.                                                             |   \-env$runWith(self, func)
+ 159.                                                             |     \-shiny (local) contextFunc()
+ 160.                                                             |       \-shiny::..stacktraceon..(expr)
+ 161.                                                             \-shiny (local) valueFunc()
+ 162.                                                               +-shiny::..stacktraceon..(eventReactiveValueFunc(...))
+ 163.                                                               \-eventReactiveValueFunc(...)
+ 164.                                                                 +-olsrr::ols_test_normality(k)
+ 165.                                                                 \-olsrr:::ols_test_normality.lm(k)
+ 166.                                                                   \-olsrr:::ols_test_normality.default(residuals(y))
+ 167.                                                                     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 168.                                                                     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+     x
+  1. +-global fx4_run(...)
+  2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  4. | \-shiny::testServer(...)
+  5. |   +-shiny:::withMockContext(...)
+  6. |   | +-shiny::isolate(...)
+  7. |   | | +-shiny::..stacktraceoff..(...)
+  8. |   | | \-ctx$run(...)
+  9. |   | |   +-promises::with_promise_domain(...)
+ 10. |   | |   | \-domain$wrapSync(expr)
+ 11. |   | |   +-shiny::withReactiveDomain(...)
+ 12. |   | |   | \-promises::with_promise_domain(...)
+ 13. |   | |   |   \-domain$wrapSync(expr)
+ 14. |   | |   |     \-base::force(expr)
+ 15. |   | |   +-shiny:::with_otel_span_context(...)
+ 16. |   | |   | \-base::force(expr)
+ 17. |   | |   +-shiny::captureStackTraces(...)
+ 18. |   | |   | \-promises::with_promise_domain(...)
+ 19. |   | |   |   \-domain$wrapSync(expr)
+ 20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 21. |   | |   \-env$runWith(self, func)
+ 22. |   | |     \-shiny (local) contextFunc()
+ 23. |   | |       \-shiny::..stacktraceon..(expr)
+ 24. |   | +-shiny::withReactiveDomain(...)
+ 25. |   | | \-promises::with_promise_domain(...)
+ 26. |   | |   \-domain$wrapSync(expr)
+ 27. |   | |     \-base::force(expr)
+ 28. |   | \-withr::with_options(...)
+ 29. |   |   \-base::force(code)
+ 30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+ 31. +-olsrr (local) engine(ref)
+ 32. \-olsrr:::ols_test_normality.lm(ref)
+ 33.   \-olsrr:::ols_test_normality.default(residuals(y))
+ 34.     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 35.     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+      x
+   1. +-global fx4_run(...)
+   2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   4. | \-shiny::testServer(...)
+   5. |   +-shiny:::withMockContext(...)
+   6. |   | +-shiny::isolate(...)
+   7. |   | | +-shiny::..stacktraceoff..(...)
+   8. |   | | \-ctx$run(...)
+   9. |   | |   +-promises::with_promise_domain(...)
+  10. |   | |   | \-domain$wrapSync(expr)
+  11. |   | |   +-shiny::withReactiveDomain(...)
+  12. |   | |   | \-promises::with_promise_domain(...)
+  13. |   | |   |   \-domain$wrapSync(expr)
+  14. |   | |   |     \-base::force(expr)
+  15. |   | |   +-shiny:::with_otel_span_context(...)
+  16. |   | |   | \-base::force(expr)
+  17. |   | |   +-shiny::captureStackTraces(...)
+  18. |   | |   | \-promises::with_promise_domain(...)
+  19. |   | |   |   \-domain$wrapSync(expr)
+  20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  21. |   | |   \-env$runWith(self, func)
+  22. |   | |     \-shiny (local) contextFunc()
+  23. |   | |       \-shiny::..stacktraceon..(expr)
+  24. |   | +-shiny::withReactiveDomain(...)
+  25. |   | | \-promises::with_promise_domain(...)
+  26. |   | |   \-domain$wrapSync(expr)
+  27. |   | |     \-base::force(expr)
+  28. |   | \-withr::with_options(...)
+  29. |   |   \-base::force(code)
+  30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+  31. +-base::do.call(session$setInputs, args)
+  32. \-shiny (local) `<fn>`(...)
+  33.   \-private$flush()
+  34.     \-shiny:::flushReact()
+  35.       \-.getReactiveEnvironment()$flush()
+  36.         \-ctx$executeFlushCallbacks()
+  37.           \-base::lapply(...)
+  38.             \-shiny (local) FUN(X[[i]], ...)
+  39.               \-shiny (local) flushCallback()
+  40.                 +-shiny:::hybrid_chain(...)
+  41.                 | \-shiny (local) do()
+  42.                 |   +-base::tryCatch(...)
+  43.                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  44.                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  45.                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  46.                 |   +-shiny::captureStackTraces(...)
+  47.                 |   | \-promises::with_promise_domain(...)
+  48.                 |   |   \-domain$wrapSync(expr)
+  49.                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  50.                 |   +-base::withVisible(force(expr))
+  51.                 |   \-base::force(expr)
+  52.                 +-shiny:::shinyCallingHandlers(run())
+  53.                 | +-base::withCallingHandlers(...)
+  54.                 | \-shiny::captureStackTraces(expr)
+  55.                 |   \-promises::with_promise_domain(...)
+  56.                 |     \-domain$wrapSync(expr)
+  57.                 |       \-base::withCallingHandlers(expr, error = doCaptureStack)
+  58.                 \-shiny (local) run()
+  59.                   \-ctx$run(.func)
+  60.                     +-promises::with_promise_domain(...)
+  61.                     | \-domain$wrapSync(expr)
+  62.                     +-shiny::withReactiveDomain(...)
+  63.                     | \-promises::with_promise_domain(...)
+  64.                     |   \-domain$wrapSync(expr)
+  65.                     |     \-base::force(expr)
+  66.                     +-shiny:::with_otel_span_context(...)
+  67.                     | \-base::force(expr)
+  68.                     +-shiny::captureStackTraces(...)
+  69.                     | \-promises::with_promise_domain(...)
+  70.                     |   \-domain$wrapSync(expr)
+  71.                     |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  72.                     \-env$runWith(self, func)
+  73.                       \-shiny (local) contextFunc()
+  74.                         +-shiny::..stacktraceon..(`<observer>`(...))
+  75.                         \-shiny (local) `<observer>`(...)
+  76.                           \-shiny::observe()
+  77.                             +-base::tryCatch(...)
+  78.                             | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  79.                             |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  80.                             |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  81.                             +-private$withCurrentOutput(name, func(self, name))
+  82.                             | \-promises::with_promise_domain(...)
+  83.                             |   \-domain$wrapSync(expr)
+  84.                             |     \-base::force(expr)
+  85.                             \-shiny (local) func(self, name)
+  86.                               +-shiny::..stacktraceoff..(if (is.null(formals(renderFunc))) renderFunc() else renderFunc(...))
+  87.                               \-shiny (local) renderFunc(...)
+  88.                                 +-shiny:::hybrid_chain(...)
+  89.                                 | \-shiny (local) do()
+  90.                                 |   +-base::tryCatch(...)
+  91.                                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  92.                                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  93.                                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  94.                                 |   +-shiny::captureStackTraces(...)
+  95.                                 |   | \-promises::with_promise_domain(...)
+  96.                                 |   |   \-domain$wrapSync(expr)
+  97.                                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  98.                                 |   +-base::withVisible(force(expr))
+  99.                                 |   \-base::force(expr)
+ 100.                                 +-promises::with_promise_domain(domain, ..stacktraceon..(func()))
+ 101.                                 | \-domain$wrapSync(expr)
+ 102.                                 |   \-base::force(expr)
+ 103.                                 +-shiny::..stacktraceon..(func())
+ 104.                                 \-shiny (local) func()
+ 105.                                   \-renderPrint()
+ 106.                                     +-base::print(d_resnorm_mod())
+ 107.                                     \-shiny (local) d_resnorm_mod()
+ 108.                                       +-shiny::..stacktraceoff..(self$.updateValue())
+ 109.                                       \-self$.updateValue()
+ 110.                                         \-ctx$run(...)
+ 111.                                           +-promises::with_promise_domain(...)
+ 112.                                           | \-domain$wrapSync(expr)
+ 113.                                           +-shiny::withReactiveDomain(...)
+ 114.                                           | \-promises::with_promise_domain(...)
+ 115.                                           |   \-domain$wrapSync(expr)
+ 116.                                           |     \-base::force(expr)
+ 117.                                           +-shiny:::with_otel_span_context(...)
+ 118.                                           | \-base::force(expr)
+ 119.                                           +-shiny::captureStackTraces(...)
+ 120.                                           | \-promises::with_promise_domain(...)
+ 121.                                           |   \-domain$wrapSync(expr)
+ 122.                                           |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 123.                                           \-env$runWith(self, func)
+ 124.                                             \-shiny (local) contextFunc()
+ 125.                                               +-base::withCallingHandlers(...)
+ 126.                                               +-base::withVisible(.func())
+ 127.                                               \-shiny (local) .func()
+ 128.                                                 \-shiny (local) `<reactive>`(...)
+ 129.                                                   \-shiny:::hybrid_chain(...)
+ 130.                                                     \-shiny (local) do()
+ 131.                                                       +-base::tryCatch(...)
+ 132.                                                       | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+ 133.                                                       |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+ 134.                                                       |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+ 135.                                                       +-shiny::captureStackTraces(...)
+ 136.                                                       | \-promises::with_promise_domain(...)
+ 137.                                                       |   \-domain$wrapSync(expr)
+ 138.                                                       |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 139.                                                       \-base::Reduce(...)
+ 140.                                                         \-shiny (local) f(init, x[[i]])
+ 141.                                                           +-base::withVisible(func(v$value))
+ 142.                                                           \-shiny (local) func(v$value)
+ 143.                                                             +-shiny::isolate(valueFunc())
+ 144.                                                             | +-shiny::..stacktraceoff..(...)
+ 145.                                                             | \-ctx$run(...)
+ 146.                                                             |   +-promises::with_promise_domain(...)
+ 147.                                                             |   | \-domain$wrapSync(expr)
+ 148.                                                             |   +-shiny::withReactiveDomain(...)
+ 149.                                                             |   | \-promises::with_promise_domain(...)
+ 150.                                                             |   |   \-domain$wrapSync(expr)
+ 151.                                                             |   |     \-base::force(expr)
+ 152.                                                             |   +-shiny:::with_otel_span_context(...)
+ 153.                                                             |   | \-base::force(expr)
+ 154.                                                             |   +-shiny::captureStackTraces(...)
+ 155.                                                             |   | \-promises::with_promise_domain(...)
+ 156.                                                             |   |   \-domain$wrapSync(expr)
+ 157.                                                             |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 158.                                                             |   \-env$runWith(self, func)
+ 159.                                                             |     \-shiny (local) contextFunc()
+ 160.                                                             |       \-shiny::..stacktraceon..(expr)
+ 161.                                                             \-shiny (local) valueFunc()
+ 162.                                                               +-shiny::..stacktraceon..(eventReactiveValueFunc(...))
+ 163.                                                               \-eventReactiveValueFunc(...)
+ 164.                                                                 +-olsrr::ols_test_normality(all_use_n())
+ 165.                                                                 \-olsrr:::ols_test_normality.lm(all_use_n())
+ 166.                                                                   \-olsrr:::ols_test_normality.default(residuals(y))
+ 167.                                                                     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 168.                                                                     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+     x
+  1. +-global fx4_run(...)
+  2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  4. | \-shiny::testServer(...)
+  5. |   +-shiny:::withMockContext(...)
+  6. |   | +-shiny::isolate(...)
+  7. |   | | +-shiny::..stacktraceoff..(...)
+  8. |   | | \-ctx$run(...)
+  9. |   | |   +-promises::with_promise_domain(...)
+ 10. |   | |   | \-domain$wrapSync(expr)
+ 11. |   | |   +-shiny::withReactiveDomain(...)
+ 12. |   | |   | \-promises::with_promise_domain(...)
+ 13. |   | |   |   \-domain$wrapSync(expr)
+ 14. |   | |   |     \-base::force(expr)
+ 15. |   | |   +-shiny:::with_otel_span_context(...)
+ 16. |   | |   | \-base::force(expr)
+ 17. |   | |   +-shiny::captureStackTraces(...)
+ 18. |   | |   | \-promises::with_promise_domain(...)
+ 19. |   | |   |   \-domain$wrapSync(expr)
+ 20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 21. |   | |   \-env$runWith(self, func)
+ 22. |   | |     \-shiny (local) contextFunc()
+ 23. |   | |       \-shiny::..stacktraceon..(expr)
+ 24. |   | +-shiny::withReactiveDomain(...)
+ 25. |   | | \-promises::with_promise_domain(...)
+ 26. |   | |   \-domain$wrapSync(expr)
+ 27. |   | |     \-base::force(expr)
+ 28. |   | \-withr::with_options(...)
+ 29. |   |   \-base::force(code)
+ 30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+ 31. +-olsrr (local) engine(ref)
+ 32. \-olsrr:::ols_test_normality.lm(ref)
+ 33.   \-olsrr:::ols_test_normality.default(residuals(y))
+ 34.     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 35.     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+      x
+   1. +-global fx4_run(...)
+   2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   4. | \-shiny::testServer(...)
+   5. |   +-shiny:::withMockContext(...)
+   6. |   | +-shiny::isolate(...)
+   7. |   | | +-shiny::..stacktraceoff..(...)
+   8. |   | | \-ctx$run(...)
+   9. |   | |   +-promises::with_promise_domain(...)
+  10. |   | |   | \-domain$wrapSync(expr)
+  11. |   | |   +-shiny::withReactiveDomain(...)
+  12. |   | |   | \-promises::with_promise_domain(...)
+  13. |   | |   |   \-domain$wrapSync(expr)
+  14. |   | |   |     \-base::force(expr)
+  15. |   | |   +-shiny:::with_otel_span_context(...)
+  16. |   | |   | \-base::force(expr)
+  17. |   | |   +-shiny::captureStackTraces(...)
+  18. |   | |   | \-promises::with_promise_domain(...)
+  19. |   | |   |   \-domain$wrapSync(expr)
+  20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  21. |   | |   \-env$runWith(self, func)
+  22. |   | |     \-shiny (local) contextFunc()
+  23. |   | |       \-shiny::..stacktraceon..(expr)
+  24. |   | +-shiny::withReactiveDomain(...)
+  25. |   | | \-promises::with_promise_domain(...)
+  26. |   | |   \-domain$wrapSync(expr)
+  27. |   | |     \-base::force(expr)
+  28. |   | \-withr::with_options(...)
+  29. |   |   \-base::force(code)
+  30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+  31. +-base::do.call(session$setInputs, args)
+  32. \-shiny (local) `<fn>`(...)
+  33.   \-private$flush()
+  34.     \-shiny:::flushReact()
+  35.       \-.getReactiveEnvironment()$flush()
+  36.         \-ctx$executeFlushCallbacks()
+  37.           \-base::lapply(...)
+  38.             \-shiny (local) FUN(X[[i]], ...)
+  39.               \-shiny (local) flushCallback()
+  40.                 +-shiny:::hybrid_chain(...)
+  41.                 | \-shiny (local) do()
+  42.                 |   +-base::tryCatch(...)
+  43.                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  44.                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  45.                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  46.                 |   +-shiny::captureStackTraces(...)
+  47.                 |   | \-promises::with_promise_domain(...)
+  48.                 |   |   \-domain$wrapSync(expr)
+  49.                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  50.                 |   +-base::withVisible(force(expr))
+  51.                 |   \-base::force(expr)
+  52.                 +-shiny:::shinyCallingHandlers(run())
+  53.                 | +-base::withCallingHandlers(...)
+  54.                 | \-shiny::captureStackTraces(expr)
+  55.                 |   \-promises::with_promise_domain(...)
+  56.                 |     \-domain$wrapSync(expr)
+  57.                 |       \-base::withCallingHandlers(expr, error = doCaptureStack)
+  58.                 \-shiny (local) run()
+  59.                   \-ctx$run(.func)
+  60.                     +-promises::with_promise_domain(...)
+  61.                     | \-domain$wrapSync(expr)
+  62.                     +-shiny::withReactiveDomain(...)
+  63.                     | \-promises::with_promise_domain(...)
+  64.                     |   \-domain$wrapSync(expr)
+  65.                     |     \-base::force(expr)
+  66.                     +-shiny:::with_otel_span_context(...)
+  67.                     | \-base::force(expr)
+  68.                     +-shiny::captureStackTraces(...)
+  69.                     | \-promises::with_promise_domain(...)
+  70.                     |   \-domain$wrapSync(expr)
+  71.                     |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  72.                     \-env$runWith(self, func)
+  73.                       \-shiny (local) contextFunc()
+  74.                         +-shiny::..stacktraceon..(`<observer>`(...))
+  75.                         \-shiny (local) `<observer>`(...)
+  76.                           \-shiny::observe()
+  77.                             +-base::tryCatch(...)
+  78.                             | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  79.                             |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  80.                             |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  81.                             +-private$withCurrentOutput(name, func(self, name))
+  82.                             | \-promises::with_promise_domain(...)
+  83.                             |   \-domain$wrapSync(expr)
+  84.                             |     \-base::force(expr)
+  85.                             \-shiny (local) func(self, name)
+  86.                               +-shiny::..stacktraceoff..(if (is.null(formals(renderFunc))) renderFunc() else renderFunc(...))
+  87.                               \-shiny (local) renderFunc(...)
+  88.                                 +-shiny:::hybrid_chain(...)
+  89.                                 | \-shiny (local) do()
+  90.                                 |   +-base::tryCatch(...)
+  91.                                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  92.                                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  93.                                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  94.                                 |   +-shiny::captureStackTraces(...)
+  95.                                 |   | \-promises::with_promise_domain(...)
+  96.                                 |   |   \-domain$wrapSync(expr)
+  97.                                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  98.                                 |   +-base::withVisible(force(expr))
+  99.                                 |   \-base::force(expr)
+ 100.                                 +-promises::with_promise_domain(domain, ..stacktraceon..(func()))
+ 101.                                 | \-domain$wrapSync(expr)
+ 102.                                 |   \-base::force(expr)
+ 103.                                 +-shiny::..stacktraceon..(func())
+ 104.                                 \-shiny (local) func()
+ 105.                                   \-renderPrint()
+ 106.                                     +-base::print(d_resnorm_mod())
+ 107.                                     \-shiny (local) d_resnorm_mod()
+ 108.                                       +-shiny::..stacktraceoff..(self$.updateValue())
+ 109.                                       \-self$.updateValue()
+ 110.                                         \-ctx$run(...)
+ 111.                                           +-promises::with_promise_domain(...)
+ 112.                                           | \-domain$wrapSync(expr)
+ 113.                                           +-shiny::withReactiveDomain(...)
+ 114.                                           | \-promises::with_promise_domain(...)
+ 115.                                           |   \-domain$wrapSync(expr)
+ 116.                                           |     \-base::force(expr)
+ 117.                                           +-shiny:::with_otel_span_context(...)
+ 118.                                           | \-base::force(expr)
+ 119.                                           +-shiny::captureStackTraces(...)
+ 120.                                           | \-promises::with_promise_domain(...)
+ 121.                                           |   \-domain$wrapSync(expr)
+ 122.                                           |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 123.                                           \-env$runWith(self, func)
+ 124.                                             \-shiny (local) contextFunc()
+ 125.                                               +-base::withCallingHandlers(...)
+ 126.                                               +-base::withVisible(.func())
+ 127.                                               \-shiny (local) .func()
+ 128.                                                 \-shiny (local) `<reactive>`(...)
+ 129.                                                   \-shiny:::hybrid_chain(...)
+ 130.                                                     \-shiny (local) do()
+ 131.                                                       +-base::tryCatch(...)
+ 132.                                                       | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+ 133.                                                       |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+ 134.                                                       |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+ 135.                                                       +-shiny::captureStackTraces(...)
+ 136.                                                       | \-promises::with_promise_domain(...)
+ 137.                                                       |   \-domain$wrapSync(expr)
+ 138.                                                       |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 139.                                                       \-base::Reduce(...)
+ 140.                                                         \-shiny (local) f(init, x[[i]])
+ 141.                                                           +-base::withVisible(func(v$value))
+ 142.                                                           \-shiny (local) func(v$value)
+ 143.                                                             +-shiny::isolate(valueFunc())
+ 144.                                                             | +-shiny::..stacktraceoff..(...)
+ 145.                                                             | \-ctx$run(...)
+ 146.                                                             |   +-promises::with_promise_domain(...)
+ 147.                                                             |   | \-domain$wrapSync(expr)
+ 148.                                                             |   +-shiny::withReactiveDomain(...)
+ 149.                                                             |   | \-promises::with_promise_domain(...)
+ 150.                                                             |   |   \-domain$wrapSync(expr)
+ 151.                                                             |   |     \-base::force(expr)
+ 152.                                                             |   +-shiny:::with_otel_span_context(...)
+ 153.                                                             |   | \-base::force(expr)
+ 154.                                                             |   +-shiny::captureStackTraces(...)
+ 155.                                                             |   | \-promises::with_promise_domain(...)
+ 156.                                                             |   |   \-domain$wrapSync(expr)
+ 157.                                                             |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 158.                                                             |   \-env$runWith(self, func)
+ 159.                                                             |     \-shiny (local) contextFunc()
+ 160.                                                             |       \-shiny::..stacktraceon..(expr)
+ 161.                                                             \-shiny (local) valueFunc()
+ 162.                                                               +-shiny::..stacktraceon..(eventReactiveValueFunc(...))
+ 163.                                                               \-eventReactiveValueFunc(...)
+ 164.                                                                 +-olsrr::ols_test_normality(k)
+ 165.                                                                 \-olsrr:::ols_test_normality.lm(k)
+ 166.                                                                   \-olsrr:::ols_test_normality.default(residuals(y))
+ 167.                                                                     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 168.                                                                     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+     x
+  1. +-global fx4_run(...)
+  2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  4. | \-shiny::testServer(...)
+  5. |   +-shiny:::withMockContext(...)
+  6. |   | +-shiny::isolate(...)
+  7. |   | | +-shiny::..stacktraceoff..(...)
+  8. |   | | \-ctx$run(...)
+  9. |   | |   +-promises::with_promise_domain(...)
+ 10. |   | |   | \-domain$wrapSync(expr)
+ 11. |   | |   +-shiny::withReactiveDomain(...)
+ 12. |   | |   | \-promises::with_promise_domain(...)
+ 13. |   | |   |   \-domain$wrapSync(expr)
+ 14. |   | |   |     \-base::force(expr)
+ 15. |   | |   +-shiny:::with_otel_span_context(...)
+ 16. |   | |   | \-base::force(expr)
+ 17. |   | |   +-shiny::captureStackTraces(...)
+ 18. |   | |   | \-promises::with_promise_domain(...)
+ 19. |   | |   |   \-domain$wrapSync(expr)
+ 20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 21. |   | |   \-env$runWith(self, func)
+ 22. |   | |     \-shiny (local) contextFunc()
+ 23. |   | |       \-shiny::..stacktraceon..(expr)
+ 24. |   | +-shiny::withReactiveDomain(...)
+ 25. |   | | \-promises::with_promise_domain(...)
+ 26. |   | |   \-domain$wrapSync(expr)
+ 27. |   | |     \-base::force(expr)
+ 28. |   | \-withr::with_options(...)
+ 29. |   |   \-base::force(code)
+ 30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+ 31. +-olsrr (local) engine(ref)
+ 32. \-olsrr:::ols_test_normality.lm(ref)
+ 33.   \-olsrr:::ols_test_normality.default(residuals(y))
+ 34.     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 35.     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+      x
+   1. +-global fx4_run(...)
+   2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+   4. | \-shiny::testServer(...)
+   5. |   +-shiny:::withMockContext(...)
+   6. |   | +-shiny::isolate(...)
+   7. |   | | +-shiny::..stacktraceoff..(...)
+   8. |   | | \-ctx$run(...)
+   9. |   | |   +-promises::with_promise_domain(...)
+  10. |   | |   | \-domain$wrapSync(expr)
+  11. |   | |   +-shiny::withReactiveDomain(...)
+  12. |   | |   | \-promises::with_promise_domain(...)
+  13. |   | |   |   \-domain$wrapSync(expr)
+  14. |   | |   |     \-base::force(expr)
+  15. |   | |   +-shiny:::with_otel_span_context(...)
+  16. |   | |   | \-base::force(expr)
+  17. |   | |   +-shiny::captureStackTraces(...)
+  18. |   | |   | \-promises::with_promise_domain(...)
+  19. |   | |   |   \-domain$wrapSync(expr)
+  20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  21. |   | |   \-env$runWith(self, func)
+  22. |   | |     \-shiny (local) contextFunc()
+  23. |   | |       \-shiny::..stacktraceon..(expr)
+  24. |   | +-shiny::withReactiveDomain(...)
+  25. |   | | \-promises::with_promise_domain(...)
+  26. |   | |   \-domain$wrapSync(expr)
+  27. |   | |     \-base::force(expr)
+  28. |   | \-withr::with_options(...)
+  29. |   |   \-base::force(code)
+  30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+  31. +-base::do.call(session$setInputs, args)
+  32. \-shiny (local) `<fn>`(...)
+  33.   \-private$flush()
+  34.     \-shiny:::flushReact()
+  35.       \-.getReactiveEnvironment()$flush()
+  36.         \-ctx$executeFlushCallbacks()
+  37.           \-base::lapply(...)
+  38.             \-shiny (local) FUN(X[[i]], ...)
+  39.               \-shiny (local) flushCallback()
+  40.                 +-shiny:::hybrid_chain(...)
+  41.                 | \-shiny (local) do()
+  42.                 |   +-base::tryCatch(...)
+  43.                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  44.                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  45.                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  46.                 |   +-shiny::captureStackTraces(...)
+  47.                 |   | \-promises::with_promise_domain(...)
+  48.                 |   |   \-domain$wrapSync(expr)
+  49.                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  50.                 |   +-base::withVisible(force(expr))
+  51.                 |   \-base::force(expr)
+  52.                 +-shiny:::shinyCallingHandlers(run())
+  53.                 | +-base::withCallingHandlers(...)
+  54.                 | \-shiny::captureStackTraces(expr)
+  55.                 |   \-promises::with_promise_domain(...)
+  56.                 |     \-domain$wrapSync(expr)
+  57.                 |       \-base::withCallingHandlers(expr, error = doCaptureStack)
+  58.                 \-shiny (local) run()
+  59.                   \-ctx$run(.func)
+  60.                     +-promises::with_promise_domain(...)
+  61.                     | \-domain$wrapSync(expr)
+  62.                     +-shiny::withReactiveDomain(...)
+  63.                     | \-promises::with_promise_domain(...)
+  64.                     |   \-domain$wrapSync(expr)
+  65.                     |     \-base::force(expr)
+  66.                     +-shiny:::with_otel_span_context(...)
+  67.                     | \-base::force(expr)
+  68.                     +-shiny::captureStackTraces(...)
+  69.                     | \-promises::with_promise_domain(...)
+  70.                     |   \-domain$wrapSync(expr)
+  71.                     |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  72.                     \-env$runWith(self, func)
+  73.                       \-shiny (local) contextFunc()
+  74.                         +-shiny::..stacktraceon..(`<observer>`(...))
+  75.                         \-shiny (local) `<observer>`(...)
+  76.                           \-shiny::observe()
+  77.                             +-base::tryCatch(...)
+  78.                             | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  79.                             |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  80.                             |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  81.                             +-private$withCurrentOutput(name, func(self, name))
+  82.                             | \-promises::with_promise_domain(...)
+  83.                             |   \-domain$wrapSync(expr)
+  84.                             |     \-base::force(expr)
+  85.                             \-shiny (local) func(self, name)
+  86.                               +-shiny::..stacktraceoff..(if (is.null(formals(renderFunc))) renderFunc() else renderFunc(...))
+  87.                               \-shiny (local) renderFunc(...)
+  88.                                 +-shiny:::hybrid_chain(...)
+  89.                                 | \-shiny (local) do()
+  90.                                 |   +-base::tryCatch(...)
+  91.                                 |   | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+  92.                                 |   |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+  93.                                 |   |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+  94.                                 |   +-shiny::captureStackTraces(...)
+  95.                                 |   | \-promises::with_promise_domain(...)
+  96.                                 |   |   \-domain$wrapSync(expr)
+  97.                                 |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+  98.                                 |   +-base::withVisible(force(expr))
+  99.                                 |   \-base::force(expr)
+ 100.                                 +-promises::with_promise_domain(domain, ..stacktraceon..(func()))
+ 101.                                 | \-domain$wrapSync(expr)
+ 102.                                 |   \-base::force(expr)
+ 103.                                 +-shiny::..stacktraceon..(func())
+ 104.                                 \-shiny (local) func()
+ 105.                                   \-renderPrint()
+ 106.                                     +-base::print(d_resnorm_mod())
+ 107.                                     \-shiny (local) d_resnorm_mod()
+ 108.                                       +-shiny::..stacktraceoff..(self$.updateValue())
+ 109.                                       \-self$.updateValue()
+ 110.                                         \-ctx$run(...)
+ 111.                                           +-promises::with_promise_domain(...)
+ 112.                                           | \-domain$wrapSync(expr)
+ 113.                                           +-shiny::withReactiveDomain(...)
+ 114.                                           | \-promises::with_promise_domain(...)
+ 115.                                           |   \-domain$wrapSync(expr)
+ 116.                                           |     \-base::force(expr)
+ 117.                                           +-shiny:::with_otel_span_context(...)
+ 118.                                           | \-base::force(expr)
+ 119.                                           +-shiny::captureStackTraces(...)
+ 120.                                           | \-promises::with_promise_domain(...)
+ 121.                                           |   \-domain$wrapSync(expr)
+ 122.                                           |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 123.                                           \-env$runWith(self, func)
+ 124.                                             \-shiny (local) contextFunc()
+ 125.                                               +-base::withCallingHandlers(...)
+ 126.                                               +-base::withVisible(.func())
+ 127.                                               \-shiny (local) .func()
+ 128.                                                 \-shiny (local) `<reactive>`(...)
+ 129.                                                   \-shiny:::hybrid_chain(...)
+ 130.                                                     \-shiny (local) do()
+ 131.                                                       +-base::tryCatch(...)
+ 132.                                                       | \-base (local) tryCatchList(expr, classes, parentenv, handlers)
+ 133.                                                       |   \-base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+ 134.                                                       |     \-base (local) doTryCatch(return(expr), name, parentenv, handler)
+ 135.                                                       +-shiny::captureStackTraces(...)
+ 136.                                                       | \-promises::with_promise_domain(...)
+ 137.                                                       |   \-domain$wrapSync(expr)
+ 138.                                                       |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 139.                                                       \-base::Reduce(...)
+ 140.                                                         \-shiny (local) f(init, x[[i]])
+ 141.                                                           +-base::withVisible(func(v$value))
+ 142.                                                           \-shiny (local) func(v$value)
+ 143.                                                             +-shiny::isolate(valueFunc())
+ 144.                                                             | +-shiny::..stacktraceoff..(...)
+ 145.                                                             | \-ctx$run(...)
+ 146.                                                             |   +-promises::with_promise_domain(...)
+ 147.                                                             |   | \-domain$wrapSync(expr)
+ 148.                                                             |   +-shiny::withReactiveDomain(...)
+ 149.                                                             |   | \-promises::with_promise_domain(...)
+ 150.                                                             |   |   \-domain$wrapSync(expr)
+ 151.                                                             |   |     \-base::force(expr)
+ 152.                                                             |   +-shiny:::with_otel_span_context(...)
+ 153.                                                             |   | \-base::force(expr)
+ 154.                                                             |   +-shiny::captureStackTraces(...)
+ 155.                                                             |   | \-promises::with_promise_domain(...)
+ 156.                                                             |   |   \-domain$wrapSync(expr)
+ 157.                                                             |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 158.                                                             |   \-env$runWith(self, func)
+ 159.                                                             |     \-shiny (local) contextFunc()
+ 160.                                                             |       \-shiny::..stacktraceon..(expr)
+ 161.                                                             \-shiny (local) valueFunc()
+ 162.                                                               +-shiny::..stacktraceon..(eventReactiveValueFunc(...))
+ 163.                                                               \-eventReactiveValueFunc(...)
+ 164.                                                                 +-olsrr::ols_test_normality(all_use_n())
+ 165.                                                                 \-olsrr:::ols_test_normality.lm(all_use_n())
+ 166.                                                                   \-olsrr:::ols_test_normality.default(residuals(y))
+ 167.                                                                     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 168.                                                                     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+-- Warning: Fresh OLS all-tab matrix: new mixed function-term formulas ---------
+ties should not be present for the one-sample Kolmogorov-Smirnov test
+Backtrace:
+     x
+  1. +-global fx4_run(...)
+  2. | +-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  3. | | \-base::eval(substitute(shiny::testServer(srv, EXPR), list(EXPR = expr)))
+  4. | \-shiny::testServer(...)
+  5. |   +-shiny:::withMockContext(...)
+  6. |   | +-shiny::isolate(...)
+  7. |   | | +-shiny::..stacktraceoff..(...)
+  8. |   | | \-ctx$run(...)
+  9. |   | |   +-promises::with_promise_domain(...)
+ 10. |   | |   | \-domain$wrapSync(expr)
+ 11. |   | |   +-shiny::withReactiveDomain(...)
+ 12. |   | |   | \-promises::with_promise_domain(...)
+ 13. |   | |   |   \-domain$wrapSync(expr)
+ 14. |   | |   |     \-base::force(expr)
+ 15. |   | |   +-shiny:::with_otel_span_context(...)
+ 16. |   | |   | \-base::force(expr)
+ 17. |   | |   +-shiny::captureStackTraces(...)
+ 18. |   | |   | \-promises::with_promise_domain(...)
+ 19. |   | |   |   \-domain$wrapSync(expr)
+ 20. |   | |   |     \-base::withCallingHandlers(expr, error = doCaptureStack)
+ 21. |   | |   \-env$runWith(self, func)
+ 22. |   | |     \-shiny (local) contextFunc()
+ 23. |   | |       \-shiny::..stacktraceon..(expr)
+ 24. |   | +-shiny::withReactiveDomain(...)
+ 25. |   | | \-promises::with_promise_domain(...)
+ 26. |   | |   \-domain$wrapSync(expr)
+ 27. |   | |     \-base::force(expr)
+ 28. |   | \-withr::with_options(...)
+ 29. |   |   \-base::force(code)
+ 30. |   \-rlang::eval_tidy(quosure, mask, rlang::caller_env())
+ 31. +-olsrr (local) engine(ref)
+ 32. \-olsrr:::ols_test_normality.lm(ref)
+ 33.   \-olsrr:::ols_test_normality.default(residuals(y))
+ 34.     +-stats::ks.test(y, "pnorm", mean(y), sd(y))
+ 35.     \-stats:::ks.test.default(y, "pnorm", mean(y), sd(y))
+Test passed with 440 successes.
+
+Additional option matrix:
+heavy-slot: pkg-xplfx5 runs inside queue job pkg-xplfx5 (its slot is already counted)
+Test passed with 43 successes.

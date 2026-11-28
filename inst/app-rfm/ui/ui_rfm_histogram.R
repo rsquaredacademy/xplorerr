@@ -13,6 +13,19 @@ tabPanel('Histogram', value = 'tab_rfm_histogram',
 
 		fluidRow(
 
+			column(2),
+			column(3, align = 'right',
+				selectInput('rfm_hist_metric', 'Metric',
+					choices = c('recency', 'frequency', 'monetary'),
+					selected = 'recency', width = '150px')
+			),
+			column(5),
+			column(2)
+
+		),
+
+		fluidRow(
+
 			br(),
 			br(),
 			column(2),

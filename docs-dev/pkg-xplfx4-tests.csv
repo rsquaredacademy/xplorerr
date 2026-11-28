@@ -1,0 +1,30 @@
+"test","failed_before","error_before","passed_before","failed_after","error_after","passed_after"
+"F1 N4: descriptr rejects non-numeric filter text and preserves rows",7,FALSE,0,0,FALSE,7
+"F1 N4: visualize rejects non-numeric filter text and preserves rows",7,FALSE,0,0,FALSE,7
+"F2 N4: descriptr uses the POSIXct column time zone and validates invalid text",2,TRUE,1,0,FALSE,5
+"F2 N4: descriptr validates malformed Dates without destroying the session",0,TRUE,0,0,FALSE,7
+"F2 N4: visualize uses the POSIXct column time zone and validates invalid text",2,TRUE,1,0,FALSE,5
+"F2 N4: visualize validates malformed Dates without destroying the session",0,TRUE,0,0,FALSE,7
+"F3 E1: ANOVA removes missing pairs before checking response and groups",1,TRUE,0,0,FALSE,2
+"F4: RFM transaction and Customer II validate missing or unsupported dates and recover",0,TRUE,0,0,FALSE,16
+"F5 M2: grouped line ranges omit missing values and axes render",2,FALSE,1,0,FALSE,3
+"F6 M6: Levene counts observed groups only among complete pairs",0,TRUE,0,0,FALSE,1
+"F7: base grouped box custom labels correspond to the observed boxes",0,TRUE,0,0,FALSE,3
+"F8: Plotly fit validates zero and one complete pair and recovers",0,TRUE,0,0,FALSE,5
+"Fresh FL1: line tabs use the requested subtitle and title colour",1,TRUE,0,0,FALSE,3
+"Fresh FV1: added-variable plot validates a single-predictor model",0,TRUE,0,0,FALSE,1
+"Fresh FV2: lack-of-fit tab validates a multiple-predictor model",0,TRUE,0,0,FALSE,1
+"Fresh FV3: Highcharter validates empty pairs and fits only when requested",0,TRUE,0,0,FALSE,4
+"Fresh FV4: a submitted OLS function-term fit retains its training data",0,TRUE,0,0,FALSE,5
+"N1 H7: drawn histogram counts and density agree with string interval controls",4,FALSE,12,0,FALSE,16
+"N10: all missing line Y values show validation in range controls",2,FALSE,0,0,FALSE,2
+"N2: OLS regression supports transformed response, polynomial and factor terms",0,TRUE,0,0,FALSE,12
+"N2: every OLS model tab accepts function terms in new and previous models",0,TRUE,0,0,FALSE,440
+"N3: box axes default to the data minimum and preserve box statistics when zoomed",8,FALSE,0,0,FALSE,8
+"N3: line axes retain negative observations and use the data minimum",2,FALSE,0,0,FALSE,2
+"N5: invalid RFM resubmission clears score and all three plots",9,FALSE,4,0,FALSE,13
+"N6 NOT A BUG: formula expressions run in the user's R session",0,FALSE,2,0,FALSE,2
+"N7: grouped line Size maps the factor selected by the real UI",1,FALSE,0,0,FALSE,1
+"N8: multi-value filter operator leaves the session and data intact",0,TRUE,0,0,FALSE,2
+"N9: an empty RFM ID shows only the relevant validation message",1,FALSE,0,0,FALSE,1
+"N9: empty Group Summary shows only the relevant validation message",1,FALSE,0,0,FALSE,1

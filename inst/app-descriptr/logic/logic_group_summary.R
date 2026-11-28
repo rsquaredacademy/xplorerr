@@ -1,100 +1,49 @@
-# descriptive statistics
-# observe({
+xpl_update_group_summary <- function(data) {
+    fact_data <- xpl_factor_data(data)
+    num_data <- xpl_numeric_data(data)
 
-#     updateSelectInput(session,
-#                       inputId = "var_group",
-#                       choices = names(data()),
-#                       selected = '')
-
-#     updateSelectInput(session,
-#                       inputId = "var_grp_summary",
-#                       choices = names(data()),
-#                       selected = '')
-
-# })
-
-observeEvent(input$finalok, {
-
-    num_data <- final_split$train[, sapply(final_split$train, is.numeric)]
-    fact_data <- final_split$train[, sapply(final_split$train, is.factor)]
-
-    if (is.null(dim(fact_data))) {
-      k <- final_split$train %>% map(is.factor) %>% unlist()
-      j <- names(which(k == TRUE))
-      f_data <- tibble::as_data_frame(fact_data)
-      colnames(f_data) <- j
-      updateSelectInput(session,
-                        inputId = "var_group",
-                        choices = names(f_data))
+    if (ncol(fact_data) < 1) {
+      updateSelectInput(session, inputId = "var_group", choices = '')
     } else {
-      updateSelectInput(session,
-                      inputId = "var_group",
+      updateSelectInput(session, inputId = "var_group",
                       choices = names(fact_data))
-
     }
 
-    if (is.null(dim(num_data))) {
-        k <- final_split$train %>% map(is.numeric) %>% unlist()
-        j <- names(which(k == TRUE))
-        numdata <- tibble::as_data_frame(num_data)
-        colnames(numdata) <- j
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = names(numdata), selected = names(numdata)[1])
-      } else if (ncol(num_data) < 1) {
+    if (ncol(num_data) < 1) {
         updateSelectInput(session, inputId = "var_grp_summary",
           choices = '', selected = '')
       } else {
         updateSelectInput(session, inputId = "var_grp_summary",
           choices = names(num_data), selected = names(num_data)[1])
       }
+}
 
-
+observeEvent(input$finalok, {
+    xpl_update_group_summary(final_split$train)
 })
 
 observeEvent(input$submit_part_train_per, {
-
-    num_data <- final_split$train[, sapply(final_split$train, is.numeric)]
-    fact_data <- final_split$train[, sapply(final_split$train, is.factor)]
-
-    if (is.null(dim(fact_data))) {
-      k <- final_split$train %>% map(is.factor) %>% unlist()
-      j <- names(which(k == TRUE))
-      f_data <- tibble::as_data_frame(fact_data)
-      colnames(f_data) <- j
-      updateSelectInput(session,
-                        inputId = "var_group",
-                        choices = names(f_data))
-    } else {
-      updateSelectInput(session,
-                      inputId = "var_group",
-                      choices = names(fact_data))
-
-    }
-
-    if (is.null(dim(num_data))) {
-        k <- final_split$train %>% map(is.numeric) %>% unlist()
-        j <- names(which(k == TRUE))
-        numdata <- tibble::as_data_frame(num_data)
-        colnames(numdata) <- j
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = names(numdata), selected = names(numdata)[1])
-      } else if (ncol(num_data) < 1) {
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = '', selected = '')
-      } else {
-        updateSelectInput(session, inputId = "var_grp_summary",
-          choices = names(num_data), selected = names(num_data)[1])
-      }
-
-
+    xpl_update_group_summary(final_split$train)
 })
 
 
 # selected data
 d_group_summary <- eventReactive(input$submit_gsummary, {
-    # validate(need(input$var_group != '', 'Please select a grouping and summary variable.'))
-    data <- final_split$train[, c(input$var_group,
-                        input$var_grp_summary)]
+    data <- final_split$train
+    group <- input$var_group
+    summary <- input$var_grp_summary
+    shiny::validate(need(!is.null(group) && nzchar(group) &&
+      !is.null(summary) && nzchar(summary),
+      "Select a grouping variable and numeric summary variable."))
+    shiny::validate(need(all(c(group, summary) %in% names(data)),
+      "Select a grouping variable and numeric summary variable."))
+    shiny::validate(need(group != summary,
+      "Select different grouping and summary variables."))
+    shiny::validate(need(is.factor(data[[group]]) || is.character(data[[group]]),
+      "The grouping variable must be categorical."))
+    shiny::validate(need(is.numeric(data[[summary]]),
+      "The summary variable must be numeric."))
+    data[, c(group, summary), drop = FALSE]
 })
 
 
@@ -121,4 +70,3 @@ output$group_summary <- renderPrint({
 output$box_group_summary <- renderPlot({
   plot(gsummary_out())
 })
-
