@@ -29,9 +29,10 @@ pak::pak("rsquaredacademy/xplorerr")
 ## Quick example
 
 Each launcher opens a Shiny app in your browser. Upload a sales,
-customer or campaign table, then work through the tabs.
+customer or campaign table, then work through the tabs. The first launch
+asks you to install the packages it needs.
 
-### Summarise every column
+### Summarise a column
 
 How do order values vary across stores?
 
@@ -39,8 +40,9 @@ How do order values vary across stores?
 app_descriptive()
 ```
 
-The app shows the count, missing values, mean (average) and median
-(middle value) for each column.
+Choose a numeric column and the app shows its count, missing values,
+mean (average) and median (middle value), with other summary statistics.
+The Screen tab lists missing values for every column.
 
 ### Fit a sales model
 
@@ -67,10 +69,10 @@ app_rfm_analysis()
 
 <figure>
 <img src="inst/app-rfm/www/rfm_main.png"
-alt="Illustration from the RFM app welcome screen: customers grouped by how recently, how often and how much they bought." />
+alt="Illustration from the RFM app welcome screen: three groups of shoppers around a laptop with a shopping cart, some happy and carrying cash, one group unhappy." />
 <figcaption aria-hidden="true">Illustration from the RFM app welcome
-screen: customers grouped by how recently, how often and how much they
-bought.</figcaption>
+screen: three groups of shoppers around a laptop with a shopping cart,
+some happy and carrying cash, one group unhappy.</figcaption>
 </figure>
 
 The app scores each customer on recency, frequency and monetary value:
