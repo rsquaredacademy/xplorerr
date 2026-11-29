@@ -3,122 +3,107 @@
 
 # xplorerr
 
-> Tools for interactive data exploration
-
 <!-- badges: start -->
 
-[![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/xplorerr)](https://cran.r-project.org/package=xplorerr)
+[![CRAN
+status](https://www.r-pkg.org/badges/version/xplorerr)](https://CRAN.R-project.org/package=xplorerr)
 [![R-CMD-check](https://github.com/rsquaredacademy/xplorerr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/rsquaredacademy/xplorerr/actions/workflows/R-CMD-check.yaml)
+[![Codecov test
+coverage](https://codecov.io/gh/rsquaredacademy/xplorerr/branch/develop/graph/badge.svg)](https://app.codecov.io/gh/rsquaredacademy/xplorerr?branch=develop)
 <!-- badges: end -->
 
-## Overview
-
-xplorerr provides a set of tools for interactive data analysis:
-
-- Descriptive statistics
-- Visualize probability distributions
-- Inferential statistics
-- Linear regression
-- Logistic regression
-- RFM Analysis
-- Data visualization
-  - ggplot2
-  - plotly
-  - highcharter
+xplorerr helps analysts explore business data in Shiny apps, with tabs
+for summaries, tests, regression and customer value.
 
 ## Installation
 
 ``` r
-# Install release version from CRAN
+# Release version from CRAN
 install.packages("xplorerr")
 
-# Install development version from GitHub
-# install.packages("devtools")
-devtools::install_github("rsquaredacademy/xplorerr")
+# Development version from GitHub
+# install.packages("pak")
+pak::pak("rsquaredacademy/xplorerr")
 ```
 
-## Usage
+## Quick example
 
-#### Descriptive Statistics
+Each launcher opens a Shiny app in your browser. Upload a sales,
+customer or campaign table, then work through the tabs.
 
-Generate descriptive statistics such as measures of location,
-dispersion, frequency tables, cross tables, group summaries and multiple
-one/two way tables.
+### Summarise every column
+
+How do order values vary across stores?
 
 ``` r
 app_descriptive()
 ```
 
-#### Visualize Probability Distributions
+The app shows the count, missing values, mean (average) and median
+(middle value) for each column.
 
-Visualize and compute percentiles/probabilities of normal, t, f, chi
-square and binomial distributions.
+### Fit a sales model
 
-``` r
-app_vistributions()
-```
-
-#### Inferential Statistics
-
-Select set of parametric and non-parametric statistical tests. ‘inferr’
-builds upon the solid set of statistical tests provided in ‘stats’
-package by including additional data types as inputs, expanding and
-restructuring the test results. The tests included are t tests, variance
-tests, proportion tests, chi square tests, Levene’s test, McNemar Test,
-Cochran’s Q test and Runs test.
-
-``` r
-app_inference()
-```
-
-#### Linear Regression
-
-Tools designed to make it easier for users, particularly
-beginner/intermediate R users to build ordinary least squares regression
-models. Includes comprehensive regression output, heteroskedasticity
-tests, collinearity diagnostics, residual diagnostics, measures of
-influence, model fit assessment and variable selection procedures.
+Which factors are linked to order value?
 
 ``` r
 app_linear_regression()
 ```
 
-#### Logistic Regression
+The app fits a straight-line model and reports each predictor’s effect
+on order value, with a p-value.
 
-Tools designed to make it easier for beginner and intermediate users to
-build and validate binary logistic regression models. Includes bivariate
-analysis, comprehensive regression output, model fit statistics,
-variable selection procedures, model validation techniques and a ‘shiny’
-app for interactive model building.
+A coefficient is the change in order value for one more unit of a
+predictor. A p-value is the chance of a link this strong if none
+existed.
 
-``` r
-app_logistic_regression()
-```
+### Score customers by value
 
-#### RFM Analysis
-
-Tools for RFM (recency, frequency and monetary value) analysis. Generate
-RFM score from both transaction and customer level data. Visualize the
-relationship between recency, frequency and monetary value using
-heatmap, histograms, bar charts and scatter plots.
+Which customers deserve the most attention?
 
 ``` r
 app_rfm_analysis()
 ```
 
-#### Data Visualization
+<figure>
+<img src="inst/app-rfm/www/rfm_main.png"
+alt="Illustration from the RFM app welcome screen: customers grouped by how recently, how often and how much they bought." />
+<figcaption aria-hidden="true">Illustration from the RFM app welcome
+screen: customers grouped by how recently, how often and how much they
+bought.</figcaption>
+</figure>
 
-Tools for interactive data visualization . Users can visualize data
-using ‘ggplot2’, ‘plotly’ and ‘highcharter’ libraries.
+The app scores each customer on recency, frequency and monetary value:
+how recently, how often and how much they bought.
 
-``` r
-app_visualizer()
-```
+Other launchers: `app_logistic_regression()`, `app_inference()`,
+`app_vistributions()` and `app_visualizer()`.
 
-## Resources
+## Learn more
 
-Formula boxes accept R formulas, which are evaluated in your R session.
+- [Documentation site](https://xplorerr.rsquaredacademy.com)
+- [NEWS](https://xplorerr.rsquaredacademy.com/news/index.html)
 
-- [Rsquared Academy courses](https://www.rsquaredacademy.com/courses/)
+## Getting help and contributing
 
-<div data-rsa-signup data-site="xplorerr.rsquaredacademy.com" data-privacy-url="https://www.rsquaredacademy.com/privacy-policy.html"></div>
+**Help:** open an
+[issue](https://github.com/rsquaredacademy/xplorerr/issues) with a
+minimal reproducible example, built with
+[reprex](https://reprex.tidyverse.org/).
+
+**Contributing:** read the [contributing
+guide](https://github.com/rsquaredacademy/xplorerr/blob/develop/.github/CONTRIBUTING.md).
+
+**Code of Conduct:** Please note that the xplorerr project is released
+with a [Contributor Code of
+Conduct](https://xplorerr.rsquaredacademy.com/CONDUCT.html). By
+contributing to this project, you agree to abide by its terms.
+
+**Citation:** run `citation("xplorerr")`. The [authors
+page](https://xplorerr.rsquaredacademy.com/authors.html) lists the
+package authors.
+
+<div data-rsa-signup="" data-site="xplorerr.rsquaredacademy.com"
+data-privacy-url="https://www.rsquaredacademy.com/privacy-policy.html">
+
+</div>
