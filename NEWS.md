@@ -1,3 +1,7 @@
+# xplorerr (development version)
+
+- The README has a new quick example on customer data, with the RFM app welcome screen shown.
+
 # xplorerr 0.2.1
 
 This is a patch release that repairs the apps and removes two policy risks.
