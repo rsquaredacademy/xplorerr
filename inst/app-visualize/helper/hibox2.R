@@ -16,7 +16,7 @@ highbox <- function(data, y, x, col = 'blue',
   
   colnames(da) <- c('y', 'x')
   
-  h <- hcboxplot(x = da$y, var = da$x, color = col)
+  h <- hc_box_series(da$y, da$x, col)
   
   h <- h %>%
     
@@ -50,3 +50,38 @@ highbox <- function(data, y, x, col = 'blue',
   
 }
 
+# one box per group from grDevices::boxplot.stats() (the statistics
+# highcharter's hcboxplot() used) plus one outlier point per value, built here
+# because hcboxplot() is gone in highcharter 12.6.0 and data_to_boxplot()
+# changed its arguments between versions
+hc_box_series <- function(y, g, col) {
+  g <- as.factor(g)
+  groups <- levels(g)
+  stats <- lapply(groups, function(lev) grDevices::boxplot.stats(y[!is.na(g) & g == lev]))
+
+  boxes <- Map(function(lev, i, st) {
+    s <- st$stats
+    list(name = lev, x = i - 1, low = s[1], q1 = s[2], median = s[3],
+         q3 = s[4], high = s[5])
+  }, groups, seq_along(groups), stats)
+
+  outliers <- unlist(Map(function(lev, i, st) {
+    lapply(st$out, function(v) list(name = lev, x = i - 1, y = v))
+  }, groups, seq_along(groups), stats), recursive = FALSE)
+
+  h <- highchart() %>%
+    hc_chart(type = "bar") %>%
+    hc_xAxis(type = "category") %>%
+    hc_plotOptions(series = list(marker = list(symbol = "circle"),
+                                 showInLegend = FALSE)) %>%
+    hc_add_series(type = "boxplot", data = unname(boxes), color = col,
+                  id = "box")
+
+  if (length(outliers) > 0) {
+    h <- h %>%
+      hc_add_series(type = "scatter", data = unname(outliers), color = col,
+                    linkedTo = "box")
+  }
+
+  h
+}

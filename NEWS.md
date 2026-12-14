@@ -1,5 +1,14 @@
-# xplorerr (development version)
+# xplorerr 0.2.2
 
+This patch release fixes the visualizer app for highcharter 12.6.0, at CRAN's
+request.
+
+- The highcharts scatter plot and box plot tabs no longer call
+  `list_parse2()` and `hcboxplot()`, which highcharter 12.6.0 removed. The
+  series data is now built inside the app, so both tabs work with
+  highcharter 0.9.5 and 12.6.0 (#58).
+- The box plot shows each outlier as its own point; with highcharter 0.9.5,
+  repeated outliers in a group were merged into one point.
 - The README has a new quick example on customer data, with the RFM app welcome screen shown.
 
 # xplorerr 0.2.1

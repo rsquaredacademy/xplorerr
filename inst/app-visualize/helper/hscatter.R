@@ -39,7 +39,7 @@ hscatter <- function(data, x, y, xax_title = '', xax_title_align = 'center',
              opposite = FALSE) %>%
 
     hc_add_series(type = "scatter",
-                  data = list_parse2(da),
+                  data = hc_xy_pairs(da),
                   name = scatter_series_name,
                   marker = list(radius = point_size)) %>%
 
@@ -70,7 +70,7 @@ hscatter <- function(data, x, y, xax_title = '', xax_title_align = 'center',
 
     h <- h %>%
       hc_add_series(type = "line",
-                    data = list_parse2(fits),
+                    data = hc_xy_pairs(fits),
                     name = 'Regression Line',
                     pointIntervalUnit = 0)
 
@@ -78,4 +78,11 @@ hscatter <- function(data, x, y, xax_title = '', xax_title_align = 'center',
   
   h
   
+}
+
+# unnamed [x, y] pairs, one per row: what highcharter's list_parse2() returned.
+# Built here because list_parse2() is gone in highcharter 12.6.0 and its
+# replacement, list_parse(keep_names = FALSE), is not in earlier versions.
+hc_xy_pairs <- function(d) {
+  unname(Map(function(x, y) list(x, y), d$x, d$y))
 }

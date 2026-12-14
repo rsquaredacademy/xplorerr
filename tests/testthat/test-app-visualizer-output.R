@@ -146,6 +146,40 @@ test_that("highcharter scatter fit line follows the points", {
   })
 })
 
+test_that("highcharter box plot shows the box statistics and outliers per group", {
+  skip_if_not_installed("highcharter")
+  skip_if_not_installed("descriptr")
+  skip_if_not_installed("dplyr")
+
+  with_visualizer({
+    source_helper("helper/hibox2.R")
+
+    mt <- descriptr::mtcarz
+    b <- highbox(mt, "mpg", "cyl")
+    series <- b$x$hc_opts$series
+
+    expect_equal(vapply(series, `[[`, "", "type"), c("boxplot", "scatter"))
+
+    groups <- levels(as.factor(mt$cyl))
+    boxes <- series[[1]]$data
+    expect_equal(vapply(boxes, `[[`, "", "name"), groups)
+    expect_equal(vapply(boxes, `[[`, 0, "x"), seq_along(groups) - 1)
+    for (i in seq_along(groups)) {
+      st <- grDevices::boxplot.stats(mt$mpg[mt$cyl == groups[i]])
+      expect_equal(unname(unlist(boxes[[i]][c("low", "q1", "median", "q3", "high")])),
+                   st$stats)
+    }
+
+    # one point per outlier, at its group's position
+    out <- series[[2]]$data
+    expected <- unlist(lapply(groups, function(g)
+      grDevices::boxplot.stats(mt$mpg[mt$cyl == g])$out))
+    expect_equal(vapply(out, `[[`, 0, "y"), expected)
+    expect_equal(vapply(out, `[[`, 0, "x"),
+                 match(vapply(out, `[[`, "", "name"), groups) - 1)
+  })
+})
+
 test_that("histogram y limit fits the tallest bar", {
   skip_if_not_installed("descriptr")
 
